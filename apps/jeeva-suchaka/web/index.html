@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jeeva Suchaka</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: field-guide calm, a museum's working tool
@@ -39,7 +40,7 @@ nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--
 </style>
 <header><div class="band">
   <a class="brand" href="#"><b>Jeeva Suchaka</b><span>AI species identification for India</span></a>
-  <nav><a href="#">All groups</a><a href="#how">How it works</a><a href="#about">About &amp; credits</a></nav>
+  <nav><a href="#">All groups</a><a href="#sightings">My sightings</a><a href="#how">How it works</a><a href="#about">About &amp; credits</a></nav>
 </div></header>
 
 <main id="app"><div class="band"><p id="boot">Loading the groups…</p></div></main>
@@ -96,132 +97,250 @@ td.s{font-style:italic;font-family:Literata,serif}
 .prose li{margin:6px 0}
 footer{border-top:1px solid var(--line);margin-top:30px}footer .band{font-size:14px;color:var(--mute);padding-block:18px}
 </style>
+<style>
+.drawer .br{font-size:13px;font-weight:600;letter-spacing:.01em;margin-top:6px;opacity:.95}
+.fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px;margin-top:12px}
+@media(max-width:520px){.fields{grid-template-columns:minmax(0,1fr)}}
+.fields label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.fields input{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.locrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.res .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.res .acts .btn{min-height:40px;padding:0 12px;font-size:14px}
+.ok{color:light-dark(#1d7a3a,#6fd08f)}
+.prog{height:10px;border-radius:10px;background:var(--line);overflow:hidden;margin-top:8px}.prog>span{display:block;height:100%;width:0;background:var(--live);transition:width .2s}
+.sp h1{font-size:clamp(30px,4vw,44px);font-style:italic}
+.sp .old{font-size:16px;color:var(--mute);margin-top:6px}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:16px 0 0;font-size:15px}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.map{height:380px;border-radius:12px;border:1px solid var(--line);margin-top:12px;background:var(--grey)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;margin-top:16px}
+.card{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--card)}
+.card img{width:84px;height:84px;object-fit:cover;border-radius:8px;background:var(--grey)}
+.card .s{font:italic 16px Literata,serif}.card small{display:block;color:var(--mute);font-size:13px}
+.card .acts{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+.card .acts button,.card .acts a{font-size:13px;min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.bar2{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+td a{color:inherit}
+</style>
 
 <footer><div class="band">Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario. Original Patanga Suchaka &amp; Vihanga Suchaka: IBIN, School of Ecology and Conservation, UAS Bengaluru. Photos you identify stay on your device. <a href="../">More IBIN Apps</a></div></footer>
 
+<script src="vendor/leaflet/leaflet.js"></script>
 <script>
 {
 const app=document.getElementById('app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LABEL={live:'Identifier live',list:'Species list ready · model in training',planned:'Planned'};
-let G=[];const lists={};const sessions={};let ortReady=null;let q='';let last=null;
+const IUCN={EX:'Extinct',EW:'Extinct in the wild',CR:'Critically Endangered',EN:'Endangered',VU:'Vulnerable',NT:'Near Threatened',LC:'Least Concern',DD:'Data Deficient',NE:'Not Evaluated'};
+let G=[],q='',ortReady=null,maps=[];const cache={},sessions={};
+const parseCSV=t=>{const rows=[];let r=[],f='',qt=false;for(let i=0;i<t.length;i++){const c=t[i];if(qt){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else qt=false}else f+=c}else if(c=='"')qt=true;else if(c==','){r.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;r.push(f);f='';if(r.some(x=>x!==''))rows.push(r);r=[]}else f+=c}if(f!==''||r.length){r.push(f);rows.push(r)}return rows.slice(1)};
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const fmtN=n=>Number(n).toLocaleString('en-IN');
 
-const parseCSV=t=>{const rows=[];let r=[],f='',i=0,qt=false;for(;i<t.length;i++){const c=t[i];if(qt){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else qt=false}else f+=c}else if(c=='"')qt=true;else if(c==','){r.push(f);f=''}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;r.push(f);f='';if(r.some(x=>x!==''))rows.push(r);r=[]}else f+=c}if(f!==''||r.length){r.push(f);rows.push(r)}return rows.slice(1)};
-async function getList(g){if(!g.list)return[];if(!lists[g.id]){const res=await fetch(g.list);if(!res.ok)throw new Error('list');lists[g.id]=parseCSV(await res.text())}return lists[g.id]}
+/* ---------- data ---------- */
+async function labels(g){const e=g.engine,k='L'+e.labels;if(!cache[k]){const r=await fetch(e.labels);if(!r.ok)throw new Error('labels');cache[k]=parseCSV(await r.text())}return cache[k]}
+async function names(g){const e=g.engine,k='N'+e.names;if(!(k in cache)){try{const r=await fetch(e.names);cache[k]=r.ok?await r.json():{}}catch(_){cache[k]={}}}return cache[k]}
+function nameInfo(old,N){const r=N[old]||{};const acc=r.accepted&&r.accepted!==old?r.accepted:null;return{old,cur:acc||old,changed:!!acc,r}}
 
+/* ---------- my sightings (stored on this device) ---------- */
+const DB={db:null,mem:[],
+  async open(){if(this.db!==null)return this.db;try{this.db=await new Promise((ok,no)=>{const q=indexedDB.open('jeeva-suchaka',1);q.onupgradeneeded=()=>q.result.createObjectStore('s',{keyPath:'id'});q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})}catch(_){this.db=false}return this.db},
+  async all(){const d=await this.open();if(!d)return this.mem.slice();return new Promise(ok=>{const t=d.transaction('s').objectStore('s').getAll();t.onsuccess=()=>ok(t.result||[]);t.onerror=()=>ok([])})},
+  async put(x){const d=await this.open();if(!d){this.mem=this.mem.filter(y=>y.id!==x.id);this.mem.push(x);return}return new Promise(ok=>{const t=d.transaction('s','readwrite');t.objectStore('s').put(x);t.oncomplete=ok;t.onerror=ok})},
+  async del(id){const d=await this.open();if(!d){this.mem=this.mem.filter(y=>y.id!==id);return}return new Promise(ok=>{const t=d.transaction('s','readwrite');t.objectStore('s').delete(id);t.oncomplete=ok;t.onerror=ok})}};
+
+/* ---------- maps ---------- */
+function clearMaps(){maps.forEach(m=>{try{m.remove()}catch(_){}});maps=[]}
+function baseMap(el,center,zoom){if(!window.L){el.innerHTML='<p class="note" style="padding:12px">The map could not be loaded.</p>';return null}
+  const m=L.map(el,{scrollWheelZoom:false}).setView(center||[22.5,80],zoom||4);
+  L.tileLayer('https://tile.gbif.org/3857/omt/{z}/{x}/{y}@1x.png?style=gbif-classic',{maxZoom:14,attribution:'© OpenStreetMap contributors, © OpenMapTiles, GBIF'}).addTo(m);maps.push(m);return m}
+
+/* ---------- screens ---------- */
 function hub(){
-  const shown=G.filter(g=>!q||(g.name+' '+g.latin).toLowerCase().includes(q.toLowerCase()));
+  const shown=G.filter(g=>!q||(g.name+' '+g.latin+' '+(g.brand||'')).toLowerCase().includes(q.toLowerCase()));
   const liveN=G.filter(g=>g.status=='live').length;
   app.innerHTML=`<div class="band hub">
   <h1>Photograph it. We'll name it.</h1>
   <p class="lede">Pick a group, upload a photo, and get the three most likely species with a confidence percentage. Drawers in colour can identify now; grey drawers are still being trained. ${liveN} of ${G.length} groups are live.</p>
   <div class="tools"><label for="q" class="note" style="margin:0">Find a group</label><input id="q" type="search" value="${esc(q)}" placeholder="e.g. frogs, Odonata">
-  <div class="legend"><span><i style="background:var(--live)"></i>Live</span><span><i style="background:var(--grey);outline:1px solid var(--line)"></i>Species list ready</span><span><i style="background:var(--grey)"></i>Planned</span></div></div>
-  <div class="cab">${shown.map(g=>`<a class="drawer ${g.status}" href="#${esc(g.id)}"><div><div class="pull"></div><div class="nm">${esc(g.name)}</div><div class="lt">${esc(g.latin)}</div></div><div class="st">${g.count?esc(g.count.toLocaleString('en-IN'))+' species · ':''}${esc(LABEL[g.status])}</div></a>`).join('')||'<p class="empty">No group matches that search.</p>'}</div></div>`;
-  const inp=document.getElementById('q');inp.addEventListener('input',e=>{q=e.target.value;hub();const n=document.getElementById('q');n.focus();n.setSelectionRange(q.length,q.length)});
+  <div class="legend"><span><i style="background:var(--live)"></i>Live</span><span><i style="background:var(--grey);outline:1px solid var(--line)"></i>Planned</span></div></div>
+  <div class="cab">${shown.map(g=>`<a class="drawer ${g.status}" href="#${esc(g.id)}"><div><div class="pull"></div><div class="nm">${esc(g.name)}</div><div class="lt">${esc(g.latin)}</div>${g.brand?`<div class="br">${esc(g.brand)}</div>`:''}</div><div class="st">${g.count?fmtN(g.count)+' species · ':''}${esc(LABEL[g.status])}</div></a>`).join('')||'<p class="empty">No group matches that search.</p>'}</div></div>`;
+  document.getElementById('q').addEventListener('input',e=>{q=e.target.value;hub();const n=document.getElementById('q');n.focus();n.setSelectionRange(q.length,q.length)});
 }
 
 async function detail(g){
-  const live=g.status=='live';
+  const live=g.status=='live',e=g.engine;
   app.innerHTML=`<div class="band det"><a class="back" href="#">← All groups</a>
-  <h1>${esc(g.name)}</h1><div class="lt">${esc(g.latin)}</div>
+  <h1>${esc(g.name)}</h1><div class="lt">${esc(g.latin)}${g.brand?' · '+esc(g.brand):''}</div>
   <span class="pill ${g.status}">${esc(LABEL[g.status])}</span>
   <div class="grid2">
    <section class="panel"><h2>Identify a photo</h2>
-    <label class="drop ${live?'':'off'}" id="drop"><input id="file" type="file" accept="image/*" hidden ${live?'':'disabled'}><span id="dropTxt">${live?'Tap to choose a photo, or drop one here':'The identifier for this group is not switched on yet.'}</span></label>
-    <p class="note">${live?'Crop so the subject fills most of the frame, but not too tightly. The first photo downloads the identifier once (about 57 MB); after that it is fast. Your photo never leaves your device.':g.status=='list'?'The model is being retrained on the species list below. This drawer turns blue when it is ready.':'This group is planned. A species list and model will be added later.'}</p>
+    ${live?`<div class="fields"><label>Date seen<input id="dt" type="date" value="${today()}" max="${today()}"></label><label>Place<input id="pl" type="text" placeholder="e.g. GKVK, Bengaluru" autocomplete="off"></label></div>
+    <div class="locrow"><button class="btn" type="button" id="geo">Use my location</button><span class="note" id="geoS" style="margin:0"></span></div>`:''}
+    <label class="drop ${live?'':'off'}" id="drop" style="margin-top:12px"><input id="file" type="file" accept="image/*" hidden ${live?'':'disabled'}><span id="dropTxt">${live?'Tap to choose a photo, or drop one here':'The identifier for this group is not switched on yet.'}</span></label>
+    <p class="note">${live?`Crop so the subject fills most of the frame, but not too tightly. A checker model first confirms the photo shows a ${esc(e.noun)}; then all five original models vote. The first photo downloads the models once (about ${e.mb} MB); after that they are kept by your browser. Your photo never leaves your device.`:'This group is planned. A species list and model will be added later.'}</p>
     <div id="out"></div></section>
-   <section class="panel"><h2>Species covered</h2><div id="listArea"><p class="note">${g.list?'Loading list…':'No species list yet.'}</p></div></section>
+   <section class="panel"><h2>Species covered</h2><div id="listArea"><p class="note">${live?'Loading list…':'No species list yet.'}</p></div></section>
   </div></div>`;
-  if(live)wireUpload(g);
-  if(g.list){try{const rows=await getList(g);renderList(g,rows)}catch(e){document.getElementById('listArea').innerHTML='<p class="note warn">Could not load the species list.</p>'}}
+  if(!live)return;
+  wireUpload(g);wireGeo();
+  try{const [rows,N]=await Promise.all([labels(g),names(g)]);renderList(g,rows,N)}catch(_){document.getElementById('listArea').innerHTML='<p class="note warn">Could not load the species list.</p>'}
 }
 
-function renderList(g,rows){
+let geo=null;
+function wireGeo(){const b=document.getElementById('geo'),s=document.getElementById('geoS');geo=null;
+  b.addEventListener('click',()=>{if(!navigator.geolocation){s.textContent='Location is not available on this device.';return}
+    s.textContent='Finding your location…';navigator.geolocation.getCurrentPosition(p=>{geo={lat:+p.coords.latitude.toFixed(5),lng:+p.coords.longitude.toFixed(5)};s.textContent=`Saved: ${geo.lat}, ${geo.lng}`;const pl=document.getElementById('pl');if(pl&&!pl.value)pl.value=`${geo.lat}, ${geo.lng}`},
+    ()=>{s.textContent='Location was not shared. You can type the place instead.'},{enableHighAccuracy:true,timeout:15000})})}
+
+function renderList(g,rows,N){
   const area=document.getElementById('listArea');if(!area)return;
-  area.innerHTML=`<p class="note" style="margin-top:0">${rows.length.toLocaleString('en-IN')} species from ${esc(g.origin||'')}. Names are as used in 2020; they will be updated to the Catalogue of Life with the old name kept in brackets.</p>
+  const items=rows.map((r,i)=>({i,...nameInfo(r[0],N),cm:r[1],cat:r[2]})).sort((a,b)=>a.cur.localeCompare(b.cur));
+  const changed=items.filter(x=>x.changed).length;
+  area.innerHTML=`<p class="note" style="margin-top:0">${fmtN(rows.length)} species from ${esc(g.origin||'')}. ${Object.keys(N).length?`Current Catalogue of Life names are shown, with the 2020 name in brackets where it changed (${fmtN(changed)} changed).`:'Names as used in 2020.'} Tap a species for its details and distribution map.</p>
   <input id="sq" type="search" placeholder="Search scientific or common name" style="width:100%;min-height:44px;margin-top:10px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)">
   <div class="tbl"><table><thead><tr><th>Scientific name</th><th>Common name</th></tr></thead><tbody id="tb"></tbody></table></div><p class="note" id="sc"></p>`;
-  const draw=t=>{const k=t.toLowerCase();const f=k?rows.filter(r=>(r[0]+' '+r[1]).toLowerCase().includes(k)):rows;
-    document.getElementById('tb').innerHTML=f.map(r=>`<tr><td class="s">${esc(r[0])}</td><td>${esc(r[1]||'—')}</td></tr>`).join('');
-    document.getElementById('sc').textContent=`Showing ${f.length.toLocaleString('en-IN')} of ${rows.length.toLocaleString('en-IN')}`};
+  const draw=t=>{const k=t.toLowerCase();const f=k?items.filter(x=>(x.cur+' '+x.old+' '+x.cm).toLowerCase().includes(k)):items;
+    document.getElementById('tb').innerHTML=f.map(x=>`<tr><td class="s"><a href="#sp/${esc(g.id)}/${x.i}">${esc(x.cur)}</a>${x.changed?` <small>(${esc(x.old)})</small>`:''}</td><td>${esc(x.cm||'—')}${g.id=='butterflies-moths'&&x.cat?` <small style="color:var(--mute)">· ${esc(x.cat)}</small>`:''}</td></tr>`).join('');
+    document.getElementById('sc').textContent=`Showing ${fmtN(f.length)} of ${fmtN(items.length)}`};
   draw('');document.getElementById('sq').addEventListener('input',e=>draw(e.target.value));
 }
 
-function loadOrt(){if(!ortReady)ortReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/ort/ort.wasm.min.js';s.onload=()=>{ort.env.wasm.wasmPaths=new URL('vendor/ort/',location.href).href;ort.env.wasm.numThreads=1;ok()};s.onerror=()=>no(new Error('runtime'));document.head.appendChild(s)});return ortReady}
-
-function wireUpload(g){
-  const drop=document.getElementById('drop'),file=document.getElementById('file');
-  file.addEventListener('change',()=>file.files[0]&&run(g,file.files[0],false));
-  drop.addEventListener('dragover',e=>{e.preventDefault();drop.classList.add('over')});
-  drop.addEventListener('dragleave',()=>drop.classList.remove('over'));
-  drop.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('over');const f=e.dataTransfer.files[0];if(f&&f.type.startsWith('image/'))run(g,f,false)});
-}
-
-const fetchParts=async(dir,parts,onp)=>{const bufs=[];let got=0;for(const n of parts){const r=await fetch(dir+'/'+n);if(!r.ok)throw new Error('model file');const rd=r.body.getReader();for(;;){const {done,value}=await rd.read();if(done)break;bufs.push(value);got+=value.length;onp(got)}}
-  const all=new Uint8Array(got);let o=0;for(const b of bufs){all.set(b,o);o+=b.length}return all};
-async function session(e,key,parts,label,setMsg){
-  const id=e.dir+'/'+key;if(sessions[id])return sessions[id];
-  const bytes=await fetchParts(e.dir,parts,n=>setMsg(`Downloading ${label}… ${(n/1048576).toFixed(0)} MB (only the first time)`));
-  setMsg(`Preparing ${label}…`);
-  sessions[id]=await ort.InferenceSession.create(bytes,{executionProviders:['wasm']});return sessions[id]}
-
-function toTensor(img,e){
-  const W=e.width,H=e.height,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+/* ---------- identification ---------- */
+function loadOrt(){if(!ortReady)ortReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/ort/ort.wasm.min.js';s.onload=()=>{ort.env.wasm.wasmPaths=new URL('vendor/ort/',location.href).href;ort.env.wasm.numThreads=1;ok()};s.onerror=()=>{ortReady=null;no(new Error('runtime'))};document.head.appendChild(s)});return ortReady}
+const bytesCache={};
+async function fetchParts(dir,parts,onp){const key=dir+'/'+parts[0];if(bytesCache[key])return bytesCache[key];const bufs=[];let got=0;
+  for(const n of parts){const r=await fetch(dir+'/'+n);if(!r.ok)throw new Error('model file');const rd=r.body.getReader();for(;;){const {done,value}=await rd.read();if(done)break;bufs.push(value);got+=value.length;onp(value.length)}}
+  const all=new Uint8Array(got);let o=0;for(const b of bufs){all.set(b,o);o+=b.length}return all}
+const KEEP=(navigator.deviceMemory||4)>=8;   // devices with plenty of memory keep all models open between photos
+async function openModel(e,key,parts,onp){const id=e.dir+'/'+key;if(sessions[id])return sessions[id];
+  const bytes=await fetchParts(e.dir,parts,onp);if(!KEEP)bytesCache[e.dir+'/'+parts[0]]=bytes;
+  const s=await ort.InferenceSession.create(bytes,{executionProviders:['wasm']});if(KEEP||key=='gate')sessions[id]=s;return s}
+function toTensor(img,e){const W=e.width,H=e.height,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
   if(img.naturalWidth<img.naturalHeight){x.translate(0,H);x.rotate(-Math.PI/2);x.drawImage(img,0,0,H,W)}else x.drawImage(img,0,0,W,H);
-  const d=x.getImageData(0,0,W,H).data,N=W*H,a=new Float32Array(3*N);
-  for(let i=0;i<N;i++)for(let k=0;k<3;k++)a[k*N+i]=(d[i*4+k]/255-e.mean[k])/e.std[k];
-  return new ort.Tensor('float32',a,[1,3,H,W]);
-}
-async function labels(e){if(!lists[e.labels]){const r=await fetch(e.labels);lists[e.labels]=parseCSV(await r.text())}return lists[e.labels]}
+  const d=x.getImageData(0,0,W,H).data,N=W*H,a=new Float32Array(3*N);for(let i=0;i<N;i++)for(let k=0;k<3;k++)a[k*N+i]=(d[i*4+k]/255-e.mean[k])/e.std[k];
+  return new ort.Tensor('float32',a,[1,3,H,W])}
+function thumb(img){const S=160,c=document.createElement('canvas'),r=Math.min(1,S/Math.max(img.naturalWidth,img.naturalHeight));c.width=Math.round(img.naturalWidth*r);c.height=Math.round(img.naturalHeight*r);c.getContext('2d').drawImage(img,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.8)}
+function wireUpload(g){const drop=document.getElementById('drop'),file=document.getElementById('file');
+  file.addEventListener('change',()=>file.files[0]&&run(g,file.files[0]));
+  drop.addEventListener('dragover',e=>{e.preventDefault();drop.classList.add('over')});drop.addEventListener('dragleave',()=>drop.classList.remove('over'));
+  drop.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('over');const f=e.dataTransfer.files[0];if(f&&f.type.startsWith('image/'))run(g,f)})}
 
-async function run(g,f,full){
+async function run(g,f){
   const e=g.engine,out=document.getElementById('out'),txt=document.getElementById('dropTxt');
-  if(f){const url=URL.createObjectURL(f);txt.innerHTML=`<img alt="Your photo" id="ph" src="${url}">`;last={g,f}}
-  const img=document.getElementById('ph');
-  const setMsg=m=>{out.innerHTML=`<p class="note" role="status">${esc(m)}</p>`};
-  setMsg('Getting ready…');
+  const url=URL.createObjectURL(f);txt.innerHTML=`<img alt="Your photo" id="ph" src="${url}">`;
+  const total=Math.round(e.mb*1048576);let got=0;
+  out.innerHTML=`<p class="note" role="status" id="msg">Getting ready…</p><div class="prog" id="pg" hidden><span></span></div>`;
+  const msg=t=>{const m=document.getElementById('msg');if(m)m.textContent=t};
+  const onp=n=>{got+=n;const p=document.getElementById('pg');if(p){p.hidden=false;p.firstChild.style.width=Math.min(100,got/total*100)+'%'}msg(`Downloading the models… ${Math.round(got/1048576)} of about ${e.mb} MB (only the first time)`)};
   try{
-    await img.decode();await loadOrt();
+    const img=document.getElementById('ph');await img.decode();await loadOrt();
     const t=toTensor(img,e);const runOne=async s=>Array.from((await s.run({[s.inputNames[0]]:t}))[s.outputNames[0]].data);
-    const gate=await runOne(await session(e,'gate',e.gate,'the checker',setMsg));
-    setMsg('Checking the photo…');
+    const gs=await openModel(e,'gate',e.gate,onp);msg('Checking the photo…');const gate=await runOne(gs);
     if(gate[0]<=0.5){out.innerHTML=`<p class="note warn">No ${esc(e.noun)} found in this photo (${(gate[1]*100).toFixed(0)}% sure). Try a clearer photo where the ${esc(e.noun)} fills more of the frame.</p>`;return}
-    const n=full?e.models.length:1;let sum=null;
-    for(let i=0;i<n;i++){const s=await session(e,'m'+i,e.models[i],`identifier ${n>1?(i+1)+' of '+n:''}`.trim(),setMsg);setMsg(`Identifying${n>1?' with model '+(i+1)+' of '+n:''}…`);const p=await runOne(s);sum=sum?sum.map((v,j)=>v+p[j]):p}
-    const p=sum.map(v=>v/n),rows=await labels(e);
+    let sum=null;const n=e.models.length;
+    for(let i=0;i<n;i++){const s=await openModel(e,'m'+i,e.models[i],onp);msg(`Identifying with model ${i+1} of ${n}…`);const p=await runOne(s);if(!KEEP&&s.release)await s.release();sum=sum?sum.map((v,j)=>v+p[j]):p}
+    const p=sum.map(v=>v/n),[rows,N]=await Promise.all([labels(g),names(g)]);
     const top=p.map((v,i)=>[v,i]).sort((a,b)=>b[0]-a[0]).slice(0,3);
-    out.innerHTML=`<ul class="res">${top.map(([v,i],k)=>{const r=rows[i]||['Unknown',''];const pc=(v*100).toFixed(1);const low=v<.05;return `<li${low?' style="opacity:.55"':''}><div class="row"><span class="sci">${k+1}. ${esc(r[0])}</span><span class="pc">${low?'under 5%':pc+'%'}</span></div><div class="cm">${esc(r[1]||'No common name')}${r[2]?' · '+esc(r[2]):''}</div><div class="bar"><span style="width:${pc}%"></span></div></li>`}).join('')}</ul>
-    ${top[0][0]<.4?'<p class="note warn">Low confidence. Try a sharper photo, a different angle, or a looser crop.</p>':''}
-    <p class="note">${full?'Average of all 5 models.':'Quick check with 1 model.'}</p>
-    ${full?'':`<button class="btn" id="fullBtn" type="button" style="margin-top:10px">Check with all 5 models (more downloading)</button>`}`;
-    const b=document.getElementById('fullBtn');if(b)b.addEventListener('click',()=>run(g,null,true));
-  }catch(err){out.innerHTML='<p class="note warn">Could not identify this photo. Please check your connection and try again.</p>';console.error(err)}
+    const th=thumb(img);
+    out.innerHTML=`<ul class="res">${top.map(([v,i],k)=>{const r=rows[i]||['Unknown',''];const ni=nameInfo(r[0],N);const pc=(v*100).toFixed(1);const low=v<.05;
+      return `<li${low?' style="opacity:.6"':''}><div class="row"><span class="sci">${k+1}. ${esc(ni.cur)}${ni.changed?` <small>(${esc(ni.old)})</small>`:''}</span><span class="pc">${low?'under 5%':pc+'%'}</span></div><div class="cm">${esc(r[1]||'No common name')}${r[2]?' · '+esc(r[2]):''}</div><div class="bar"><span style="width:${pc}%"></span></div>
+      <div class="acts"><button class="btn primary" type="button" data-save="${i}" data-p="${pc}">This is it – save my sighting</button><a class="btn" href="#sp/${esc(g.id)}/${i}" style="display:inline-flex;align-items:center;text-decoration:none">Species details</a></div></li>`}).join('')}</ul>
+      ${top[0][0]<.4?'<p class="note warn">Low confidence. Try a sharper photo, a different angle, or a looser crop.</p>':''}
+      <p class="note">Average of all ${n} original models.</p><p class="note ok" id="saved" role="status"></p>`;
+    out.querySelectorAll('[data-save]').forEach(b=>b.addEventListener('click',async()=>{
+      const i=+b.dataset.save,r=rows[i],ni=nameInfo(r[0],N);
+      const rec={id:Date.now()+'-'+i,group:g.id,idx:i,name:ni.cur,old:ni.old,common:r[1]||'',cat:r[2]||'',prob:+b.dataset.p,date:(document.getElementById('dt')||{}).value||today(),place:((document.getElementById('pl')||{}).value||'').trim(),lat:geo?geo.lat:null,lng:geo?geo.lng:null,thumb:th,saved:new Date().toISOString()};
+      await DB.put(rec);out.querySelectorAll('[data-save]').forEach(x=>x.disabled=true);b.textContent='Saved';
+      document.getElementById('saved').innerHTML=`Saved to <a href="#sightings">My sightings</a> on this device.`}));
+  }catch(err){console.error(err);out.innerHTML='<p class="note warn">Could not identify this photo. Please check your connection and try again.</p>'}
 }
+
+/* ---------- species page ---------- */
+async function species(g,i){
+  let rows,N;try{[rows,N]=await Promise.all([labels(g),names(g)])}catch(_){app.innerHTML='<div class="band"><p class="warn">Could not load this species.</p></div>';return}
+  const r=rows[i];if(!r){app.innerHTML=`<div class="band"><p>That species was not found. <a href="#${esc(g.id)}">Back to ${esc(g.name)}</a></p></div>`;return}
+  const ni=nameInfo(r[0],N),x=ni.r,mine=(await DB.all()).filter(s=>s.group==g.id&&s.idx==i);
+  const iu=x.iucn_code||'';
+  app.innerHTML=`<div class="band sp"><a class="back" href="#${esc(g.id)}" style="display:inline-flex;min-height:44px;align-items:center;text-decoration:none;font-weight:500">← ${esc(g.name)}</a>
+   <h1>${esc(ni.cur)}</h1>${ni.changed?`<p class="old">2020 name in ${esc(g.brand||'')}: <i>${esc(ni.old)}</i></p>`:''}
+   <p style="font-size:20px;margin:8px 0 0">${esc(r[1]||'No common name')}${r[2]?` <span class="note">· ${esc(r[2])}</span>`:''}</p>
+   <div class="grid2">
+    <section class="panel"><h2>Details</h2><dl class="kv">
+     ${x.accepted_author||x.col_author?`<dt>Authority</dt><dd>${esc(x.accepted_author||x.col_author)}</dd>`:''}
+     ${x.family?`<dt>Family</dt><dd>${esc(x.family)}</dd>`:''}${x.order?`<dt>Order</dt><dd>${esc(x.order)}</dd>`:''}
+     <dt>Name status</dt><dd>${x.col_status?esc(x.col_status)+(ni.changed?' (now '+esc(ni.cur)+')':'')+' · Catalogue of Life':'Not checked yet'}</dd>
+     <dt>IUCN Red List</dt><dd>${iu?esc(IUCN[iu]||x.iucn||iu)+' ('+esc(iu)+')':(x.col_status?'Not assessed or not found':'Not checked yet')}</dd>
+     <dt>DNA records</dt><dd>${x.ncbi_all!=null?`${fmtN(x.ncbi_all)} sequences in NCBI, ${fmtN(x.ncbi_coi)} of them COI barcodes · <a href="${esc(x.ncbi_url)}" target="_blank" rel="noopener">NCBI</a> · <a href="${esc(x.bold_url)}" target="_blank" rel="noopener">BOLD</a>`:'Not checked yet'}</dd>
+     <dt>Links</dt><dd><a id="gbifLink" href="https://www.gbif.org/species/search?q=${encodeURIComponent(ni.cur)}" target="_blank" rel="noopener">GBIF</a>${x.col_id?` · <a href="https://www.catalogueoflife.org/data/taxon/${encodeURIComponent(x.accepted_id||x.col_id)}" target="_blank" rel="noopener">Catalogue of Life</a>`:''}</dd>
+    </dl></section>
+    <section class="panel"><h2>Where it has been recorded</h2><p class="note" id="mapNote" style="margin-top:0">Records of this species in GBIF (museum specimens and observations), drawn as coloured squares.</p><div class="map" id="spMap"></div></section>
+   </div>
+   <section class="panel" style="margin-top:24px"><h2>My sightings of this species</h2>${mine.length?`<div class="cards">${mine.map(card).join('')}</div>`:'<p class="note">None yet. Identify a photo and tap "This is it – save my sighting".</p>'}</section></div>`;
+  wireCards(()=>species(g,i));
+  const m=baseMap(document.getElementById('spMap'),[22.5,80],4);if(!m)return;
+  mine.filter(s=>s.lat!=null).forEach(s=>L.circleMarker([s.lat,s.lng],{radius:7,color:'#fff',weight:2,fillColor:'#e8590c',fillOpacity:1}).addTo(m).bindPopup(esc(s.date+' '+s.place)));
+  let key=x.gbif_key;
+  let offline=false;
+  if(!key){try{const j=await (await fetch('https://api.gbif.org/v1/species/match?'+new URLSearchParams({name:ni.cur,kingdom:'Animalia'}))).json();if(j.usageKey&&/SPECIES/.test(j.rank||''))key=j.acceptedUsageKey||j.usageKey}catch(_){offline=true}}
+  if(!key){const n=document.getElementById('mapNote');if(n)n.textContent=offline?'The GBIF records could not be loaded right now. Check your connection and open this page again.':'GBIF has no records under this name yet.';return}
+  document.getElementById('gbifLink').href='https://www.gbif.org/species/'+key;
+  L.tileLayer(`https://api.gbif.org/v2/map/occurrence/density/{z}/{x}/{y}@1x.png?taxonKey=${key}&bin=square&squareSize=16&style=classic.poly`,{maxZoom:14,attribution:'Occurrences: GBIF.org'}).addTo(m);
+  try{const c=await (await fetch(`https://api.gbif.org/v1/occurrence/search?taxonKey=${key}&country=IN&limit=0`)).json();const n=document.getElementById('mapNote');if(n)n.textContent=`Records of this species in GBIF, drawn as coloured squares: ${fmtN(c.count||0)} from India. Your own sightings with a location are shown as orange dots.`}catch(_){}
+}
+
+/* ---------- my sightings ---------- */
+const card=s=>`<div class="card"><img alt="" src="${s.thumb||''}"><div><div class="s"><a href="#sp/${esc(s.group)}/${s.idx}">${esc(s.name)}</a></div><small>${esc(s.common)}${s.cat?' · '+esc(s.cat):''}</small><small>${esc(s.date)}${s.place?' · '+esc(s.place):''}</small><small>${esc(s.prob)}% match</small>
+  <div class="acts"><button type="button" data-del="${esc(s.id)}">Delete</button></div></div></div>`;
+function wireCards(again){app.querySelectorAll('[data-del]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.sure){DB.del(b.dataset.del).then(again)}else{b.dataset.sure=1;b.textContent='Tap again to delete'}}))}
+async function sightings(){
+  const all=(await DB.all()).sort((a,b)=>(b.date+b.saved).localeCompare(a.date+a.saved));
+  app.innerHTML=`<div class="band"><h1 style="font-size:clamp(30px,4vw,44px)">My sightings</h1>
+   <p class="lede" style="margin-bottom:0">Every photo you identify and save is kept here, on this device only, with its date and place. ${all.length?fmtN(all.length)+' saved.':''}</p>
+   <div class="bar2"><button class="btn" type="button" id="csv" ${all.length?'':'disabled'}>Download as spreadsheet (CSV)</button><span class="note" id="csvS" style="margin:0"></span></div>
+   ${all.length?`<div class="map" id="myMap"></div><div class="cards">${all.map(card).join('')}</div>`:'<p class="note" style="margin-top:18px">Nothing saved yet. Open <a href="#birds">Birds</a> or <a href="#butterflies-moths">Butterflies &amp; Moths</a>, identify a photo and tap "This is it – save my sighting".</p>'}</div>`;
+  wireCards(sightings);
+  document.getElementById('csv').addEventListener('click',()=>{
+    const head=['date','place','latitude','longitude','group','scientific_name','name_2020','common_name','category','match_percent'];
+    const line=v=>v.map(x=>{const s=String(x??'');return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}).join(',');
+    const csv=[line(head)].concat(all.map(s=>line([s.date,s.place,s.lat,s.lng,s.group,s.name,s.old,s.common,s.cat,s.prob]))).join('\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='my-sightings.csv';document.body.appendChild(a);a.click();a.remove();
+    document.getElementById('csvS').textContent='Downloaded my-sightings.csv'});
+  const pts=all.filter(s=>s.lat!=null);const el=document.getElementById('myMap');if(!el)return;
+  if(!pts.length){el.outerHTML='<p class="note">Sightings saved with "Use my location" also appear on a map here.</p>';return}
+  const m=baseMap(el);if(!m)return;const b=[];pts.forEach(s=>{b.push([s.lat,s.lng]);L.circleMarker([s.lat,s.lng],{radius:7,color:'#fff',weight:2,fillColor:'#e8590c',fillOpacity:1}).addTo(m).bindPopup(`<i>${esc(s.name)}</i><br>${esc(s.date)} ${esc(s.place)}`)});
+  if(b.length>1)m.fitBounds(b,{padding:[30,30],maxZoom:10});else m.setView(b[0],9);
+}
+
 function how(){app.innerHTML=`<div class="band prose"><h1>How it works</h1>
-<p>Each drawer has its own trained models. First a checker model decides whether the photo shows the right kind of organism; if it does not, the photo is turned away. Then the identifier scores every species in the group and shows the three best matches with a confidence percentage. For birds, butterflies and moths you can also ask all five original models to vote; their scores are averaged, exactly as the 2020 Vihanga and Patanga Suchaka servers did.</p>
+<p>Each live drawer uses the trained models of the original IBIN services: <i>Vihanga Suchaka</i> for birds and <i>Patanga Suchaka</i> for butterflies and moths (2020). First a checker model decides whether the photo shows the right kind of organism; if it does not, the photo is turned away. Then all five identifier models score every species in the group and their scores are averaged, exactly as the 2020 servers did. The three best matches are shown with a confidence percentage; matches under 5% are greyed out.</p>
+<h2>Saving a sighting</h2><p>Enter the date and place (or tap "Use my location") before choosing a photo, then tap "This is it – save my sighting" on the right match. Your sightings stay on your device under My sightings, where you can map them and download them as a spreadsheet.</p>
 <h2>Getting the best result</h2><ol>
 <li>Photograph the adult in its natural setting. The models are not trained on eggs, larvae or pupae.</li>
 <li>If the subject is small in the frame, crop so it fills most of the picture.</li>
 <li>Do not crop too tightly; the edges of the wings or body help.</li>
 <li>If there are several individuals, crop to one.</li>
 <li>If confidence is low, try a sharper photo, a different angle, or a looser crop. The species may also be outside the trained list.</li></ol>
-<h2>Your privacy</h2><p>Identification runs inside your own browser. Your photo is not uploaded to any server.</p></div>`}
+<h2>Names and maps</h2><p>Names are checked against the Catalogue of Life; where a name has changed since 2020 the current name is shown with the old one in brackets. Each species page shows its IUCN Red List status, DNA barcode records (NCBI, BOLD) and a map of its records in GBIF.</p>
+<h2>Your privacy</h2><p>Identification runs inside your own browser. Your photo, dates and places are not uploaded to any server.</p></div>`}
 
 function about(){app.innerHTML=`<div class="band prose"><h1>About &amp; credits</h1>
-<p>Jeeva Suchaka brings back two earlier AI identification services from the Indian Bioresource Information Network (IBIN), School of Ecology and Conservation, University of Agricultural Sciences, Bengaluru. <i>Patanga Suchaka</i> identified 1,011 butterflies and 1,111 moths, and <i>Vihanga Suchaka</i> identified 1,415 birds of India. The original trained models (EfficientNet, 2020) have been recovered and now run directly in your browser. More groups will be added.</p>
+<p>Jeeva Suchaka is the umbrella for AI identification from the Indian Bioresource Information Network (IBIN), School of Ecology and Conservation, University of Agricultural Sciences, Bengaluru. It brings back <i>Vihanga Suchaka</i> (1,415 birds of India) and <i>Patanga Suchaka</i> (1,011 butterflies and 1,111 moths). The original trained models (EfficientNet, five per group, with a checker model each, 2020) were recovered from the server backup and now run directly in your browser. More groups will be added as their models are trained.</p>
 <h2>Original team</h2><ul><li>Dr. K. N. Ganeshaiah</li><li>Sagar Vinodababu, AI programmer</li><li>Sachin A. Rosario, database manager</li><li>Dr. K. Chandrashekara, taxonomist</li></ul>
-<h2>Rights and 2026 update</h2><p>Proprietary right holder: Dr. K.N. Ganeshaiah. Updated in 2026 by Dr. Sachin A. Rosario.</p></div>`}
+<h2>Rights and 2026 update</h2><p>Proprietary right holder: Dr. K.N. Ganeshaiah. Updated in 2026 by Dr. Sachin A. Rosario.</p>
+<h2>Data sources</h2><p>Names: Catalogue of Life (ChecklistBank). Threat status: IUCN Red List via GBIF. DNA records: NCBI GenBank and BOLD Systems. Distribution maps: GBIF.org occurrence data; base map © OpenStreetMap contributors and OpenMapTiles.</p></div>`}
 
 function route(){
-  const h=location.hash.slice(1);window.scrollTo(0,0);
-  if(h=='how')return how();if(h=='about')return about();
+  clearMaps();const h=decodeURIComponent(location.hash.slice(1));window.scrollTo(0,0);
+  if(h=='how')return how();if(h=='about')return about();if(h=='sightings')return sightings();
+  if(h.startsWith('sp/')){const [,gid,i]=h.split('/');const g=G.find(x=>x.id==gid&&x.engine);if(g)return species(g,+i)}
+  if(h=='butterflies'||h=='moths'){location.replace('#butterflies-moths');return}
   const g=G.find(x=>x.id==h);g?detail(g):hub();
 }
 
 fetch('groups.json').then(r=>r.json()).then(async d=>{
   G=d.groups;
-  await Promise.all(G.filter(g=>g.list).map(async g=>{try{g.count=(await getList(g)).length}catch(e){}}));
+  await Promise.all(G.filter(g=>g.engine).map(async g=>{try{g.count=(await labels(g)).length}catch(_){}}));
   route();addEventListener('hashchange',route);
 }).catch(()=>{app.innerHTML='<div class="band"><p class="warn">Could not load the group list. Please refresh the page.</p></div>'});
 }
