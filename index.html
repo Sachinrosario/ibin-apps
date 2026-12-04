@@ -170,7 +170,7 @@ function render(){
         ${e.gis?`<p class="gis"><b>GIS software:</b> ${esc(e.gis)}</p>`:""}
         <div class="row">
           <a class="btn primary" href="${esc(e.published?e.web:e.preview)}" target="_blank" rel="noopener">${e.published?'Use it online':'Preview online (private link)'}</a>
-          <a class="btn" href="${base}/tag/${tag}" target="_blank" rel="noopener" ${e.published?'':'aria-disabled="true" tabindex="-1"'}>All files on GitHub</a>
+          ${e.downloads.length?`<a class="btn" href="${base}/tag/${tag}" target="_blank" rel="noopener" ${e.published?'':'aria-disabled="true" tabindex="-1"'}>All files on GitHub</a>`:''}
         </div>
         <div class="dl">${groups}</div>
         ${e.published?'':`<p class="pending">The download buttons switch on when this version's files are on GitHub.</p>`}

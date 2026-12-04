@@ -1,8 +1,45 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-12-04",
   "owner": "Sachinrosario",
   "releasesRepo": "ibin-apps",
   "apps": [
+    {
+      "name": "Jeeva Suchaka",
+      "icon": "apps/jeeva-suchaka.png",
+      "origin": "AI photo identification from IBIN, School of Ecology and Conservation, UAS Bangalore: Vihanga Suchaka (1,415 birds of India) and Patanga Suchaka (1,011 butterflies and 1,111 moths), 2020. The original trained models were recovered from the 2024 server backup.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "AI photo identification",
+      "editions": [
+        {
+          "id": "jeeva-suchaka",
+          "key": "v1",
+          "label": "Version 1 (2026)",
+          "versionName": "Version 1",
+          "version": "1.0.0",
+          "released": "2026-12-04",
+          "published": true,
+          "summary": "Upload a photo and get the three most likely species with a confidence percentage. A checker model first makes sure the photo shows a bird, or a butterfly or moth; then the original 2020 identifier names it, with an option to let all five original models vote. Runs inside your browser, so photos never leave your device. More groups of organisms are shown as tiles and will switch on as their models are trained.",
+          "facts": [
+            "1,415 birds",
+            "1,011 butterflies",
+            "1,111 moths",
+            "Original 2020 models",
+            "Works on phones",
+            "Photos stay on your device"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/jeeva-suchaka/",
+          "preview": "",
+          "downloads": [],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-04",
+              "text": "First release: the recovered Vihanga Suchaka and Patanga Suchaka models (EfficientNet, 5 per group, with their bird and butterfly checkers) run in the browser; 22 group tiles, with birds, butterflies and moths live."
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Andaman Mapping",
       "icon": "apps/andaman-mapping.png",
