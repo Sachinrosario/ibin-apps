@@ -4,50 +4,6 @@
   "releasesRepo": "ibin-apps",
   "apps": [
     {
-      "name": "Jeeva Suchaka",
-      "icon": "apps/jeeva-suchaka.png",
-      "origin": "AI photo identification from IBIN, School of Ecology and Conservation, UAS Bangalore: Vihanga Suchaka (1,415 birds of India) and Patanga Suchaka (1,011 butterflies and 1,111 moths), 2020. The original trained models were recovered from the 2024 server backup.",
-      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
-      "category": "AI photo identification",
-      "editions": [
-        {
-          "id": "jeeva-suchaka",
-          "key": "v1",
-          "label": "Version 1 (2026)",
-          "versionName": "Version 1",
-          "version": "1.1.0",
-          "released": "2026-12-04",
-          "published": true,
-          "summary": "Upload a photo and get the three most likely species with a confidence percentage. A checker model first makes sure the photo shows a bird, or a butterfly or moth; then all five original 2020 models vote, as on the old servers. Save each sighting with its date and place, see them on a map and download them as a spreadsheet. Every species has a page with its current Catalogue of Life name, IUCN Red List status, DNA records and a GBIF distribution map. Runs inside your browser, so photos never leave your device.",
-          "facts": [
-            "1,415 birds",
-            "2,122 butterflies & moths",
-            "5 original models vote",
-            "Current names",
-            "IUCN status & DNA",
-            "Distribution maps",
-            "My sightings",
-            "Works on phones"
-          ],
-          "web": "https://sachinrosario.github.io/ibin-apps/jeeva-suchaka/",
-          "preview": "",
-          "downloads": [],
-          "changes": [
-            {
-              "version": "1.1.0",
-              "date": "2026-12-04",
-              "text": "All five original models now vote on every photo. Butterflies and moths share one tile (one Patanga Suchaka model covers both). Date and place for each sighting, My sightings with a map and spreadsheet download, and a page for every species with its current Catalogue of Life name (75 bird and 104 butterfly/moth names changed since 2020, old names in brackets), IUCN Red List status, NCBI/BOLD DNA records and a GBIF distribution map."
-            },
-            {
-              "version": "1.0.0",
-              "date": "2026-12-04",
-              "text": "First release: the recovered Vihanga Suchaka and Patanga Suchaka models (EfficientNet, 5 per group, with their bird and butterfly checkers) run in the browser; 22 group tiles, with birds, butterflies and moths live."
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Andaman Mapping",
       "icon": "apps/andaman-mapping.png",
       "origin": "Andaman Mapping: Distribution, Taxonomy & Diversity of Plants of Andaman (2015). Andaman Resource Assessment and Mapping, School of Ecology and Conservation, UAS Bangalore, with the Botanical Survey of India and partners.",

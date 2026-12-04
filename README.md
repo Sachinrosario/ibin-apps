@@ -4,7 +4,6 @@ Finished apps only. Source code and raw data live in private repositories.
 
 | App | Use online | Download |
 | --- | --- | --- |
-| Jeeva Suchaka — Version 1 (2026), AI photo identification of birds, butterflies and moths | https://sachinrosario.github.io/ibin-apps/jeeva-suchaka/ | Web only |
 | Phyllanthus & Rattans Identification Kit — Version 2 – Updated (2026) | https://sachinrosario.github.io/ibin-apps/phyllanthus-rattans-kit-2/ | [Releases page](https://github.com/Sachinrosario/ibin-apps/releases/tag/phyllanthus-rattans-kit-2-v2.0.0) |
 | Phyllanthus & Rattans Identification Kit — Version 1 – Original (2010) | https://sachinrosario.github.io/ibin-apps/phyllanthus-rattans-kit/ | [Releases page](https://github.com/Sachinrosario/ibin-apps/releases/tag/phyllanthus-rattans-kit-v1.0.1) |
 | Pathanga Suchya — Version 4 – Updated (2026) | https://sachinrosario.github.io/ibin-apps/pathanga-suchya-4/ | [Releases page](https://github.com/Sachinrosario/ibin-apps/releases/tag/pathanga-suchya-4-v4.0.0) |
