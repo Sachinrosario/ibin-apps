@@ -1,0 +1,34 @@
+# Jeeva Suchaka: current names (Catalogue of Life), IUCN status and DNA records for the bird and the
+# butterfly/moth lists. Starts by itself when .github/tools/taxa/jeeva-*.txt changes; results go to branch
+# taxa-<list> as <list>-<part>.json (same tool and format as "Names, status and DNA").
+name: Jeeva Suchaka names
+on:
+  push:
+    branches: [main]
+    paths: [".github/tools/taxa/jeeva-*.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        list: [jeeva-birds, jeeva-lepidoptera]
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look up
+        run: |
+          set -o pipefail; mkdir out
+          python3 .github/tools/taxa_update.py .github/tools/taxa/${{ matrix.list }}.txt out/${{ matrix.list }}-${{ matrix.part }}.json Animalia ${{ matrix.part }}/8 | tail -20
+      - name: Push to branch taxa-<list>
+        run: |
+          cd out
+          for t in 1 2 3 4 5 6 7 8; do
+            rm -rf r && git clone -q --depth 1 -b taxa-${{ matrix.list }} "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" r 2>/dev/null || { mkdir -p r && (cd r && git init -q -b taxa-${{ matrix.list }} && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"); }
+            cp *.json r/ && cd r && git add -A && git -c user.name=ci -c user.email=ci@local commit -qm "names, status, DNA ${{ matrix.list }} part ${{ matrix.part }}" && git push -q origin taxa-${{ matrix.list }} && exit 0
+            cd ..; sleep $((RANDOM % 20 + 5))
+          done; exit 1
