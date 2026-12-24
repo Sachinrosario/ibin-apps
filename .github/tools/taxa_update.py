@@ -1,11 +1,11 @@
 """Current name, threat status and DNA records for a list of scientific names (runs on a GitHub runner).
 usage: python3 taxa_update.py <names.txt> <out.json> <kingdom: Animalia|Plantae> [part/parts]
 Sources (all free, no key):
-  Catalogue of Life (ChecklistBank, latest release 3LR): name match -> status, accepted name, authorship, family, order
+  Catalogue of Life (ChecklistBank, latest release 3LR; unknown spellings through GBIF's v2 matcher): name match -> status, accepted name, authorship, family, order
   GBIF species API: IUCN Red List category of the accepted species (from the IUCN Red List checklist in GBIF)
   NCBI Entrez (nucleotide): all sequences and COI (DNA barcode) sequences of the accepted species
   BOLD Systems public API: barcode records of the accepted species"""
-import json, sys, time, urllib.request, urllib.parse
+import json, sys, time, urllib.request, urllib.parse, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 IN, OUT, KING = sys.argv[1:4]
 names = [l.strip() for l in open(IN) if l.strip()]
@@ -23,32 +23,66 @@ def get(url, js=True, tries=5, to=40):
         except Exception as e:
             err = e; time.sleep(2 + 3 * i)
     print('FAILED', url, err); return None
+XR = '7ddf754f-d193-4cc9-b351-99906754a03b'      # Catalogue of Life (extended release) in GBIF's matcher; same identifiers as ChecklistBank
+_cl = {}
+def classification(tid):
+    if tid not in _cl:
+        c = must(f'https://api.checklistbank.org/dataset/3LR/taxon/{tid}/classification') or []
+        _cl[tid] = {x.get('rank'): (x.get('name') if isinstance(x.get('name'), str) else (x.get('name') or {}).get('scientificName')) for x in c}
+    return _cl[tid]
+def must(url):      # a 404 is an answer (nothing there); anything else that keeps failing is an error, never "not found"
+    err = None
+    for i in range(5):
+        try: return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read())
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return None
+            err = e
+        except Exception as e: err = e
+        time.sleep(2 + 3 * i)
+    raise RuntimeError(f'{url} {err}')
+def auto(n):       # "X y subsp. y" is X y itself
+    w = (n or '').split(); return ' '.join(w[:2]) if len(w) == 4 and w[1] == w[3] else n
+def gbif2(n):
+    return must('https://api.gbif.org/v2/species/match?' + urllib.parse.urlencode({'scientificName': n, 'kingdom': KING, 'checklistKey': XR})) or {}
 def col(n):
-    j = get('https://api.checklistbank.org/dataset/3LR/match/nameusage?' + urllib.parse.urlencode({'scientificName': n, 'kingdom': KING, 'verbose': 'false'}))
-    r = {'col_match': (j or {}).get('type', 'error')}
-    u = (j or {}).get('usage')
-    if not u: return r
-    r['col_id'] = u.get('id'); r['col_status'] = u.get('status')
-    nm_ = lambda x: (x.get('name') if isinstance(x.get('name'), str) else (x.get('name') or {}).get('scientificName')) or x.get('label')
-    au_ = lambda x: x.get('authorship') or (x.get('name') or {}).get('authorship', '') if not isinstance(x.get('name'), str) else (x.get('authorship') or '')
-    r['col_name'] = nm_(u); r['col_author'] = au_(u)
-    acc = u.get('accepted') or (u if u.get('status') == 'accepted' else None)
-    if isinstance(acc, dict):
-        r['accepted'] = nm_(acc); r['accepted_author'] = au_(acc); r['accepted_id'] = acc.get('id')
-    cl = {c.get('rank'): c.get('name') for c in (u.get('classification') or [])}
-    r['family'] = cl.get('family'); r['order'] = cl.get('order'); r['class'] = cl.get('class')
-    if 'accepted' not in r and r['col_status'] in ('synonym', 'ambiguous synonym', 'misapplied'):
-        t = get(f"https://api.checklistbank.org/dataset/3LR/taxon/{u.get('parentId') or ''}") if u.get('parentId') else None
-        if t: r['accepted'] = nm_(t); r['accepted_author'] = au_(t)
+    """The name exactly as written, first in the Catalogue of Life itself. An accepted entry wins; otherwise all entries must lead to one
+    accepted species (a name given to several species is reported, not guessed). Unknown spellings go to GBIF's matcher over the same catalogue."""
+    j = must('https://api.checklistbank.org/dataset/3LR/nameusage?' + urllib.parse.urlencode({'q': n, 'limit': 50})) or {}
+    U = []
+    for u in j.get('result') or []:
+        nm = u.get('name') or {}
+        if (nm.get('scientificName') or '').lower() != n.lower() or u.get('status') == 'misapplied': continue
+        ok = u.get('status') in ('accepted', 'provisionally accepted'); acc = u if ok else (u.get('accepted') or {})
+        if not acc.get('id'): continue
+        cl = classification(acc['id'])
+        if cl.get('kingdom') not in (KING, None): continue
+        an = acc.get('name') or {}
+        U.append({'ok': ok, 'id': u.get('id'), 'status': 'accepted' if ok else u.get('status'), 'name': nm.get('scientificName'), 'author': nm.get('authorship') or '', 'aid': acc['id'], 'acc': auto(an.get('scientificName')), 'aau': an.get('authorship') or '', 'cl': cl})
+    best = [u for u in U if u['ok']] or U
+    if best and len({u['acc'] for u in best}) == 1:
+        u = best[0]; return {'col_match': 'exact', 'col_id': u['id'], 'col_status': u['status'], 'col_name': u['name'], 'col_author': u['author'], 'accepted': u['acc'], 'accepted_author': u['aau'], 'accepted_id': u['aid'], 'family': u['cl'].get('family'), 'order': u['cl'].get('order'), 'class': u['cl'].get('class')}
+    if best: return {'col_match': 'ambiguous', 'col_status': 'the name of several species', 'col_options': sorted({f"{u['name']} {u['author']} = {u['acc']}" for u in best})}
+    g = gbif2(n); u = g.get('usage') or {}; mt = (g.get('diagnostics') or {}).get('matchType') or 'NONE'
+    cl = {c.get('rank'): c.get('name') for c in g.get('classification') or []}
+    r = {'col_match': {'EXACT': 'exact', 'VARIANT': 'variant'}.get(mt, 'higherrank' if u else 'none'), 'family': cl.get('FAMILY'), 'order': cl.get('ORDER'), 'class': cl.get('CLASS')}
+    if u.get('rank') not in ('SPECIES', 'SUBSPECIES', 'VARIETY', 'FORM') or mt not in ('EXACT', 'VARIANT'):
+        r['col_match'] = 'higherrank' if u else 'none'; return r
+    acc = g.get('acceptedUsage') or u
+    r.update(col_id=u.get('key'), col_status=(u.get('status') or 'accepted').lower().replace('_', ' '), col_name=u.get('canonicalName'), col_author=u.get('authorship') or '', accepted=auto(acc.get('canonicalName')), accepted_author=acc.get('authorship') or '', accepted_id=acc.get('key'))
     return r
 def gbif_iucn(n, alt=None):
-    j = get('https://api.gbif.org/v1/species/match?' + urllib.parse.urlencode({'name': n, 'kingdom': KING, 'strict': 'false'}))
-    if alt and alt != n and (not j or j.get('rank') not in ('SPECIES', 'SUBSPECIES')):     # GBIF does not know the new name yet: use the old one
-        j = get('https://api.gbif.org/v1/species/match?' + urllib.parse.urlencode({'name': alt, 'kingdom': KING, 'strict': 'false'}))
-    if not j or not j.get('usageKey') or j.get('rank') not in ('SPECIES', 'SUBSPECIES'): return {}
-    k = j.get('acceptedUsageKey') or j['usageKey']
-    c = get(f'https://api.gbif.org/v1/species/{k}/iucnRedListCategory', tries=2)
-    return {'gbif_key': k, 'gbif_name': j.get('species') or j.get('canonicalName'), 'iucn': (c or {}).get('category'), 'iucn_code': (c or {}).get('code'), 'iucn_taxon': (c or {}).get('scientificName')}
+    r = {}
+    g = gbif2(n)
+    for a in g.get('additionalStatus') or []:
+        if a.get('datasetAlias') == 'IUCN' and (g.get('usage') or {}).get('rank') in ('SPECIES', 'SUBSPECIES'): r.update(iucn=a.get('status'), iucn_code=a.get('statusCode'), iucn_taxon=n)
+    for q in [n] + ([alt] if alt and alt != n else []):      # the older GBIF number, used for common names and BOLD records
+        j = must('https://api.gbif.org/v1/species/match?' + urllib.parse.urlencode({'name': q, 'kingdom': KING, 'strict': 'false'})) or {}
+        if j.get('usageKey') and j.get('rank') in ('SPECIES', 'SUBSPECIES'):
+            k = j.get('acceptedUsageKey') or j['usageKey']; r.update(gbif_key=k, gbif_name=j.get('species') or j.get('canonicalName'))
+            if not r.get('iucn'):
+                c = get(f'https://api.gbif.org/v1/species/{k}/iucnRedListCategory', tries=2) or {}; r.update(iucn=c.get('category'), iucn_code=c.get('code'), iucn_taxon=c.get('scientificName'))
+            break
+    return r
 import threading
 _lk = threading.Lock(); _last = [0.0]
 def _slot():      # NCBI: at most 3 requests a second from one address
@@ -75,11 +109,11 @@ def one(n):
     except Exception as e: r['col_error'] = repr(e)
     acc = r.get('accepted') or SPELL.get(n, n)
     acc2 = ' '.join(acc.split()[:2]) if acc else n
-    r.update(gbif_iucn(acc2, n))
+    try: r.update(gbif_iucn(acc2, n))
+    except Exception as e: r['gbif_error'] = repr(e)
     r.update(ncbi(acc2, n)); r.update(bold(acc2)); r['dna_name'] = acc2
     print('done', n, flush=True)
     return n, r, acc2
-print('sample', json.dumps(get('https://api.checklistbank.org/dataset/3LR/match/nameusage?' + urllib.parse.urlencode({'scientificName': names[0], 'kingdom': KING})))[:1500])
 res = {}
 with ThreadPoolExecutor(6) as ex:
     out = list(ex.map(one, names))
@@ -89,3 +123,6 @@ from collections import Counter
 print(Counter(r.get('col_status') for r in res.values())); print(Counter(r.get('iucn') for r in res.values()))
 for n, r in res.items():
     if (r.get('accepted') or n) != n: print('NAME', n, '->', r.get('accepted'), '|', r.get('col_status'))
+bad = sum(1 for r in res.values() if 'col_error' in r or 'gbif_error' in r)
+print(Counter(r.get('col_match') for r in res.values()), bad, 'with errors')
+if bad > max(3, len(res) * .01): raise SystemExit(f'{bad} of {len(res)} names could not be looked up: the services are not answering properly, so nothing is kept')

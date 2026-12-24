@@ -50,12 +50,10 @@ INDIA = {'eng': 'English', 'hin': 'Hindi', 'kan': 'Kannada', 'tam': 'Tamil', 'te
          'ori': 'Odia', 'ory': 'Odia', 'pan': 'Punjabi', 'san': 'Sanskrit', 'urd': 'Urdu', 'asm': 'Assamese', 'nep': 'Nepali', 'kok': 'Konkani', 'sat': 'Santali', 'mni': 'Manipuri',
          'brx': 'Bodo', 'doi': 'Dogri', 'kas': 'Kashmiri', 'mai': 'Maithili', 'snd': 'Sindhi', 'lus': 'Mizo', 'kha': 'Khasi', 'grt': 'Garo', 'tcy': 'Tulu', 'new': 'Newari', 'bho': 'Bhojpuri', 'sin': 'Sinhala',
          'en': 'English', 'hi': 'Hindi', 'kn': 'Kannada', 'ta': 'Tamil', 'te': 'Telugu', 'ml': 'Malayalam', 'mr': 'Marathi', 'bn': 'Bengali', 'gu': 'Gujarati', 'or': 'Odia', 'pa': 'Punjabi', 'sa': 'Sanskrit', 'ur': 'Urdu', 'as': 'Assamese', 'ne': 'Nepali'}
-def col_id(name):
-    j = get('https://api.checklistbank.org/dataset/3LR/match/nameusage?' + urllib.parse.urlencode({'scientificName': name, 'kingdom': KING, 'verbose': 'false'})) or {}
-    u = j.get('usage') or {}
-    if u.get('status') == 'accepted': return u.get('id')
-    for c in u.get('classification') or []:
-        if c.get('status') == 'accepted' and c.get('rank') in ('species', 'subspecies', 'variety', 'form'): return c.get('id')
+def col_id(name):      # the accepted entry with exactly this name, if there is one
+    j = get('https://api.checklistbank.org/dataset/3LR/nameusage?' + urllib.parse.urlencode({'q': name, 'limit': 50})) or {}
+    for u in j.get('result') or []:
+        if ((u.get('name') or {}).get('scientificName') or '').lower() == name.lower() and u.get('status') in ('accepted', 'provisionally accepted'): return u.get('id')
     return None
 def synonyms(cids):
     out = []
@@ -140,3 +138,5 @@ with ThreadPoolExecutor(6) as ex:
 json.dump(res, open(OUT, 'w'), ensure_ascii=False, indent=0)
 print('failed requests:', len(FAILS), '| entries with errors:', sum(1 for r in res.values() if any(k.endswith('_error') for k in r)))
 print('synonyms for', sum(1 for r in res.values() if r.get('syn')), '| common names for', sum(1 for r in res.values() if r.get('cm')), '| DNA for', sum(1 for r in res.values() if (r.get('ncbi') or {}).get('all')), '| BOLD for', sum(1 for r in res.values() if r.get('bold')))
+bad = sum(1 for r in res.values() if any(k.endswith('_error') for k in r))
+if bad > max(5, len(res) * .01): raise SystemExit(f'{bad} of {len(res)} names could not be looked up: the services are not answering properly, so nothing is kept')
