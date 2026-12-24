@@ -435,7 +435,7 @@ function tabTax(B, D) {
   const lnk = (u, t) => `<a href="${u}" target="_blank" rel="noopener" style="color:#00e">${t}</a>`;
   if (D.kind === 'S') { const u = NOWN.get(D.key); const nm = upKey(D.row);
     if (u) { const dna = u[7] || nm;
-      card.innerHTML = `<b>Name in 2005:</b> <i>${esc(nm)}</i><br><b>Catalogue of Life (2026):</b> <i>${esc(u[0] || nm)}</i> ${esc(u[1])} &nbsp;[${esc(u[0] ? (u[2] === 'accepted' ? 'accepted' : u[2] + ' of the name above') : u[2])}]` +
+      card.innerHTML = `<b>Name in 2005:</b> <i>${esc(nm)}</i><br><b>Catalogue of Life (2026):</b> <i>${esc(u[0] || nm)}</i> ${esc(u[1])} &nbsp;[${esc(u[0] ? (u[2] === 'accepted' ? 'accepted' : 'the 2005 name is ' + (/^[aeiou]/.test(u[2]) ? 'an ' : 'a ') + u[2]) : u[2])}]` +
         (u[3] ? `<br><b>Family now:</b> ${esc(u[3])}` : '') + `<br><b>IUCN Red List now:</b> ${esc(u[4] || 'not assessed / not found')}` +
         (D.ex ? (() => { const x = D.ex, g = t => 'https://www.ncbi.nlm.nih.gov/nuccore/?term=' + encodeURIComponent('"' + x.nn + '"[Organism]' + (t ? ' AND ' + t : ''));
             return `<br><b>DNA barcodes</b> (GenBank${x.nn !== dna ? ', filed as <i>' + esc(x.nn) + '</i>' : ''}; checked ${esc(x.d || '')}): ${lnk(g(''), x.n[0] + ' sequences')} &middot; rbcL ${lnk(g('rbcL[All Fields]'), x.n[1])} &middot; matK ${lnk(g('matK[All Fields]'), x.n[2])} &middot; ITS ${lnk(g('"internal transcribed spacer"[All Fields]'), x.n[3])} &middot; trnH-psbA ${lnk(g('"trnH-psbA"[All Fields]'), x.n[4])}` +
@@ -603,13 +603,13 @@ function extraPanel(B, D, what) {
     let h = `<div style="font:bold 12px var(--arial);color:#7d0000;margin-bottom:4px">Synonyms now &ndash; Catalogue of Life (2026)</div>`;
     if (!x) h += '<div>The name is not known to the Catalogue of Life at species level, so it has no synonyms there.</div>';
     else { h += `<div style="margin-bottom:4px"><b>Accepted name:</b> <i>${esc(acc)}</i> ${esc(u[1] || '')}</div>`;
-      h += x.s.length ? x.s.map(([n, a, k]) => `<div title="${k}">${k === 'homotypic' ? '&equiv;' : k === 'misapplied' ? '&ne;' : '='} <i>${esc(n)}</i> ${esc(a)}${k === 'misapplied' ? ' (misapplied)' : ''}</div>`).join('') + `<div style="margin-top:6px;color:#555;font-size:11px">&equiv; same type (homotypic) &nbsp; = different type (heterotypic) &middot; ${x.s.length} names</div>` : '<div>No synonyms are listed.</div>'; }
+      h += x.s.length ? x.s.map(([n, a, k]) => `<div title="${k}">${k === 'homotypic' ? '&equiv;' : k === 'misapplied' ? '&ne;' : '='} <i>${esc(n)}</i> ${esc(a)}${k === 'misapplied' ? ' (misapplied)' : ''}</div>`).join('') + `<div style="margin-top:6px;color:#555;font-size:11px">&equiv; same type (homotypic) &nbsp; = different type (heterotypic) &middot; ${x.s.length} name${x.s.length === 1 ? '' : 's'}</div>` : '<div>No synonyms are listed.</div>'; }
     box.innerHTML = h;
   } else {
     let h = `<div style="font:bold 12px var(--arial);color:#7d0000;margin-bottom:4px">Common names now &ndash; GBIF (2026)</div>`;
     if (!x || !x.c.length) h += '<div>No common names in English or the languages of India are recorded today for this plant.</div>';
     else { let last = ''; for (const [l, n, src] of x.c) { if (l !== last) { h += `<div style="margin-top:4px;color:#008080;font-weight:bold">${esc(l)}</div>`; last = l; } h += `<div title="${esc(src)}">${esc(n)}</div>`; }
-      h += `<div style="margin-top:6px;color:#555;font-size:11px">${x.c.length} names &middot; sources shown when you hold the mouse on a name</div>`; }
+      h += `<div style="margin-top:6px;color:#555;font-size:11px">${x.c.length} name${x.c.length === 1 ? '' : 's'} &middot; sources shown when you hold the mouse on a name</div>`; }
     box.innerHTML = h;
   }
   B.append(box);
