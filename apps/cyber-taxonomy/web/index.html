@@ -29,6 +29,8 @@ table.dt{border-collapse:collapse;font:bold 11px Verdana,Arial,sans-serif;font-f
 table.dt th{background:#804040;color:#fff;text-align:left;border:1px solid #000;height:33px;padding:0 3px}
 table.dt td{border:1px solid #808080;padding:0 3px;height:33px}
 table.dt .a{background:#ccb8b0}table.dt .b{background:#dfd0cc}
+/* touch screens: taller rows, so that a finger hits the right name */
+@media (pointer:coarse){.pick,#side .row{line-height:26px!important}#floras .row{line-height:20px!important}#history .row{line-height:20px!important}#glist{height:236px!important}#slist{height:300px!important}#slist .lst{height:280px!important}}
 </style></head>
 <body>
 <script src="classic.js"></script>
