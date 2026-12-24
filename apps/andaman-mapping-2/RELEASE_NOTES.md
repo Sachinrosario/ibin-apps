@@ -1,4 +1,6 @@
-## Andaman Mapping – Version 2 – Updated (2.0.3)
+## Andaman Mapping – Version 2 – Updated (2.0.4)
+
+2.0.4: 191 of the 340 plant names that were left to check are settled against the Catalogue of Life and GBIF: misspellings are corrected (Casuarina equisetfolia is Casuarina equisetifolia) and old names show the current one (Eugenia jambolana is Syzygium cumini). 149 names still need a taxonomist; where one name has been given to several plants, the page now lists them.
 
 2.0.3: island names in the map's "Go to" list are written in full (the 2015 database cut them at 15 letters, for example "Barren hot spri", "Batti Maly", "Interview"), and the note on a plant whose name is left for a taxonomist to check now explains why in plain words. Found by installing and testing the Windows installer. Everything else is as before.
 

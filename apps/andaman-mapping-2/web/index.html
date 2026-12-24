@@ -138,10 +138,11 @@ const SP = C.sp.map(r => {
   const s = {id, genus: r[1], name15, fam: C.fams[r[3]], hab: r[4].map(i => C.habits[i]), mask: r[5], fl: r[6], rep: r[7], code: n ? n[0] : 0};
   s.cur = n && n[0] === 2 ? n[1] : name15;
   s.auth = n && n[0] !== 3 ? n[2] : ''; s.key = n && n[3] ? n[3] : ''; s.gfam = n && n[0] !== 3 ? n[4] : ''; s.sug = n && n[0] === 3 ? n[1] : ''; s.why = n && n[0] === 3 ? ({'no species match': 'GBIF found no species with this spelling (a misspelling, a genus-only record or a name GBIF does not list)', 'accepted name is not a species': 'GBIF accepts this name only above species level (genus, hybrid or variety)'}[n[2]] || n[2]) : '';
+  s.via = n && n[0] === 2 && n[5] ? n[5] : '';
   s.changed = s.cur !== name15;
   const dd = D.d[id] || [[], [], [], []];
   s.cm = dd[0]; s.syn = dd[1];
-  s.fCur = fold(s.cur); s.f15 = fold(name15); s.fGen = fold(s.genus); s.fFam = fold(s.fam);
+  s.fCur = fold(s.cur + (s.via ? ' ' + s.via : '')); s.f15 = fold(name15); s.fGen = fold(s.genus); s.fFam = fold(s.fam);
   s.fCm = fold(s.cm.map(c => c[1]).join(' | ')); s.fSyn = fold(s.syn.map(x => x[0]).join(' | '));
   s.hay = [s.fCur, s.f15, s.fGen, s.fFam, s.hab.join(' '), s.fCm, s.fSyn].join(' | ');
   return s;
@@ -298,8 +299,8 @@ const exBtns = id => `<div class="row"><span class="lead" style="margin:0">GIS e
 const mapsToClean = [];
 function nameBlock(s) {
   const gb = s.key ? `<a href="https://www.gbif.org/species/${s.key}" target="_blank" rel="noopener">GBIF ${esc(s.key)}</a>` : '';
-  if (s.code === 2) return `<div class="note ok"><b>Name updated in 2026.</b> Current accepted name: <i>${esc(s.cur)}</i> ${esc(s.auth.replace(s.cur, '').trim())}. The 2015 program used <b><i>${esc(s.name15)}</i></b>. ${gb}</div>`;
-  if (s.code === 1) return `<div class="note ok">Name confirmed against the GBIF Backbone (Catalogue of Life) in 2026: ${esc(s.auth)}. ${gb}</div>`;
+  if (s.code === 2) return `<div class="note ok"><b>Name updated in 2026.</b> Current accepted name: <i>${esc(s.cur)}</i> ${esc(s.auth.replace(s.cur, '').trim())}. The 2015 program used <b><i>${esc(s.name15)}</i></b>${s.via ? ', a misspelling of <i>' + esc(s.via) + '</i>' : ''}. ${gb}</div>`;
+  if (s.code === 1) return `<div class="note ok">Name confirmed against GBIF and the Catalogue of Life in 2026: ${esc(s.auth)}. ${gb}</div>`;
   if (s.code === 3) return `<div class="note"><b>Name left as in 2015 for a taxonomist to check.</b> ${esc(s.why)}${s.sug ? ' · GBIF suggests: <i>' + esc(s.sug) + '</i>' : ''}</div>`;
   return `<div class="note">This entry names a genus only (“${esc(s.name15)}”), so it was not matched.</div>`;
 }
@@ -390,7 +391,7 @@ function viewChanges(app) {
   Everything from Version 1 is still here: the same ${plural(SP.length, 'plant', 'plants')}, ${plural(C.grids.length, 'grid', 'grids')}, local names, synonyms and distribution records.</div>
   <div class="tabs"><button class="chip" data-t="new">Updated names (${nw.length})</button><button class="chip" data-t="check">To check (${ck.length})</button><button class="chip" data-t="genus">Genus-level (${gn.length})</button></div>
   <div class="row"><input class="fi" id="cf" placeholder="Filter this list…" style="flex:1;min-width:200px"><button class="btn alt sm" id="cdl">Download all as CSV</button></div><div class="tw" style="margin-top:10px;max-height:640px"><table class="t" id="ct"></table></div>
-  <p class="lead" style="margin-top:12px">Names were matched automatically. Where the match was uncertain (a spelling variant, no species match, or an accepted name that is not a species) the 2015 name is kept and listed under “To check”.</p>`;
+  <p class="lead" style="margin-top:12px">Names were matched automatically. Clear misspellings are corrected. Where one name has been given to several plants, or no close spelling is known, the 2015 name is kept and listed under “To check” with the possible plants.</p>`;
   const draw = () => {
     document.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === chTab));
     const f = fold($('#cf').value), l = lists[chTab].filter(s => !f || (s.fCur + ' ' + s.f15 + ' ' + s.fFam).includes(f));

@@ -65,6 +65,14 @@ const ok = (name, cond, extra) => { if (process.env.V) console.log((cond?"PASS "
     const ids = await p.evaluate(() => SP.map(s => s.id)); let fail = [];
     for (const id of ids.filter((_, i) => i % 4 === 0)) { await p.evaluate(id => { location.hash = '#/s/' + id; }, id); await p.waitForTimeout(30); if (!(await p.evaluate(() => document.querySelector('#app').innerText.length > 150))) fail.push(id); }
     ok('every 4th of the ' + ids.length + ' plant pages opens', !fail.length, fail.slice(0, 5).join(','));
+    // names settled in 2.0.4
+    const nm = await p.evaluate(() => { const g = n => SP.find(s => s.name15 === n); return { cas: g('Casuarina equisetfolia').cur, bre: g('Eugenia jambolana').cur, alata: g('Terminalia alata').code + ' ' + g('Terminalia alata').why, id: g('Eugenia jambolana').id, idc: g('Casuarina equisetfolia').id, left: SP.filter(s => s.code === 3).length, bad: SP.filter(s => s.code === 2 && !/^[A-Z][a-z-]+ (× )?[a-z-]+/.test(s.cur)).length }; });
+    ok('a misspelt 2015 name is corrected', nm.cas === 'Casuarina equisetifolia', nm.cas);
+    ok('an old name shows the current one', nm.bre === 'Syzygium cumini', nm.bre);
+    ok('a name shared by several plants says which plants', /^3 .*Terminalia elliptica/.test(nm.alata), nm.alata);
+    ok('every updated name is a proper plant name', nm.bad === 0 && nm.left < 200, nm.left + ' left to check');
+    await go('#/s/' + nm.id); ok('its page shows the note with the 2015 name', /Name updated in 2026/.test(await text('.note')) && /Eugenia jambolana/.test(await text('.note')));
+    ok('search by the corrected spelling finds it', (await (async () => { await go('#/'); return q('equisetifolia'); })()) > 0);
     // map
     await go('#/map'); await p.waitForTimeout(1200);
     ok('the map page opens', (await count('#mm')) > 0);
