@@ -34,7 +34,7 @@ const name = id => { const r = row(id); return r ? r[c('complete')].replace(/\s+
 const files = id => IF[G[grp].dir][name(id).toLowerCase()] || {htm: [], img: []};
 const path = (f) => [G[grp].dir, folder(cur), f].map(encodeURIComponent).join('/');
 const folder = id => { const n = name(id).toLowerCase(); return (Object.keys(IF[G[grp].dir]).includes(n) ? n : n); };
-function realFolder() { return Object.keys(IF[G[grp].dir]).find(k => k === name(cur).toLowerCase()); }
+function realFolder() { return files(cur).dir; }
 function start() {
   img(U + 'top.png', 0, 0); img(U + 'status.png', 0, 743);
   banner = img(U + 'banner.png', 0, 38);

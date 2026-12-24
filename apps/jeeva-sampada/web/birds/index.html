@@ -186,7 +186,7 @@ function showImages() {
 }
 function showHtml() {
   const h = BD.hp[cur];
-  if (h) window.open('Html/' + encodeURIComponent(h) + '/' + encodeURIComponent(h) + '.htm', '_blank');
+  if (h) window.open('Html/' + ((BD.hu || {})[h] || h + '/' + h + '.htm').split('/').map(encodeURIComponent).join('/'), '_blank');
 }
 function showDist() {
   const d = win(U + 'b_dist.png', 78, 40, 942, 703, {onclose: () => { child = null; }}); openChild(d);

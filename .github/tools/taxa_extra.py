@@ -6,7 +6,7 @@ Sources (all free, no key):
   NCBI Entrez (nucleotide): all sequences, and the plant DNA-barcode regions rbcL, matK, ITS and trnH-psbA
     (with KINGDOM=Animalia: COI, 16S, EF-1a and wingless)
   BOLD Systems public barcode records, counted through GBIF (BOLD's own API refuses cloud computers)"""
-import json, sys, time, glob, os, threading, urllib.request, urllib.parse
+import json, re, sys, time, glob, os, threading, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 SRC, OUT = sys.argv[1:3]
 KING = os.environ.get('KINGDOM') or 'Plantae'
@@ -37,6 +37,7 @@ for n, r in T.items():
     if r.get('col_match') in ('higherrank', 'none', 'error') and len((r.get('accepted') or r.get('col_name') or '').split()) < 2: continue
     cid = r.get('accepted_id') or (r.get('col_id') if r.get('col_status') == 'accepted' else None)
     dna = r.get('dna_name') or ' '.join(n.split()[:2])
+    if '(' in dna: w = re.sub(r' \([^)]*\)', '', r.get('accepted') or n).split(); dna = ' '.join(w[:2])      # "Anopheles (Cellia) subpictus" is filed as Anopheles subpictus
     k = dna
     t = tasks.setdefault(k, {'dna': dna, 'cids': set(), 'gbif': r.get('gbif_key'), 'old': set()})
     if cid: t['cids'].add(cid)

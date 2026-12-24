@@ -1,3 +1,11 @@
+## Jeeva Sampada – 1.11.2
+
+### What is fixed in 1.11.2
+- **Insects:** the web page and pictures of all 526 predators and parasitoids now open (their folder names differed from the program's list in capital letters, which only Windows ignores).
+- **Crop Pests, Natural Enemies & Pollinators:** 1,103 picture and document names corrected.
+- **Birds, Freshwater fishes & shell fishes, Mammals, Snakes, Domestic Animals:** 11 bird pages, 34 mollusc pages, 11 mammal and snake pictures and 2 domestic animal photographs that did not open now do; 28 links inside the original web pages corrected.
+- Every page, document and picture that a species button can open in the animal and marine databases (19,081 files) was checked against the files.
+
 ## Jeeva Sampada – 1.11.1
 
 ### What is fixed in 1.11.1
