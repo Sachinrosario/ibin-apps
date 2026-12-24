@@ -1956,6 +1956,70 @@
       "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
       "editions": [
         {
+          "id": "jeeva-sampada-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The Version 1 screens of all eleven databases, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. Open a species and press Names today for its current name, family, IUCN Red List status, synonyms, common names, and DNA records in GenBank and BOLD. Plant Resources opens Sasya Sampada Version 2. Pictures, films and web pages are fetched online, so the installers are small. Domestic breeds, silkworm breeds and the 37,700 microbial strains are shown as in Version 1.",
+          "facts": [
+            "Same original screens",
+            "14,119 names looked up",
+            "4,373 with another current name",
+            "IUCN status, synonyms, common names",
+            "GenBank and BOLD records",
+            "Small installers"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/jeeva-sampada-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "JeevaSampada2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "JeevaSampada2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "JeevaSampada2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "JeevaSampada2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "JeevaSampada2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Current names in brackets and the Names today card added to the Version 1 databases."
+            }
+          ]
+        },
+        {
           "id": "jeeva-sampada",
           "key": "v1",
           "label": "Version 1 – Original (2026 rebuild)",
