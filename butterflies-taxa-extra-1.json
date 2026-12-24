@@ -1,0 +1,15230 @@
+{
+"Abisara echeria": {
+"dna": "Abisara echeria",
+"syn": [
+[
+"Abisara coriolanus",
+"Fabricius, 1793",
+"heterotypic"
+],
+[
+"Abisara echerius",
+"Moore, 1901",
+"heterotypic"
+],
+[
+"Abisara lemeepauli",
+"Lemée, 1950",
+"heterotypic"
+],
+[
+"Abisara lydda",
+"Hewitson, 1865",
+"heterotypic"
+],
+[
+"Abisara meta",
+"Fruhstorfer, 1904",
+"heterotypic"
+],
+[
+"Abisara odin",
+"Fabricius, 1793",
+"heterotypic"
+],
+[
+"Abisara xenodice",
+"Hübner, 1816",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 14,
+"COI": 8,
+"16S": 4,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Abisara echerius",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Abisara prunosa": {
+"dna": "Abisara prunosa",
+"syn": [
+[
+"Abisara fraterna",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Abisara suffusa",
+"Moore, 1882",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Abisara prunosa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Acraea terpsicore": {
+"dna": "Acraea terpsicore",
+"syn": [
+[
+"Papilio terpsichore",
+"(Linnaeus, 1758)",
+"homotypic"
+],
+[
+"Papilio terpsicore",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Acraea bankoides",
+"Carpenter, 1935",
+"heterotypic"
+],
+[
+"Acraea cephea",
+"Cramer, 1782",
+"heterotypic"
+],
+[
+"Acraea cephea",
+"Hübner, 1816",
+"heterotypic"
+],
+[
+"Acraea subjanisca",
+"Dufrane, 1945",
+"heterotypic"
+],
+[
+"Papilio violae",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Acraea serena",
+"Fabricius, 1775",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tawny Coster",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"হরিনছড়া",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"कृष्णकमलिनी",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"செவ்வந்திச் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 50,
+"COI": 30,
+"16S": 0,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Acraea terpsicore",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Acytolepis puspa": {
+"dna": "Acytolepis puspa",
+"syn": [
+[
+"Polyommatus puspa",
+"Horsfield, 1828",
+"homotypic"
+],
+[
+"Cyaniris cyanescens",
+"de Nicéville, 1890",
+"homotypic"
+],
+[
+"Cyaniris lilacea",
+"Hampson, 1889",
+"homotypic"
+],
+[
+"Acytolepis indochinensis",
+"Eliot & Kawazoe, 1983",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Hedge Blue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ছাতক",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 449,
+"COI": 50,
+"16S": 2,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Acytolepis puspa",
+"bold": 80,
+"checked": "2026-12-24"
+},
+"Aeromachus dubius": {
+"dna": "Aeromachus dubius",
+"syn": [],
+"cm": [
+[
+"English",
+"Dingy Scrub Hopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Aeromachus dubius",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Aeromachus pygmaeus": {
+"dna": "Aeromachus pygmaeus",
+"syn": [
+[
+"Papilio pygmaeus",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Thanaos indistincta",
+"Moore, 1878",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pygmy Scrub Hopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Pygmy Scrub-hopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Aeromachus pygmaeus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Aglais ladakensis": {
+"dna": "Aglais ladakensis",
+"syn": [],
+"cm": [
+[
+"English",
+"Ladakh Tortoiseshell",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 12,
+"COI": 3,
+"16S": 1,
+"EF1a": 0,
+"wingless": 2
+},
+"ncbi_name": "Aglais ladakensis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Albulina pheretinus": {
+"dna": "Albulina pheretinus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Albulina pheretinus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Allotinus panormis": {
+"dna": "Allotinus panormis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Allotinus panormis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Amathuxidia amythaon": {
+"dna": "Amathuxidia amythaon",
+"syn": [
+[
+"Amathuxidia portheus",
+"Felder, C. & Felder, R., 1866",
+"heterotypic"
+],
+[
+"Amathuxidia westwoodi",
+"Butler, 1869",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Koh-I-Noor",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"কোহিনূর",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 388,
+"COI": 7,
+"16S": 0,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Amathuxidia amythaon",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Amblypodia anita": {
+"dna": "Amblypodia anita",
+"syn": [],
+"cm": [
+[
+"English",
+"Purple Leaf Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 4,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Amblypodia anita",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Ampittia dioscorides": {
+"dna": "Ampittia dioscorides",
+"syn": [
+[
+"Hesperia dioscorides",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Cyclopides camertes",
+"Hewitson, 1868",
+"heterotypic"
+],
+[
+"Hesperia maro",
+"Fabricius, 1798",
+"heterotypic"
+],
+[
+"Phemiades ephesus",
+"Hübner, 1823",
+"heterotypic"
+],
+[
+"Thymelicus palemonides",
+"Snellen, 1880",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bush Hopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Bush Hopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 390,
+"COI": 12,
+"16S": 2,
+"EF1a": 5,
+"wingless": 3
+},
+"ncbi_name": "Ampittia dioscorides",
+"bold": 21,
+"checked": "2026-12-24"
+},
+"Ancema carmentalis": {
+"dna": "Ancema carmentalis",
+"syn": [
+[
+"Camena carmentalis",
+"de Nicéville, 1892",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Ancema carmentalis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Anthene emolus": {
+"dna": "Anthene emolus",
+"syn": [
+[
+"Polyommatus emolus",
+"Godart, 1823",
+"homotypic"
+],
+[
+"Lampides balliston",
+"Hübner, 1823",
+"heterotypic"
+],
+[
+"Nacaduba klanga",
+"Corbet, 1938",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Ciliate blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Ciliate Blue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"আয়নদাঁড়ি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 19,
+"COI": 9,
+"16S": 0,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Anthene emolus",
+"bold": 28,
+"checked": "2026-12-24"
+},
+"Apatura chevana": {
+"dna": "Apatura chevana",
+"syn": [
+[
+"Athyma chevana",
+"Moore, 1865",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Apatura chevana",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Apatura sordida": {
+"dna": "Apatura sordida",
+"syn": [
+[
+"Apatura phaenacia",
+"Hewitson, 1869",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 0,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Apatura sordida",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Apharitis epargyros": {
+"dna": "Apharitis epargyros",
+"syn": [
+[
+"Polyommatus epargyros",
+"Eversmann, 1854",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Apharitis epargyros",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Aphnaeus ictis": {
+"dna": "Aphnaeus ictis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Aphnaeus ictis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Aphnaeus syama": {
+"dna": "Aphnaeus syama",
+"syn": [
+[
+"Amblypodia syama",
+"Horsfield, 1829",
+"homotypic"
+],
+[
+"Aphnaeus paroeica",
+"Strand, 1922",
+"heterotypic"
+],
+[
+"Aphnaeus leechi",
+"Strand, 1922",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 27,
+"COI": 20,
+"16S": 0,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Spindasis syama",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Aporia harrietae": {
+"dna": "Aporia harrietae",
+"syn": [],
+"cm": [
+[
+"English",
+"Bhutan Blackvein",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 26,
+"COI": 26,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Aporia harrietae",
+"bold": 27,
+"checked": "2026-12-24"
+},
+"Appias albina": {
+"dna": "Appias albina",
+"syn": [
+[
+"Appias albina pulverobasalis",
+"Joicey & Noakes, 1915",
+"heterotypic"
+],
+[
+"Tachyris agatha",
+"Staudinger, 1889",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Albatross",
+"Catalogue of Life"
+],
+[
+"English",
+"White Albatross",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 27,
+"COI": 19,
+"16S": 4,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Appias albina",
+"bold": 61,
+"checked": "2026-12-24"
+},
+"Appias lalassis": {
+"dna": "Appias lalassis",
+"syn": [
+[
+"Pieris indroides",
+"Honrath, 1890",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Burmese Puffin",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Appias lalassis",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Appias lyncida": {
+"dna": "Appias lyncida",
+"syn": [
+[
+"Appias hippoides",
+"Moore, 1881",
+"heterotypic"
+],
+[
+"Appias latifasciata",
+"Moore, 1881",
+"heterotypic"
+],
+[
+"Pieris eleonora",
+"Boisduval, 1836",
+"heterotypic"
+],
+[
+"Pieris enarete",
+"Boisduval, 1836",
+"heterotypic"
+],
+[
+"Pieris enyo",
+"Boisduval, 1836",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Chocolate Albatross",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 25,
+"COI": 16,
+"16S": 4,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Appias lyncida",
+"bold": 48,
+"checked": "2026-12-24"
+},
+"Appias paulina": {
+"dna": "Appias paulina",
+"syn": [
+[
+"Catophaga paulina minato",
+"Fruhstorfer, 1899",
+"heterotypic"
+],
+[
+"Pieris ega",
+"Boisduval, 1836",
+"heterotypic"
+],
+[
+"Pieris neombo",
+"Boisduval, 1836",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Ceylon Lesser Albatross",
+"Catalogue of Life"
+],
+[
+"English",
+"Christmas Island White",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Albatross",
+"Catalogue of Life"
+],
+[
+"English",
+"Yellow Albatross",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 377,
+"COI": 9,
+"16S": 0,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Appias paulina",
+"bold": 41,
+"checked": "2026-12-24"
+},
+"Araotes lapithis": {
+"dna": "Araotes lapithis",
+"syn": [
+[
+"Myrina lapithis",
+"Moore, 1857",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Witch",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 184,
+"COI": 6,
+"16S": 0,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Araotes lapithis",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Argynnis hyperbius": {
+"dna": "Argynnis hyperbius",
+"syn": [],
+"cm": [
+[
+"English",
+"Indian Fritillary",
+"Catalogue of Life"
+],
+[
+"English",
+"Laced Fritillary",
+"Catalogue of Life"
+],
+[
+"English",
+"Tropical Fritillary",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"রূপসা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 455,
+"COI": 40,
+"16S": 13,
+"EF1a": 8,
+"wingless": 5
+},
+"ncbi_name": "Argynnis hyperbius",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Argyronome laodice": {
+"dna": "Argyronome laodice",
+"syn": [
+[
+"Argynnis laodice",
+"Pallas, 1771",
+"homotypic"
+],
+[
+"Argynnis cethosia",
+"Fabricius, 1783",
+"heterotypic"
+],
+[
+"Argynnis roseata",
+"Schnaider, 1950",
+"heterotypic"
+],
+[
+"Argyronome aspasia",
+"Garbowski",
+"heterotypic"
+],
+[
+"Argynnis flavescens",
+"Schnaider, 1950",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 457,
+"COI": 30,
+"16S": 5,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Argyronome laodice",
+"bold": 23,
+"checked": "2026-12-24"
+},
+"Arhopala adherbal": {
+"dna": "Arhopala adherbal",
+"syn": [
+[
+"Arhopala appianus",
+"Grose-Smith, 1902",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 5,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Arhopala adherbal",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Arhopala agrata": {
+"dna": "Arhopala agrata",
+"syn": [],
+"cm": [
+[
+"English",
+"De Nicéville's Oakblue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 6,
+"COI": 3,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Arhopala agrata",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Arhopala anarte": {
+"dna": "Arhopala anarte",
+"syn": [
+[
+"Amblypodia anarte",
+"Hewitson, 1862",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Arhopala anarte",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Arhopala arata": {
+"dna": "Arhopala arata",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Arhopala arata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Arhopala atrax": {
+"dna": "Arhopala atrax",
+"syn": [
+[
+"Amblypodia atrax",
+"Hewitson, 1862",
+"homotypic"
+],
+[
+"Arhopala hewitsoni",
+"Bethune-Baker, 1903",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian Oakblue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বুটি রাংচিতি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 4,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Arhopala atrax",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Arhopala birmana": {
+"dna": "Arhopala birmana",
+"syn": [
+[
+"Panchala birmana",
+"Moore, 1883",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Burmese Bush Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Myanmarese Bushblue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"মায়ানমারেজ বুশব্লু",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Arhopala birmana",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Arhopala centaurus": {
+"dna": "Arhopala centaurus",
+"syn": [
+[
+"Arhopala corussans",
+"Wood-Mason & de Nicéville, 1880",
+"homotypic"
+],
+[
+"Amblypodia pseudocentaurus",
+"Doubleday, 1847",
+"homotypic"
+],
+[
+"Arhopala dixoni",
+"Eliot, 1978",
+"heterotypic"
+],
+[
+"Papilio centaurus",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Amblypodia eupolis",
+"Miskin, 1890",
+"heterotypic"
+],
+[
+"Amblypodia nakula",
+"Felder, 1860",
+"heterotypic"
+],
+[
+"Arhopala asopus",
+"Waterhouse & Lyell, 1914",
+"heterotypic"
+],
+[
+"Polyommatus helus",
+"Godart, 1823",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Centaur Oakblue",
+"Catalogue of Life"
+],
+[
+"English",
+"Dull Oak-blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Dull Oakblue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"গরান রাংচিতি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 14,
+"COI": 11,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Arhopala centaurus",
+"bold": 12,
+"checked": "2026-12-24"
+},
+"Arhopala diardi": {
+"dna": "Arhopala diardi",
+"syn": [
+[
+"Amblypodia diardi",
+"Hewitson, 1862",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Arhopala diardi",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Arhopala hewitsoni": {
+"dna": "Arhopala hewitsoni",
+"syn": [],
+"cm": [
+[
+"English",
+"Indian Oakblue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বুটি রাংচিতি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Arhopala hewitsoni",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Arhopala perimuta": {
+"dna": "Arhopala perimuta",
+"syn": [
+[
+"Amblypodia perimuta",
+"Moore, 1857",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Yellowdisc Oakblue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 4,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Arhopala perimuta",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Ariadne ariadne": {
+"dna": "Ariadne ariadne",
+"syn": [
+[
+"Papilio ariadne",
+"Linnaeus, 1763",
+"homotypic"
+],
+[
+"Ariadne coryta",
+"Horsfield, 1820",
+"heterotypic"
+],
+[
+"Ergolis coryta",
+"Cramer, 1779",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Angled Castor",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 407,
+"COI": 17,
+"16S": 4,
+"EF1a": 1,
+"wingless": 2
+},
+"ncbi_name": "Ariadne ariadne",
+"bold": 35,
+"checked": "2026-12-24"
+},
+"Arnetta atkinsoni": {
+"dna": "Arnetta atkinsoni",
+"syn": [
+[
+"Isoteinon atkinsoni",
+"Moore, 1878",
+"homotypic"
+],
+[
+"Isoteinon khasianus",
+"Moore, 1878",
+"heterotypic"
+],
+[
+"Isoteinon subtestaceus",
+"Moore, 1878",
+"heterotypic"
+],
+[
+"Pedestes parnaca",
+"Fruhstorfer, 1910",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Atkinson's Bob",
+"Catalogue of Life"
+],
+[
+"English",
+"Black-tufted Bob",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"তিলে ফিরকি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 14,
+"COI": 6,
+"16S": 2,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Arnetta atkinsoni",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Arrhenothrix penicilligera": {
+"dna": "Arrhenothrix penicilligera",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Arrhenothrix penicilligera",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Astictopterus jama": {
+"dna": "Astictopterus jama",
+"syn": [
+[
+"Astictopterus olivascens",
+"Moore, 1878",
+"homotypic"
+],
+[
+"Astictopterus kada",
+"Swinhoe, 1893",
+"heterotypic"
+],
+[
+"Astictopterus permagnus",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Astictopterus quadripunctatus",
+"Swinhoe, 1915",
+"heterotypic"
+],
+[
+"Astictopterus tonkinianus",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Cyclopides henrici",
+"Holland, 1887",
+"heterotypic"
+],
+[
+"Isoteinon melania",
+"Plötz, 1885",
+"heterotypic"
+],
+[
+"Isoteinon subterranea",
+"Plötz, 1884",
+"heterotypic"
+],
+[
+"Tagiades pulligo",
+"Mabille, 1876",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Coon",
+"Catalogue of Life"
+],
+[
+"English",
+"Forest Hopper",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"কুন",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 378,
+"COI": 6,
+"16S": 3,
+"EF1a": 4,
+"wingless": 4
+},
+"ncbi_name": "Astictopterus jama",
+"bold": 16,
+"checked": "2026-12-24"
+},
+"Atrophaneura zaleucus": {
+"dna": "Atrophaneura zaleucus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 7,
+"COI": 6,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Atrophaneura zaleucus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Aulocera swaha": {
+"dna": "Aulocera swaha",
+"syn": [],
+"cm": [
+[
+"English",
+"common satyr",
+"Catalogue of Life"
+],
+[
+"English",
+"The Common Satyr",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 13,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Aulocera swaha",
+"bold": 15,
+"checked": "2026-12-24"
+},
+"Azanus uranus": {
+"dna": "Azanus uranus",
+"syn": [],
+"cm": [
+[
+"English",
+"Dull Babul Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Azanus uranus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Baltia shawii": {
+"dna": "Baltia shawii",
+"syn": [
+[
+"Baltia shawi karakuli",
+"Bang-Haas, 1937",
+"heterotypic"
+],
+[
+"Baltia shawi wyatti",
+"Schulte, 1989",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 232,
+"COI": 5,
+"16S": 0,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Baltia shawii",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Baoris pagana": {
+"dna": "Baoris pagana",
+"syn": [
+[
+"Parnara pagana",
+"de Nicéville, 1887",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Figure-of-eight Swift",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Baoris pagana",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Baorisa philippina": {
+"dna": "Baorisa philippina",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Baorisa philippina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Bassarona iva": {
+"dna": "Bassarona iva",
+"syn": [
+[
+"Adolias iva",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Euthalia iva",
+"(Moore, 1857)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"grand duke",
+"Catalogue of Life"
+],
+[
+"English",
+"Himalayan Grand Duke",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Bassarona iva",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Belenois aurota": {
+"dna": "Belenois aurota",
+"syn": [],
+"cm": [
+[
+"English",
+"African Caper White",
+"Catalogue of Life"
+],
+[
+"English",
+"Brown-Veined White",
+"Catalogue of Life"
+],
+[
+"English",
+"Brownveined White",
+"Catalogue of Life"
+],
+[
+"English",
+"Caper White",
+"Catalogue of Life"
+],
+[
+"English",
+"Pioneer",
+"Catalogue of Life"
+],
+[
+"English",
+"Pioneer White",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"गौरांग",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கொக்கிக் குறி வெள்ளையன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 34,
+"COI": 31,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Belenois aurota",
+"bold": 214,
+"checked": "2026-12-24"
+},
+"Bibasis anadi": {
+"dna": "Bibasis anadi",
+"syn": [
+[
+"Choaspes anadi",
+"de Nicéville, 1883",
+"homotypic"
+],
+[
+"Ismene purpurea",
+"Riley & Godfrey, 1925",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Bibasis anadi",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Bibasis iluska": {
+"dna": "Bibasis iluska",
+"syn": [
+[
+"Ismene mahintha",
+"Moore, 1874",
+"homotypic"
+],
+[
+"Ismene iluska",
+"Hewitson, 1867",
+"homotypic"
+],
+[
+"Ismene rubrocincta",
+"Mabille, 1891",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Bibasis iluska",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Bibasis sena": {
+"dna": "Bibasis sena",
+"syn": [
+[
+"Goniloba sena",
+"Moore, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Orangetail Awl",
+"Catalogue of Life"
+],
+[
+"English",
+"Orangetail Awlet",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"লেঞ্জা পাখুই",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 367,
+"COI": 5,
+"16S": 0,
+"EF1a": 1,
+"wingless": 2
+},
+"ncbi_name": "Bibasis sena",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Bindahara phocides": {
+"dna": "Bindahara phocides",
+"syn": [
+[
+"Hesperia phocides",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Myrina camorta",
+"Hewitson, 1863",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Sword-tailed Flash",
+"Catalogue of Life"
+],
+[
+"English",
+"The Plane",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 366,
+"COI": 6,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Bindahara phocides",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Bothrinia chennellii": {
+"dna": "Bothrinia chennellii",
+"syn": [
+[
+"Cyaniris chennellii",
+"de Nicéville, 1884",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Hedge Cupid",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Bothrinia chennellii",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Byasa alcinous": {
+"dna": "Byasa alcinous",
+"syn": [
+[
+"Papilio alcinous bradanus",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Papilio alcinous loochooanus",
+"Rothschild, 1896",
+"heterotypic"
+],
+[
+"Papilio alcinous nagasakii",
+"Fruhstorfer, 1906",
+"heterotypic"
+],
+[
+"Papilio alcinous pacifica",
+"Martin, 1921",
+"heterotypic"
+],
+[
+"Papilio alcinous var. intermedia",
+"Oberthür, 1907",
+"heterotypic"
+],
+[
+"Papilio alcinous var. nana",
+"Draeseke, 1923",
+"heterotypic"
+],
+[
+"Papilio alcinous veris",
+"Sheljuzhko, 1913",
+"heterotypic"
+],
+[
+"Papilio confusus var. decora",
+"Oberthür, 1907",
+"heterotypic"
+],
+[
+"Papilio confusus var. parvummaculatus",
+"Draeseke, 1923",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Chinese Windmill",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 462,
+"COI": 22,
+"16S": 11,
+"EF1a": 7,
+"wingless": 1
+},
+"ncbi_name": "Byasa alcinous",
+"bold": 16,
+"checked": "2026-12-24"
+},
+"Byasa latreillei": {
+"dna": "Byasa latreillei",
+"syn": [
+[
+"Papilio latreillei genestieri",
+"Oberthür, 1918",
+"heterotypic"
+],
+[
+"Papilio latreillei robus",
+"Jordan, 1928",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Rose Windmill",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"গোলাপী উইণ্ডমিল",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 22,
+"COI": 14,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Byasa latreillei",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Byasa polla": {
+"dna": "Byasa polla",
+"syn": [],
+"cm": [
+[
+"English",
+"De Niceville's Windmill",
+"Catalogue of Life"
+],
+[
+"English",
+"De Nicéville's Windmill",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 7,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Byasa polla",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Caleta caleta": {
+"dna": "Caleta caleta",
+"syn": [
+[
+"Lycaena caleta",
+"Hewitson, 1876",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Angled Pierrot",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 378,
+"COI": 10,
+"16S": 4,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Caleta caleta",
+"bold": 9,
+"checked": "2026-12-24"
+},
+"Callerebia kalinda": {
+"dna": "Callerebia kalinda",
+"syn": [
+[
+"Erebia kalinda",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Callerebia chitralica",
+"Evans, 1923",
+"heterotypic"
+],
+[
+"Erebia afghana",
+"Goltz, 1937",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 375,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Erebia kalinda",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Callerebia nirmala": {
+"dna": "Callerebia nirmala",
+"syn": [
+[
+"Erebia nirmala",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Callerebia cashapa",
+"Moore, 1882",
+"heterotypic"
+],
+[
+"Callerebia intermedia",
+"Moore, 1882",
+"heterotypic"
+],
+[
+"Callerebia kala",
+"Evans, 1924",
+"heterotypic"
+],
+[
+"Callerebia materta",
+"Fruhstorfer, 1916",
+"heterotypic"
+],
+[
+"Callerebia reducta",
+"Evans, 1924",
+"heterotypic"
+],
+[
+"Callerebia scandina",
+"Fruhstorfer, 1916",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"common argus",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Callerebia nirmala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Calliana pieridoides": {
+"dna": "Calliana pieridoides",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 1,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Calliana pieridoides",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Caltoris cahira": {
+"dna": "Caltoris cahira",
+"syn": [
+[
+"Baoris austeni",
+"Moore, 1883",
+"homotypic"
+],
+[
+"Baoris cara",
+"Evans, 1932",
+"heterotypic"
+],
+[
+"Baoris carna",
+"Evans, 1926",
+"heterotypic"
+],
+[
+"Caltoris onchisa",
+"Swinhoe, 1893",
+"heterotypic"
+],
+[
+"Pamphila fallacina",
+"Mabille, 1891",
+"heterotypic"
+],
+[
+"Hesperia cahira",
+"Moore, 1877",
+"homotypic"
+],
+[
+"Baoris confuciana",
+"Evans, 1937",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Colon Swift",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 30,
+"COI": 15,
+"16S": 3,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Caltoris cahira",
+"bold": 14,
+"checked": "2026-12-24"
+},
+"Caltoris kumara": {
+"dna": "Caltoris kumara",
+"syn": [
+[
+"Hesperia kumara",
+"Moore, 1878",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blank Swift",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সাফা জহুর",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 1,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Caltoris kumara",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Caltoris plebeia": {
+"dna": "Caltoris plebeia",
+"syn": [
+[
+"Parnara plebeia",
+"de Nicéville, 1887",
+"homotypic"
+],
+[
+"Pamphila mormo",
+"Mabille, 1893",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tufted Swift",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Caltoris plebeia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Capila lidderdali": {
+"dna": "Capila lidderdali",
+"syn": [
+[
+"Chaetocneme lidderdali",
+"Elwes, 1888",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lidderdale's Dawnfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Ringed Dawnfly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 5,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Capila lidderdali",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Caprona agama": {
+"dna": "Caprona agama",
+"syn": [
+[
+"Pyrgus agama",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Abaratha mettasuta",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Abaratha saraya",
+"Doherty, 1886",
+"heterotypic"
+],
+[
+"Abaratha siamica",
+"Swinhoe, 1907",
+"heterotypic"
+],
+[
+"Caprona pelias",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Caprona pelligera",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Pterygospidea erosula",
+"Felder, C. & Felder, R., 1867",
+"heterotypic"
+],
+[
+"Pterygospidea syrichthus",
+"Felder, C. & Felder, R., 1867",
+"heterotypic"
+],
+[
+"Tagiades danae",
+"Plötz, 1884",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spotted Angle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 3,
+"16S": 1,
+"EF1a": 1,
+"wingless": 2
+},
+"ncbi_name": "Caprona agama",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Carcharodus floccifera": {
+"dna": "Carcharodus floccifera",
+"syn": [
+[
+"Hesperia floccifera",
+"Zeller, 1847",
+"homotypic"
+],
+[
+"Carcharodus alchymillae",
+"Hemming, 1936",
+"heterotypic"
+],
+[
+"Carcharodus imperator",
+"Hemming, 1934",
+"heterotypic"
+],
+[
+"Carcharodus pyrenaicus",
+"Picard, 1948",
+"heterotypic"
+],
+[
+"Erynnis australiformis",
+"Verity, 1919",
+"heterotypic"
+],
+[
+"Erynnis fulvipinnulis",
+"Verity, 1924",
+"heterotypic"
+],
+[
+"Erynnis oberthuri",
+"Verity, 1919",
+"heterotypic"
+],
+[
+"Hesperia gemina",
+"Lederer, 1852",
+"heterotypic"
+],
+[
+"Papilio alchymillae",
+"Hübner",
+"heterotypic"
+],
+[
+"Reverdinus autumnalis",
+"Verity, 1940",
+"heterotypic"
+],
+[
+"Spilothyrus postaltheae",
+"Verity, 1934",
+"heterotypic"
+],
+[
+"Spilothyrus siccior",
+"Verity, 1934",
+"heterotypic"
+],
+[
+"Papilio altheae",
+"Hübner, 1803",
+"heterotypic"
+],
+[
+"Reverdinus rungsi",
+"Picard, 1948",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tufted Marbled Skipper",
+"EUNIS Biodiversity Database"
+]
+],
+"ncbi": {
+"all": 73,
+"COI": 69,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Carcharodus floccifera",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Castalius calice": {
+"dna": "Castalius calice",
+"syn": [
+[
+"Lycaena calice",
+"Hopffer, 1855",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Castalius calice",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Catapaecilma dolicatum": {
+"dna": "Catapaecilma dolicatum",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Catapaecilma dolicatum",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Catapaecilma subochrea": {
+"dna": "Catapaecilma subochrea",
+"syn": [
+[
+"Catapoecilma subochrea",
+"Elwes, 1892",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Yellow Tinsel",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Catapaecilma subochrea",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Catopsilia pomona": {
+"dna": "Catopsilia pomona",
+"syn": [
+[
+"Papilio crocale",
+"Cramer, [1775]",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Emigrant",
+"Catalogue of Life"
+],
+[
+"English",
+"Lemon Emigrant",
+"Catalogue of Life"
+],
+[
+"English",
+"Lemon Migrant",
+"Catalogue of Life"
+],
+[
+"English",
+"Lemon Migrant Butterfly",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"পায়রাচালি",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"भटक्या",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"කහවන් පිමි-සැරියා",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கொன்னை வெள்ளையன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 157,
+"COI": 129,
+"16S": 10,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Catopsilia pomona",
+"bold": 340,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus affinis": {
+"dna": "Celaenorrhinus affinis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celaenorrhinus affinis",
+"bold": null,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus aspersa": {
+"dna": "Celaenorrhinus aspersa",
+"syn": [
+[
+"Celaenorrhinus clitus",
+"de Nicéville, 1891",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Large Streaked Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 10,
+"COI": 5,
+"16S": 3,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Celaenorrhinus aspersa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus dhanada": {
+"dna": "Celaenorrhinus dhanada",
+"syn": [
+[
+"Plesioneura dhanada",
+"Moore, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Yellow-banded Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celaenorrhinus dhanada",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus morena": {
+"dna": "Celaenorrhinus morena",
+"syn": [],
+"cm": [
+[
+"English",
+"Evans' Spotted Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celaenorrhinus morena",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus patula": {
+"dna": "Celaenorrhinus patula",
+"syn": [
+[
+"Celaenorrhinus chinensis",
+"Swinhoe, 1907",
+"heterotypic"
+],
+[
+"Celaenorrhinus pluscula",
+"Leech, 1894",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Flash Spotted Flat",
+"Catalogue of Life"
+],
+[
+"English",
+"Large-spotted Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 6,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Celaenorrhinus patula",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus pulomaya": {
+"dna": "Celaenorrhinus pulomaya",
+"syn": [
+[
+"Plesioneura pulomaya",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Celaenorrhinus pila",
+"Tytler, 1915",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"multi-spotted flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celaenorrhinus pulomaya",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus ratna": {
+"dna": "Celaenorrhinus ratna",
+"syn": [
+[
+"Celaenorrhinus clio",
+"Mabille, 1914",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Ratna Flat",
+"Catalogue of Life"
+],
+[
+"English",
+"Tytler's Multi-spotted Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celaenorrhinus ratna",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celaenorrhinus sumitra": {
+"dna": "Celaenorrhinus sumitra",
+"syn": [
+[
+"Plesioneura sumitra",
+"Moore, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Moore's Spotted Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celaenorrhinus sumitra",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celastrina cardia": {
+"dna": "Celastrina cardia",
+"syn": [
+[
+"Lycaena cardia",
+"Felder, 1860",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celastrina cardia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Celastrina hugelii": {
+"dna": "Celastrina hugelii",
+"syn": [],
+"cm": [
+[
+"English",
+"Large Hedge Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celastrina hugelii",
+"bold": 21,
+"checked": "2026-12-24"
+},
+"Celatoxia albidisca": {
+"dna": "Celatoxia albidisca",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Celatoxia albidisca",
+"bold": null,
+"checked": "2026-12-24"
+},
+"Cepora nadina": {
+"dna": "Cepora nadina",
+"syn": [
+[
+"Huphina nama eunama",
+"Fruhstorfer, 1903",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lesser Gull",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"COI": 9,
+"16S": 4,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Cepora nadina",
+"bold": 14,
+"checked": "2026-12-24"
+},
+"Cethosia cyane": {
+"dna": "Cethosia cyane",
+"syn": [
+[
+"Papilio cyane",
+"Drury, 1773",
+"homotypic"
+],
+[
+"Cethosia symbiblis",
+"Hübner, 1818",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Leopard Lacewing Butterfly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 48,
+"COI": 14,
+"16S": 2,
+"EF1a": 1,
+"wingless": 3
+},
+"ncbi_name": "Cethosia cyane",
+"bold": 24,
+"checked": "2026-12-24"
+},
+"Chamunda chamunda": {
+"dna": "Chamunda chamunda",
+"syn": [
+[
+"Plesioneura chamunda",
+"Moore, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Crescent Spotted Flat",
+"Catalogue of Life"
+],
+[
+"English",
+"Olive Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 275,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Chamunda chamunda",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Charana mandarinus": {
+"dna": "Charana mandarinus",
+"syn": [
+[
+"Myrina mandarinus",
+"Hewitson, 1863",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Mandarin Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 359,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Charana mandarinus",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Charaxes bernardus": {
+"dna": "Charaxes bernardus",
+"syn": [
+[
+"Papilio bernardus",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Doxocopa epilais",
+"Hübner, 1819",
+"heterotypic"
+],
+[
+"Nymphalis polyxo",
+"Godart, 1824",
+"heterotypic"
+],
+[
+"Papilio polyxena",
+"Cramer",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tawny Rajah",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"হিংগলবাজ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 406,
+"COI": 19,
+"16S": 2,
+"EF1a": 6,
+"wingless": 8
+},
+"ncbi_name": "Charaxes bernardus",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Charaxes kahruba": {
+"dna": "Charaxes kahruba",
+"syn": [
+[
+"Haridra kahruba",
+"Moore, 1895",
+"homotypic"
+],
+[
+"Charaxes lunawara",
+"Doherty, 1886",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Variegated Rajah",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Charaxes kahruba",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Charaxes solon": {
+"dna": "Charaxes solon",
+"syn": [
+[
+"Papilio solon",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Charaxes epifabius",
+"Fruhstorfer, 1914",
+"heterotypic"
+],
+[
+"Papilio thersander",
+"Donovan, 1825",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Black Rajah",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"রেশমবাজ",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கறுப்புச் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 77,
+"COI": 25,
+"16S": 1,
+"EF1a": 7,
+"wingless": 14
+},
+"ncbi_name": "Charaxes solon",
+"bold": 24,
+"checked": "2026-12-24"
+},
+"Cheritra jafra": {
+"dna": "Cheritra jafra",
+"syn": [
+[
+"Myrina jafra",
+"Godart, 1823",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Cheritra jafra",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Chersonesia risa": {
+"dna": "Chersonesia risa",
+"syn": [
+[
+"Cyrestis risa",
+"Doubleday",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Maplet",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 6,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Chersonesia risa",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Chilasa agestor": {
+"dna": "Chilasa agestor",
+"syn": [
+[
+"Chilasa agestor inaokai",
+"Funahashi, 2003",
+"heterotypic"
+],
+[
+"Chilasa agestor moritai",
+"Shinkai, 1996",
+"heterotypic"
+],
+[
+"Chilasa agestor teruyoae",
+"Shinkai, 1996",
+"heterotypic"
+],
+[
+"Papilio agestor agestorides",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Papilio agestor chiraghshahi",
+"Bang-Haas, 1933",
+"heterotypic"
+],
+[
+"Papilio agestor cresconius",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Papilio agestor galbanus",
+"Bang-Haas, 1935",
+"heterotypic"
+],
+[
+"Papilio agestor kuangtungensis",
+"Mell, 1935",
+"heterotypic"
+],
+[
+"Papilio agestor matsumurae",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Papilio agestor ouvrardi",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Papilio agestor senchalus",
+"Fruhstorfer, 1909",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tawny Mime",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"চিলেখাগড়া",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 12,
+"COI": 9,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Chilasa agestor",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Chilasa paradoxa": {
+"dna": "Chilasa paradoxa",
+"syn": [
+[
+"Papilio paradoxus niasicus",
+"Rothschild, 1895",
+"heterotypic"
+],
+[
+"Papilio telearchus",
+"Hewitson, 1852",
+"heterotypic"
+],
+[
+"Papilio telesicles",
+"Felder, 1864",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Great Blue Mime",
+"Catalogue of Life"
+],
+[
+"English",
+"Great Mime",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 7,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Chilasa paradoxa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Chliaria kina": {
+"dna": "Chliaria kina",
+"syn": [
+[
+"Hypolycaena kina",
+"Hewitson, 1869",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 7,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Chliaria kina",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Choaspes benjaminii": {
+"dna": "Choaspes benjaminii",
+"syn": [
+[
+"Hesperia benjaminii",
+"Guérin-Méneville, 1843",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian Awlking",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 377,
+"COI": 12,
+"16S": 8,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Choaspes benjaminii",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Choaspes xanthopogon": {
+"dna": "Choaspes xanthopogon",
+"syn": [
+[
+"Hesperia xanthopogon",
+"Kollar, 1844",
+"homotypic"
+],
+[
+"Choaspes similis",
+"Evans, 1932",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"similar awlking",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Choaspes xanthopogon",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Chrysozephyrus dumoides": {
+"dna": "Chrysozephyrus dumoides",
+"syn": [
+[
+"Zephyrus dumoides",
+"Tytler, 1915",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Small Green Hairstreak",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Chrysozephyrus dumoides",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Chrysozephyrus khasia": {
+"dna": "Chrysozephyrus khasia",
+"syn": [
+[
+"Zephyrus khasia",
+"de Nicéville, 1890",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Chrysozephyrus khasia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Chrysozephyrus syla": {
+"dna": "Chrysozephyrus syla",
+"syn": [
+[
+"Thecla syla",
+"Kollar, 1848",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Silver Hairstreak",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Chrysozephyrus syla",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Cirrochroa aoris": {
+"dna": "Cirrochroa aoris",
+"syn": [],
+"cm": [
+[
+"English",
+"Large Yeoman",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"পাল্লারাখি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 375,
+"COI": 4,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Cirrochroa aoris",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Clossiana jerdoni": {
+"dna": "Clossiana jerdoni",
+"syn": [
+[
+"Argynnis jerdoni",
+"Lang, 1868",
+"homotypic"
+],
+[
+"Argynnis cashmirensis",
+"Moore, 1874",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Clossiana jerdoni",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Coenonympha myops": {
+"dna": "Coenonympha myops",
+"syn": [
+[
+"Erebia myops",
+"Staudinger, 1881",
+"homotypic"
+],
+[
+"Erebia tekkensis",
+"Staudinger, 1886",
+"heterotypic"
+],
+[
+"Lyela macmahoni",
+"Swinhoe, 1908",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 36,
+"COI": 32,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Coenonympha myops",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Coladenia agnioides": {
+"dna": "Coladenia agnioides",
+"syn": [],
+"cm": [
+[
+"English",
+"Elwes' Pied Flat",
+"Catalogue of Life"
+],
+[
+"English",
+"Scarce Pied Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 11,
+"COI": 4,
+"16S": 4,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Coladenia agnioides",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Colias berylla": {
+"dna": "Colias berylla",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 3,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Colias berylla",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Colias dubia": {
+"dna": "Colias dubia",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Colias dubia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Colias erate": {
+"dna": "Colias erate",
+"syn": [
+[
+"Colias erate benesignata",
+"Sheljuzhko, 1913",
+"heterotypic"
+],
+[
+"Colias erate kavboitzi",
+"Korb, 2005",
+"heterotypic"
+],
+[
+"Colias hyale afghana",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Colias neriene var. chrysodona",
+"Boisduval, 1840",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Eastern Pale Clouded Yellow",
+"National checklists and red lists for European butterflies"
+]
+],
+"ncbi": {
+"all": 144,
+"COI": 73,
+"16S": 14,
+"EF1a": 10,
+"wingless": 1
+},
+"ncbi_name": "Colias erate",
+"bold": 16,
+"checked": "2026-12-24"
+},
+"Colias hyale": {
+"dna": "Colias hyale",
+"syn": [
+[
+"Colias hyale novasinensis",
+"Reissinger, 1989",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pale Clouded Yellow",
+"Catalogue of the Lepidoptera of Belgium"
+],
+[
+"English",
+"pale cloudedyyellow",
+"Belgian Species List"
+]
+],
+"ncbi": {
+"all": 452,
+"COI": 65,
+"16S": 1,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Colias hyale",
+"bold": 160,
+"checked": "2026-12-24"
+},
+"Colias marcopolo": {
+"dna": "Colias marcopolo",
+"syn": [
+[
+"Colias marcopolo f. diana",
+"Schulte, 1989",
+"heterotypic"
+],
+[
+"Colias marcopolo kushana",
+"Wyatt & Omoto, 1966",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 9,
+"COI": 6,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Colias marcopolo",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Colias nina": {
+"dna": "Colias nina",
+"syn": [
+[
+"Colias nina hingstoni",
+"Riley, 1927",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 3,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Colias nina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Colotis amata": {
+"dna": "Colotis amata",
+"syn": [
+[
+"Papilio calais",
+"Cramer, [1775]",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Small Salmon Arab",
+"Catalogue of Life"
+],
+[
+"English",
+"Topaz Arab",
+"Catalogue of Life"
+],
+[
+"English",
+"Topaz Tip",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"पिलूप्रिया",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 45,
+"COI": 37,
+"16S": 6,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Colotis amata",
+"bold": 86,
+"checked": "2026-12-24"
+},
+"Colotis eucharis": {
+"dna": "Colotis eucharis",
+"syn": [],
+"cm": [
+[
+"English",
+"Plain Orange Tip",
+"Catalogue of Life"
+],
+[
+"English",
+"Sulphur Orange Tip",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Colotis eucharis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Colotis phisadia": {
+"dna": "Colotis phisadia",
+"syn": [],
+"cm": [
+[
+"English",
+"Blue Spotted Arab",
+"Catalogue of Life"
+],
+[
+"English",
+"Blue-Spotted Arab",
+"Catalogue of Life"
+],
+[
+"English",
+"Variable Colotis",
+"Catalogue of Life"
+],
+[
+"English",
+"White Arab",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 16,
+"COI": 11,
+"16S": 2,
+"EF1a": 0,
+"wingless": 2
+},
+"ncbi_name": "Colotis phisadia",
+"bold": 7,
+"checked": "2026-12-24"
+},
+"Creon cleobis": {
+"dna": "Creon cleobis",
+"syn": [
+[
+"Polyommatus cleobis",
+"Godart, 1823",
+"homotypic"
+],
+[
+"Amblypodia hypatada",
+"Moore, 1857",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Broad-tail Royal",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 334,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Creon cleobis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Ctenoptilum multiguttata": {
+"dna": "Ctenoptilum multiguttata",
+"syn": [],
+"cm": [
+[
+"English",
+"Multi-spot Angle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ctenoptilum multiguttata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Cupitha purreea": {
+"dna": "Cupitha purreea",
+"syn": [
+[
+"Pamphila purreea",
+"Moore, 1877",
+"homotypic"
+],
+[
+"Cupitha alara",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Cupitha tympanifera",
+"Moore, 1884",
+"heterotypic"
+],
+[
+"Pamphila lycorias",
+"Mabille, 1893",
+"heterotypic"
+],
+[
+"Pamphila verruca",
+"Mabille, 1889",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Wax Dart",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 372,
+"COI": 5,
+"16S": 2,
+"EF1a": 2,
+"wingless": 3
+},
+"ncbi_name": "Cupitha purreea",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Curetis dentata": {
+"dna": "Curetis dentata",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Curetis dentata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Cyaniris albidisca": {
+"dna": "Cyaniris albidisca",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Cyaniris albidisca",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Cyaniris melaenoides": {
+"dna": "Cyaniris melaenoides",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Cyaniris melaenoides",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Cyaniris semiargus": {
+"dna": "Cyaniris semiargus",
+"syn": [
+[
+"Papilio semiargus",
+"von Rottemburg, 1775",
+"homotypic"
+],
+[
+"Cyaniris anticoobsoleta",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris brunnescens",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris c-nigrum",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris claracaerulea",
+"Verity, 1943",
+"heterotypic"
+],
+[
+"Cyaniris dentata",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris excessa",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris initia",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris lineata",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Cyaniris semiargus",
+"Verity, 1919",
+"heterotypic"
+],
+[
+"Lycaena adnotata",
+"Cabeau, 1923",
+"heterotypic"
+],
+[
+"Lycaena cala",
+"Strand, 1920",
+"heterotypic"
+],
+[
+"Lycaena flavescens",
+"Gillmer, 1909",
+"heterotypic"
+],
+[
+"Lycaena jura",
+"Strand, 1928",
+"heterotypic"
+],
+[
+"Lycaena lutea",
+"Reverdin, 1921",
+"heterotypic"
+],
+[
+"Lycaena pusillargus",
+"Strand, 1920",
+"heterotypic"
+],
+[
+"Lycaena spadae",
+"Hellweger, 1896",
+"heterotypic"
+],
+[
+"Nomiades striata",
+"Wheeler, 1903",
+"heterotypic"
+],
+[
+"Papilio argopoei",
+"Bergstrasser, 1779",
+"heterotypic"
+],
+[
+"Papilio argopoeus",
+"Bergstrasser, 1779",
+"heterotypic"
+],
+[
+"Papilio bizas",
+"Bergstrasser, 1779",
+"heterotypic"
+],
+[
+"Papilio bize",
+"Bergstrasser, 1779",
+"heterotypic"
+],
+[
+"Papilio bizene",
+"Bergstrasser, 1779",
+"heterotypic"
+],
+[
+"Papilio bizenus",
+"Bergstrasser, 1779",
+"heterotypic"
+],
+[
+"Papilio frejus",
+"von Prunner, 1798",
+"heterotypic"
+],
+[
+"Lycaena addenda",
+"Stauder, 1923",
+"heterotypic"
+],
+[
+"Lycaena caeca",
+"Fuchs, 1883",
+"heterotypic"
+],
+[
+"Lycaena caerulescens",
+"Reverdin, 1914",
+"heterotypic"
+],
+[
+"Lycaena caerulescens",
+"Oberthür, 1910",
+"heterotypic"
+],
+[
+"Lycaena crassipuncta",
+"Gillmer, 1909",
+"heterotypic"
+],
+[
+"Lycaena elongata",
+"Gillmer, 1909",
+"heterotypic"
+],
+[
+"Lycaena paucipuncta",
+"Gillmer, 1909",
+"heterotypic"
+],
+[
+"Papilio argiolus",
+"Esper, 1778",
+"heterotypic"
+],
+[
+"Papilio damoetas",
+"Bergstrasser, 1779",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Mazarine Blue",
+"Catalogue of the Lepidoptera of Belgium"
+]
+],
+"ncbi": {
+"all": 580,
+"COI": 170,
+"16S": 0,
+"EF1a": 4,
+"wingless": 2
+},
+"ncbi_name": "Cyaniris semiargus",
+"bold": 223,
+"checked": "2026-12-24"
+},
+"Cyllogenes suradeva": {
+"dna": "Cyllogenes suradeva",
+"syn": [
+[
+"Melanitis suradeva",
+"Moore, 1857",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Cyllogenes suradeva",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Cyrina cyrina": {
+"dna": "Cyrina cyrina",
+"syn": [
+[
+"Hesperia cyrina",
+"Hewitson, 1876",
+"homotypic"
+],
+[
+"Pamphila meleagrina",
+"Elwes & Edwards, 1897",
+"heterotypic"
+],
+[
+"Parnara parca",
+"de Nicéville, 1889",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Cyrina cyrina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Daimio sinica": {
+"dna": "Daimio sinica",
+"syn": [
+[
+"Satarupa narada",
+"Moore, 1884",
+"homotypic"
+],
+[
+"Daimio indica",
+"Evans, 1926",
+"heterotypic"
+],
+[
+"Pterygospidea sinica",
+"Felder, C. & Felder, R., 1862",
+"homotypic"
+],
+[
+"Daimio diversa",
+"Leech, 1890",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Satarupa narada",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Danaus chrysippus": {
+"dna": "Danaus chrysippus",
+"syn": [
+[
+"Danaus (Anosia) petilea",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Papilio chrysippus",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Danais cratippus",
+"Felder, 1860",
+"heterotypic"
+],
+[
+"Danais fuscippus",
+"van Eecke, 1915",
+"heterotypic"
+],
+[
+"Danais lemeemagdalenae",
+"Lemée, 1950",
+"heterotypic"
+],
+[
+"Danaus anomala",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus completa",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus deficiens",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus duplicata",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus duponti",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus hanoiensis",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus impunctata",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus luxurians",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus ornata",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus radiata",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus reducta",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Danaus subreducta",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Limnas klugii",
+"Butler, 1886",
+"heterotypic"
+],
+[
+"Papilio petilia",
+"Stoll, 1790",
+"heterotypic"
+],
+[
+"Danaus bipunctata",
+"Dufrane, 1948",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"African Monarch",
+"Catalogue of Life"
+],
+[
+"English",
+"African Plain Tiger",
+"Catalogue of Life"
+],
+[
+"English",
+"African Queen",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Milkweed Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Tiger",
+"Catalogue of Life"
+],
+[
+"English",
+"Plain Tiger",
+"National checklists and red lists for European butterflies"
+],
+[
+"English",
+"Plain Tiger Butterfly",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"তামট",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"എരിക്കുതപ്പി",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"बिबळ्या कडवा",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"வெந்தய வரியன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 477,
+"COI": 180,
+"16S": 14,
+"EF1a": 34,
+"wingless": 27
+},
+"ncbi_name": "Danaus chrysippus",
+"bold": 298,
+"checked": "2026-12-24"
+},
+"Danaus plexippus": {
+"dna": "Danaus plexippus",
+"syn": [
+[
+"Papilio (Danaus) plexippus",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Danaus (Danaus) americanus",
+"Gunder, 1927",
+"heterotypic"
+],
+[
+"Danaus (Danaus) archippus",
+"Fabricius, 1793",
+"heterotypic"
+],
+[
+"Danaus (Danaus) fumosus",
+"Hulstaert, 1886",
+"heterotypic"
+],
+[
+"Danaus (Danaus) leucoglene",
+"Butler",
+"heterotypic"
+],
+[
+"Danaus (Danaus) nivosus",
+"Gunder, 1927",
+"heterotypic"
+],
+[
+"Danaus (Danaus) pulchra",
+"Strecker, 1900",
+"heterotypic"
+],
+[
+"Danaus obliterata",
+"Dufrane, 1948",
+"heterotypic"
+],
+[
+"Euploea asclepiadis",
+"Fabricius, 1938",
+"heterotypic"
+],
+[
+"Danaus disjuncta",
+"Dufrane, 1948",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"common tiger wanderer",
+"Catalogue of Life"
+],
+[
+"English",
+"Milkweed",
+"Catalogue of Life"
+],
+[
+"English",
+"Milkweed [butterfly]",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Milkweed Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Monarch",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Monarch Butterfly",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Monarch or Milkweed",
+"Catalogue of Life"
+],
+[
+"English",
+"The Milkweed",
+"Catalogue of the Lepidoptera of Belgium"
+]
+],
+"ncbi": {
+"all": 52850,
+"COI": 106,
+"16S": 38,
+"EF1a": 28,
+"wingless": 17
+},
+"ncbi_name": "Danaus plexippus",
+"bold": 227,
+"checked": "2026-12-24"
+},
+"Delias agoranis": {
+"dna": "Delias agoranis",
+"syn": [],
+"cm": [
+[
+"English",
+"Burmese Jezebel",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Delias agoranis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Delias berinda": {
+"dna": "Delias berinda",
+"syn": [],
+"cm": [
+[
+"English",
+"Dark Jezebel",
+"Catalogue of Life"
+],
+[
+"English",
+"Delias berinda",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ডার্ক জেজেবেল",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 10,
+"COI": 4,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Delias berinda",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Delias hyparete": {
+"dna": "Delias hyparete",
+"syn": [
+[
+"Delias hyparete peirene",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Delias hyparete var. mindanaensis",
+"Mitis, 1893",
+"heterotypic"
+],
+[
+"Delias hyparete var. palawanica",
+"Staudinger, 1889",
+"heterotypic"
+],
+[
+"Pieris luzonensis",
+"Felder & Felder, 1862",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Painted Jezebel",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"মৌল কংকা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 35,
+"COI": 12,
+"16S": 3,
+"EF1a": 6,
+"wingless": 1
+},
+"ncbi_name": "Delias hyparete",
+"bold": 72,
+"checked": "2026-12-24"
+},
+"Delias patrua": {
+"dna": "Delias patrua",
+"syn": [],
+"cm": [
+[
+"English",
+"Shan Jezebel",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Delias patrua",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Dercas lycorias": {
+"dna": "Dercas lycorias",
+"syn": [
+[
+"Gonepteryx urania",
+"Butler, 1865",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Plain Sulphur",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 200,
+"COI": 8,
+"16S": 4,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Dercas lycorias",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Deudorix epijarbas": {
+"dna": "Deudorix epijarbas",
+"syn": [
+[
+"Dipsas epijarbas",
+"Moore, 1858",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Cornelian",
+"Catalogue of Life"
+],
+[
+"English",
+"Dark Cornelian",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 382,
+"COI": 20,
+"16S": 3,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Deudorix epijarbas",
+"bold": 24,
+"checked": "2026-12-24"
+},
+"Deudorix perse": {
+"dna": "Deudorix perse",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Deudorix perse",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Dilipa morgiana": {
+"dna": "Dilipa morgiana",
+"syn": [
+[
+"Apatura morgiana",
+"Westwood, 1850",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Golden Emperor",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 380,
+"COI": 5,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Dilipa morgiana",
+"bold": 7,
+"checked": "2026-12-24"
+},
+"Discophora continentalis": {
+"dna": "Discophora continentalis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Discophora continentalis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Discophora sondaica": {
+"dna": "Discophora sondaica",
+"syn": [
+[
+"Discophora tullia",
+"Cramer",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Duffer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 11,
+"COI": 8,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Discophora sondaica",
+"bold": 17,
+"checked": "2026-12-24"
+},
+"Dodona durga": {
+"dna": "Dodona durga",
+"syn": [
+[
+"Dodona albescens",
+"Oberthür, 1896",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Punch",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"COI": 17,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Dodona durga",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Dodona henrici": {
+"dna": "Dodona henrici",
+"syn": [],
+"cm": [
+[
+"English",
+"White Punch",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Dodona henrici",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Echenais telephus": {
+"dna": "Echenais telephus",
+"syn": [
+[
+"Papilio telephus",
+"Cramer, 1775",
+"homotypic"
+],
+[
+"Lemonias alphaea",
+"Hübner, 1806",
+"heterotypic"
+],
+[
+"Erycina timandra",
+"Godart, 1824",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Echenais telephus",
+"bold": 12,
+"checked": "2026-12-24"
+},
+"Elkalyce kala": {
+"dna": "Elkalyce kala",
+"syn": [
+[
+"Everes kala",
+"de Nicéville, 1890",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Everes kala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Elymnias hypermnestra": {
+"dna": "Elymnias hypermnestra",
+"syn": [
+[
+"Papilio hypermnestra",
+"Linnaeus, 1763",
+"homotypic"
+],
+[
+"Elymnias baliensis",
+"Fruhstorfer, 1896",
+"heterotypic"
+],
+[
+"Elymnias epixantha",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Elymnias fraterna",
+"Butler, 1871",
+"heterotypic"
+],
+[
+"Elymnias jynx",
+"Hübner, 1818",
+"heterotypic"
+],
+[
+"Elymnias meridionalis",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Elymnias obfuscata",
+"Riley, 1932",
+"heterotypic"
+],
+[
+"Elymnias orphnia",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Elymnias paraleuca",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Elymnias perpusilla",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Elymnias proterpia",
+"Fruhstorfer, 1896",
+"heterotypic"
+],
+[
+"Elymnias tinctoria",
+"Moore, 1878",
+"heterotypic"
+],
+[
+"Elymnias violetta",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Elymnias leucocyma",
+"Godart, 1823",
+"heterotypic"
+],
+[
+"Elymnias protogenia",
+"Cramer, 1777",
+"heterotypic"
+],
+[
+"Elymnias undularis",
+"Drury, 1773",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Palmfly",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"খয়েরচক",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"ताडपरी",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"பனைச் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 637,
+"COI": 65,
+"16S": 11,
+"EF1a": 40,
+"wingless": 41
+},
+"ncbi_name": "Elymnias hypermnestra",
+"bold": 190,
+"checked": "2026-12-24"
+},
+"Elymnias patna": {
+"dna": "Elymnias patna",
+"syn": [
+[
+"Elymnias berkovitzi",
+"Joicey & Talbot, 1921",
+"heterotypic"
+],
+[
+"Elymnias hanitschi",
+"Martin, 1909",
+"heterotypic"
+],
+[
+"Elymnias patnoides",
+"Moore",
+"heterotypic"
+],
+[
+"Elymnias stictica",
+"Fruhstorfer, 1902",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue-striped Palmfly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Elymnias patna",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Elymnias singhala": {
+"dna": "Elymnias singhala",
+"syn": [],
+"cm": [
+[
+"English",
+"Sri Lankan Palmfly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Elymnias singhala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Enispe euthymius": {
+"dna": "Enispe euthymius",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 365,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Enispe euthymius",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Erites falcipennis": {
+"dna": "Erites falcipennis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Erites falcipennis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euaspa milionia": {
+"dna": "Euaspa milionia",
+"syn": [
+[
+"Myrina milionia",
+"Hewitson, 1869",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"water hairstreak",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 208,
+"COI": 4,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Euaspa milionia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euchrysops cnejus": {
+"dna": "Euchrysops cnejus",
+"syn": [
+[
+"Hesperia cnejus",
+"Fabricius, 1798",
+"homotypic"
+],
+[
+"Catochrysops hapalina",
+"Butler, 1883",
+"heterotypic"
+],
+[
+"Catochrysops theseus",
+"Swinhoe, 1885",
+"heterotypic"
+],
+[
+"Cupido amazara",
+"Kirby",
+"heterotypic"
+],
+[
+"Lycaena samoa",
+"Herrich-Schäffer, 1869",
+"heterotypic"
+],
+[
+"Euchrysops enejus",
+"Waterhouse & Lyell, 1914",
+"heterotypic"
+],
+[
+"Lycaena hypoleuca",
+"Prittwitz, 1867",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Five-spotted Pea-blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Gram Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Spotted Pea-blue",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"பயறு நீலன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 430,
+"COI": 43,
+"16S": 10,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Euchrysops cnejus",
+"bold": 123,
+"checked": "2026-12-24"
+},
+"Euploea algea": {
+"dna": "Euploea algea",
+"syn": [
+[
+"Danais algea",
+"Godart, 1819",
+"homotypic"
+],
+[
+"Betanga dodingensis",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Calliploea violetta",
+"Butler, 1876",
+"heterotypic"
+],
+[
+"Euplaea duponchelii",
+"Boisduval, 1832",
+"heterotypic"
+],
+[
+"Euploea (Crastia) domitia",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea (Crastia) fabricia",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea (Crastia) formavarina",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea (Crastia) latistriga",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea (Crastia) lykoatis",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea (Crastia) oropina",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea abjecta",
+"Butler, 1866",
+"heterotypic"
+],
+[
+"Euploea amycus",
+"Miskin, 1890",
+"heterotypic"
+],
+[
+"Euploea anthracina",
+"Butler, 1886",
+"heterotypic"
+],
+[
+"Euploea belinda",
+"Butler, 1878",
+"heterotypic"
+],
+[
+"Euploea bona",
+"Nakamura, 1929",
+"heterotypic"
+],
+[
+"Euploea dolosa",
+"Butler",
+"heterotypic"
+],
+[
+"Euploea lewa",
+"Doherty, 1891",
+"heterotypic"
+],
+[
+"Euploea orope",
+"Boisduval, 1832",
+"heterotypic"
+],
+[
+"Euploea oropina",
+"Röber, 1891",
+"heterotypic"
+],
+[
+"Euploea pleiades",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Euploea varina",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea walkenaieri",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma astraea",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma bipunctata",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma denticulata",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma louisa",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma ordinata",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma pleiadis",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma siderea",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Rasuma stella",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Euploea geyeri",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Euploea coerti",
+"Kalis, 1933",
+"homotypic"
+],
+[
+"Euploea deione",
+"Westwood, 1848",
+"homotypic"
+],
+[
+"Euploea magnifica",
+"Butler, 1874",
+"heterotypic"
+],
+[
+"Euploea poeyi",
+"Felder, C. & Felder, R., 1865",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Long-branded Blue Crow",
+"Catalogue of Life"
+],
+[
+"English",
+"Long-branded Blue Crow Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Mournful Crow",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"নীল কাওয়া",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 2,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Euploea algea",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euploea crameri": {
+"dna": "Euploea crameri",
+"syn": [
+[
+"Euploea albomaculata",
+"van Eecke, 1914",
+"heterotypic"
+],
+[
+"Euploea crameri",
+"Moore",
+"heterotypic"
+],
+[
+"Euploea johanna",
+"Kirby, 1871",
+"heterotypic"
+],
+[
+"Euploea esperi",
+"Felder, 1862",
+"homotypic"
+],
+[
+"Tronga biseriata",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Euploea bremeri",
+"Felder, C. & Felder, R., 1860",
+"homotypic"
+],
+[
+"Tronga olivacea",
+"Moore, 1883",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 5,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Euploea crameri",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euploea klugii": {
+"dna": "Euploea klugii",
+"syn": [
+[
+"Euploea crassa",
+"Butler, 1866",
+"homotypic"
+],
+[
+"Euploea erichsonii",
+"Felder, C. & Felder, R., 1865",
+"heterotypic"
+],
+[
+"Euploea whitei",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Euploea kollari",
+"Felder, C. & Felder, R., 1865",
+"homotypic"
+],
+[
+"Isamia rothneyi",
+"Moore, 1882",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown King Crow Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"King Crow",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 6,
+"COI": 4,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Euploea klugii",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Euploea mulciber": {
+"dna": "Euploea mulciber",
+"syn": [
+[
+"Papilio mulciber",
+"Cramer, 1777",
+"homotypic"
+],
+[
+"Amaura diocletia",
+"Geyer, 1826",
+"heterotypic"
+],
+[
+"Danais claudia",
+"Godart, 1819",
+"heterotypic"
+],
+[
+"Euploea megilla",
+"Erichson, 1834",
+"heterotypic"
+],
+[
+"Trepsichrois linnaei",
+"Moore, 1883",
+"heterotypic"
+],
+[
+"Trepsichrois mulcibra",
+"Hübner, 1916",
+"heterotypic"
+],
+[
+"Papilio claudius",
+"Fabricius, 1787",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Striped Blue Crow",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"কাওয়া ছড়ি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 44,
+"COI": 19,
+"16S": 5,
+"EF1a": 4,
+"wingless": 3
+},
+"ncbi_name": "Euploea mulciber",
+"bold": 30,
+"checked": "2026-12-24"
+},
+"Euploea sylvester": {
+"dna": "Euploea sylvester",
+"syn": [
+[
+"Papilio sylvester",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Danais coreta",
+"Godart, 1819",
+"heterotypic"
+],
+[
+"Euploea (Stictoploea) scylla",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Euploea consimilis",
+"Felder, C. & Felder, R., 1865",
+"heterotypic"
+],
+[
+"Euploea coreoides",
+"Moore, 1877",
+"heterotypic"
+],
+[
+"Euploea crithon",
+"Miskin, 1890",
+"heterotypic"
+],
+[
+"Euploea dardanoides",
+"Waterhouse & Lyell, 1914",
+"heterotypic"
+],
+[
+"Euploea dardanoides",
+"Carpenter, 1953",
+"heterotypic"
+],
+[
+"Euploea dardanus",
+"Miskin, 1890",
+"heterotypic"
+],
+[
+"Euploea inaequalis",
+"Butler, 1878",
+"heterotypic"
+],
+[
+"Euploea lankana",
+"Moore, 1877",
+"heterotypic"
+],
+[
+"Euploea magnipunctata",
+"Carpenter, 1942",
+"heterotypic"
+],
+[
+"Euploea melpomene",
+"Butler, 1866",
+"heterotypic"
+],
+[
+"Euploea montana",
+"Felder, C. & Felder, R., 1865",
+"heterotypic"
+],
+[
+"Euploea pelor",
+"Doubleday",
+"heterotypic"
+],
+[
+"Euploea peloroides",
+"Joicey & Talbot, 1921",
+"heterotypic"
+],
+[
+"Euploea plateni",
+"Staudinger, 1884",
+"heterotypic"
+],
+[
+"Euploea tristis",
+"Butler, 1886",
+"heterotypic"
+],
+[
+"Euploea melina",
+"Godart, 1819",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Double-branded crow",
+"Catalogue of Life"
+],
+[
+"English",
+"Double-branded Crow Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Two-brand Crow",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"দুক্কি কাওয়া",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"COI": 15,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Euploea sylvester",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Eurema andersoni": {
+"dna": "Eurema andersoni",
+"syn": [
+[
+"Eurema andersoni shimai",
+"Yata & Gaonkar, 1999",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Anderson's Grass Yellow",
+"Catalogue of Life"
+],
+[
+"English",
+"One-spot Grass Yellow",
+"Catalogue of Life"
+],
+[
+"English",
+"One-spot Yellow Grass",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ওয়ান-স্পট গ্রাস ইয়ালো",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 40,
+"COI": 32,
+"16S": 2,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Eurema andersoni",
+"bold": 28,
+"checked": "2026-12-24"
+},
+"Eurema drona": {
+"dna": "Eurema drona",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Eurema drona",
+"bold": null,
+"checked": "2026-12-24"
+},
+"Eurema sari": {
+"dna": "Eurema sari",
+"syn": [],
+"cm": [
+[
+"English",
+"Chocolate Grass Yellow",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"COI": 18,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Eurema sari",
+"bold": 39,
+"checked": "2026-12-24"
+},
+"Euripus consimilis": {
+"dna": "Euripus consimilis",
+"syn": [
+[
+"Diadema consimilis",
+"Westwood, 1850",
+"homotypic"
+],
+[
+"Euripus amala",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Euripus diocletiana",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Euripus gudila",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Euripus hallirothius",
+"Westwood",
+"heterotypic"
+],
+[
+"Euripus sunta",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Euripus torsa",
+"Rhé-Philipe, 1911",
+"heterotypic"
+],
+[
+"Euripus triquilla",
+"Fruhstorfer, 1903",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Painted Courtesan",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 0,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Euripus consimilis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euthalia anosia": {
+"dna": "Euthalia anosia",
+"syn": [],
+"cm": [
+[
+"English",
+"Grey Baron",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"গ্রে ব্যারন",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 2,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Euthalia anosia",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Euthalia evelina": {
+"dna": "Euthalia evelina",
+"syn": [
+[
+"Euthalia cicero",
+"Herbst, 1793",
+"heterotypic"
+],
+[
+"Euthalia laudabilis",
+"Swinhoe, 1890",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 415,
+"COI": 15,
+"16S": 3,
+"EF1a": 3,
+"wingless": 4
+},
+"ncbi_name": "Euthalia evelina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euthalia kesava": {
+"dna": "Euthalia kesava",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Euthalia kesava",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Euthalia mahadeva": {
+"dna": "Euthalia mahadeva",
+"syn": [
+[
+"Euthalia zichri",
+"Butler, 1869",
+"homotypic"
+],
+[
+"Nora indistincta",
+"Butler, 1901",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 2,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Euthalia mahadeva",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Euthalia patala": {
+"dna": "Euthalia patala",
+"syn": [
+[
+"Euthalia doubledayii",
+"Gray, 1846",
+"heterotypic"
+],
+[
+"Euthalia epiona",
+"Moore, 1859",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Grand Duchess",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Euthalia patala",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Euthalia telchinia": {
+"dna": "Euthalia telchinia",
+"syn": [],
+"cm": [
+[
+"English",
+"Blue Baron",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ব্লু ব্যারন",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 379,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Euthalia telchinia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Everes lacturnus": {
+"dna": "Everes lacturnus",
+"syn": [],
+"cm": [
+[
+"English",
+"Indian Cupid",
+"Catalogue of Life"
+],
+[
+"English",
+"Orange-tipped Pea-blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Tailed Grass-blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 31,
+"COI": 27,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Everes lacturnus",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Fabriciana kamala": {
+"dna": "Fabriciana kamala",
+"syn": [
+[
+"Argynnis kamala",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Argynnis cnidia",
+"Felder, 1867",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 8,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Fabriciana kamala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Freyeria trochylus": {
+"dna": "Freyeria trochylus",
+"syn": [
+[
+"Lycaena trochylus",
+"Freyer, 1845",
+"homotypic"
+],
+[
+"Chilades albolunulata",
+"Hayward, 1926",
+"heterotypic"
+],
+[
+"Chilades mandersi",
+"Graves, 1918",
+"heterotypic"
+],
+[
+"Chilades pauper",
+"Bytinski-Salz, 1937",
+"heterotypic"
+],
+[
+"Chilades subtusobsoleta",
+"Graves, 1918",
+"heterotypic"
+],
+[
+"Chilades supraradiata",
+"Wagner, 1931",
+"heterotypic"
+],
+[
+"Lycaena parva",
+"Murray, 1874",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown Grass Jewel",
+"Catalogue of Life"
+],
+[
+"English",
+"Grass Jewel",
+"National checklists and red lists for European butterflies"
+],
+[
+"English",
+"Orange-spotted Grass Jewel",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"சிறிய நீலன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 386,
+"COI": 25,
+"16S": 5,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Freyeria trochylus",
+"bold": 19,
+"checked": "2026-12-24"
+},
+"Gangara thyrsis": {
+"dna": "Gangara thyrsis",
+"syn": [
+[
+"Papilio thyrsis",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Gangara hainana",
+"Sonan, 1920",
+"heterotypic"
+],
+[
+"Gangara yasodara",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Hesperia pandia",
+"Moore, 1857",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Giant Redeye",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"नवशाल रक्तलोचन",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 385,
+"COI": 8,
+"16S": 0,
+"EF1a": 2,
+"wingless": 3
+},
+"ncbi_name": "Gangara thyrsis",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Gomalia elma": {
+"dna": "Gomalia elma",
+"syn": [
+[
+"Pyrgus elma",
+"Trimen, 1862",
+"homotypic"
+],
+[
+"Tavetana jeanneli",
+"Picard, 1948",
+"heterotypic"
+],
+[
+"Gomalia albofasciata",
+"Moore, 1879",
+"homotypic"
+],
+[
+"Gomalia litoralis",
+"Swinhoe, 1884",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"African-marbled Skipper",
+"Catalogue of Life"
+],
+[
+"English",
+"Green-marbled Skipper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 362,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Gomalia elma",
+"bold": 10,
+"checked": "2026-12-24"
+},
+"Gonepteryx mahaguru": {
+"dna": "Gonepteryx mahaguru",
+"syn": [
+[
+"Gonepteryx mahaguru iwateanus",
+"Murayama, 1964",
+"heterotypic"
+],
+[
+"Gonepteryx zaneka",
+"Moore, 1865",
+"heterotypic"
+],
+[
+"Rhodocera alvinda",
+"Blanchard, 1871",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lesser Brimstone",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 6,
+"COI": 6,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Gonepteryx mahaguru",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Graphium agetes": {
+"dna": "Graphium agetes",
+"syn": [
+[
+"Papilio agetes iponus",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio agetes kinabalensis",
+"Tetens & Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio agetes tenuilineatus",
+"Fruhstorfer, 1901",
+"heterotypic"
+],
+[
+"Papilio agetes var. insularis",
+"Staudinger, 1895",
+"heterotypic"
+],
+[
+"Pathysa agetes chinensis",
+"Chou & Li, 1994",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Four-bar Swordtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Fourbar Swordtail",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 7,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Graphium agetes",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Graphium arycles": {
+"dna": "Graphium arycles",
+"syn": [
+[
+"Papilio arycles arycleoides",
+"Fruhstorfer, 1901",
+"heterotypic"
+],
+[
+"Papilio arycles sphinx",
+"Fruhstorfer, 1899",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spotted Jay",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Graphium arycles",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Graphium doson": {
+"dna": "Graphium doson",
+"syn": [
+[
+"Arisbe doson gelap",
+"Page & Treadaway, 2011",
+"heterotypic"
+],
+[
+"Papilio axion",
+"Felder & Felder, 1864",
+"heterotypic"
+],
+[
+"Papilio jason actor",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason ampyx",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason appulejus",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason autronicus",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason eleius",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason gyndes",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason nanus",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio jason perillus",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Papilio jason postianus",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio jason var. eurypylides",
+"Staudinger, 1895",
+"heterotypic"
+],
+[
+"Papilio jason var. evemonides",
+"Honrath, 1884",
+"heterotypic"
+],
+[
+"Papilio jason vulso",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Zetides acheron",
+"Moore, 1885",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Jay",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"নীলাফুটুকী জে",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"মিঞ্জি",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"நாட்டுநீல அழகி",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 99,
+"COI": 51,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Graphium doson",
+"bold": 65,
+"checked": "2026-12-24"
+},
+"Graphium evemon": {
+"dna": "Graphium evemon",
+"syn": [
+[
+"Arisbe evemon lebar",
+"Page & Treadaway, 2011",
+"heterotypic"
+],
+[
+"Papilio evemon albociliatis",
+"Fruhstorfer, 1901",
+"heterotypic"
+],
+[
+"Papilio evemon eventus",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Papilio evemon igneolus",
+"Fruhstorfer, 1901",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Jay Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Lesser Jay",
+"Catalogue of Life"
+],
+[
+"English",
+"Pale Green Triangle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Graphium evemon",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Graphium megarus": {
+"dna": "Graphium megarus",
+"syn": [
+[
+"Papilio megarus fleximacula",
+"Rothschild, 1895",
+"heterotypic"
+],
+[
+"Papilio megarus martinus",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio megarus megapenthes",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio megarus mendicus",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio megarus sagittiger",
+"Fruhstorfer, 1901",
+"heterotypic"
+],
+[
+"Papilio megarus tistaensis",
+"Bang-Haas, 1937",
+"heterotypic"
+],
+[
+"Papilio similis",
+"Lathy, 1899",
+"heterotypic"
+],
+[
+"Paranticopsis megarus tiomanensis",
+"Eliot, 1978",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spotted Zebra",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Graphium megarus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Graphium xenocles": {
+"dna": "Graphium xenocles",
+"syn": [
+[
+"Papilio xenocles f. lunatus",
+"Niepelt, 1927",
+"heterotypic"
+],
+[
+"Papilio xenocles f. neronus",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio xenocles kephisos",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio xenocles lindos",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Papilio xenocles xenoclides",
+"Fruhstorfer, 1902",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Great Zebra",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 14,
+"COI": 10,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Graphium xenocles",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Halpe homolea": {
+"dna": "Halpe homolea",
+"syn": [
+[
+"Halpe ceylonica",
+"Moore, 1878",
+"homotypic"
+],
+[
+"Hesperia homolea",
+"Hewitson, 1868",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian ace",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Halpe homolea",
+"bold": 10,
+"checked": "2026-12-24"
+},
+"Halpe porus": {
+"dna": "Halpe porus",
+"syn": [
+[
+"Hesperia porus",
+"Mabille, 1876",
+"homotypic"
+],
+[
+"Halpe beturina",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Halpe moorei",
+"Watson, 1893",
+"heterotypic"
+],
+[
+"Halpe teliga",
+"Swinhoe, 1893",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bispot Banded Ace",
+"Catalogue of Life"
+],
+[
+"English",
+"Moore's Ace",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বাইস্পট ব্যান্ডেড এস্",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 369,
+"COI": 6,
+"16S": 2,
+"EF1a": 3,
+"wingless": 3
+},
+"ncbi_name": "Halpe porus",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Hasora anura": {
+"dna": "Hasora anura",
+"syn": [
+[
+"Hasora china",
+"Evans, 1949",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Slate Awl",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 6,
+"COI": 6,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hasora anura",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Hasora taminatus": {
+"dna": "Hasora taminatus",
+"syn": [
+[
+"Coeliades taminatus",
+"Hübner, 1818",
+"homotypic"
+],
+[
+"Hesperia butleri",
+"Aurivillius, 1897",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"White Banded Awl",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hasora taminatus",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Helcyra hemina": {
+"dna": "Helcyra hemina",
+"syn": [
+[
+"Helycra hemina",
+"Hewitson, 1864",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"White Emperor",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 378,
+"COI": 1,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Helcyra hemina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Heliophorus brahma": {
+"dna": "Heliophorus brahma",
+"syn": [
+[
+"Ilerda brahma",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Ilerda hybrida",
+"Tytler, 1912",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Golden Sapphire",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 4,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Heliophorus brahma",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Herona marathus": {
+"dna": "Herona marathus",
+"syn": [],
+"cm": [
+[
+"English",
+"Yellow Pasha",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 381,
+"COI": 6,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Herona marathus",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Hestinalis nama": {
+"dna": "Hestinalis nama",
+"syn": [
+[
+"Diadema nama",
+"Doubleday, 1844",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Circe",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 391,
+"COI": 9,
+"16S": 6,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Hestinalis nama",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Horaga albimacula": {
+"dna": "Horaga albimacula",
+"syn": [
+[
+"Sithon albimacula",
+"Wood-Mason & De Nicéville, 1881",
+"homotypic"
+],
+[
+"Horaga viola",
+"Moore, 1882",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Violet Onyx",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Horaga albimacula",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Horaga syrinx": {
+"dna": "Horaga syrinx",
+"syn": [
+[
+"Myrina syrinx",
+"Felder, 1860",
+"homotypic"
+],
+[
+"Horaga moulmeina",
+"Moore, 1883",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Ambon Onyx",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Horaga syrinx",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Hypermnestra helios": {
+"dna": "Hypermnestra helios",
+"syn": [
+[
+"Hypermnestra helios ariana",
+"Wyatt, 1961",
+"heterotypic"
+],
+[
+"Hypermnestra helios buschirica",
+"Bang-Haas, 1938",
+"heterotypic"
+],
+[
+"Hypermnestra helios christophi",
+"Bang-Haas, 1938",
+"heterotypic"
+],
+[
+"Hypermnestra helios hyrcana",
+"Sheljuzhko, 1956",
+"heterotypic"
+],
+[
+"Hypermnestra helios intermedia",
+"Verity, 1911",
+"heterotypic"
+],
+[
+"Hypermnestra helios var. maxima",
+"Groum-Grshimailo, 1890",
+"heterotypic"
+],
+[
+"Parnassius balucha",
+"Moore, 1906",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Desert Apollo",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 332,
+"COI": 14,
+"16S": 4,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Hypermnestra helios",
+"bold": 13,
+"checked": "2026-12-24"
+},
+"Hypolycaena erylus": {
+"dna": "Hypolycaena erylus",
+"syn": [
+[
+"Polyommatus erylus",
+"Godart, 1823",
+"homotypic"
+],
+[
+"Hypolycaena andamana",
+"Moore, 1877",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Tit",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"টংসা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 10,
+"COI": 5,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hypolycaena erylus",
+"bold": 15,
+"checked": "2026-12-24"
+},
+"Idea hypermnestra": {
+"dna": "Idea hypermnestra",
+"syn": [
+[
+"Hestia linteata",
+"Butler, 1879",
+"homotypic"
+],
+[
+"Hestia lynceus",
+"Distant, 1882",
+"heterotypic"
+],
+[
+"Hestia hypermnestra",
+"Westwood, 1848",
+"homotypic"
+],
+[
+"Euloea fumana",
+"Boisduval, 1848",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Malayan Tree Nymph",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 4,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Idea hypermnestra",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Ideopsis vulgaris": {
+"dna": "Ideopsis vulgaris",
+"syn": [
+[
+"Danais vulgaris",
+"Butler, 1874",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Glassy Tiger",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 15,
+"COI": 10,
+"16S": 1,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Ideopsis vulgaris",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Iolaus luculentus": {
+"dna": "Iolaus luculentus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Iolaus luculentus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Iraota rochana": {
+"dna": "Iraota rochana",
+"syn": [
+[
+"Amblypodia rochana",
+"Horsfield, 1829",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Scarce Silverstreak Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 361,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Iraota rochana",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Issoria lathonia": {
+"dna": "Issoria lathonia",
+"syn": [
+[
+"Papilio lathonia",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Argynnis ardens",
+"Jachontov, 1911",
+"heterotypic"
+],
+[
+"Argynnis fervida",
+"Fritsch, 1912",
+"heterotypic"
+],
+[
+"Argynnis hungarica",
+"Aigner-Abafi, 1906",
+"heterotypic"
+],
+[
+"Argynnis melaena",
+"Spuler, 1901",
+"heterotypic"
+],
+[
+"Argynnis neopina",
+"Wize, 1930",
+"heterotypic"
+],
+[
+"Argynnis paradoxa",
+"Fuchs, 1899",
+"heterotypic"
+],
+[
+"Argynnis pupillata",
+"Van Mellaerts, 1929",
+"heterotypic"
+],
+[
+"Argynnis triangularis",
+"Reverdin, 1921",
+"heterotypic"
+],
+[
+"Argynnis valdensis",
+"Esper, 1800",
+"heterotypic"
+],
+[
+"Issoria caeruleomarginata",
+"Vorbrodt, 1917",
+"heterotypic"
+],
+[
+"Issoria deaurata",
+"Bonnalgue, 1934",
+"heterotypic"
+],
+[
+"Issoria erebina",
+"Oberthür, 1919",
+"heterotypic"
+],
+[
+"Issoria goetghebuer",
+"Lambillion, 1911",
+"heterotypic"
+],
+[
+"Issoria inigrum",
+"Tutt, 1909",
+"heterotypic"
+],
+[
+"Issoria minor",
+"[École Bordelaise], 1924",
+"heterotypic"
+],
+[
+"Issoria minor",
+"Ksenzhopol'sky, 1911",
+"heterotypic"
+],
+[
+"Issoria obscurescens",
+"Strand, 1904",
+"heterotypic"
+],
+[
+"Issoria radiata",
+"Hannemann, 1914",
+"heterotypic"
+],
+[
+"Argynnis alba",
+"Spuler, 1901",
+"heterotypic"
+],
+[
+"Argynnis chlorographa",
+"Cabeau, 1922",
+"heterotypic"
+],
+[
+"Argynnis interligata",
+"Cabeau, 1919",
+"heterotypic"
+],
+[
+"Argynnis margareta",
+"Stephan, 1930",
+"heterotypic"
+],
+[
+"Argynnis semicadmeis",
+"Lempke, 1934",
+"heterotypic"
+],
+[
+"Issoria pallida",
+"Fritsch, 1912",
+"heterotypic"
+],
+[
+"Issoria reducta",
+"Schirmer, 1918",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Queen of Spain Fritillary",
+"National checklists and red lists for European butterflies"
+]
+],
+"ncbi": {
+"all": 577,
+"COI": 157,
+"16S": 1,
+"EF1a": 2,
+"wingless": 4
+},
+"ncbi_name": "Issoria lathonia",
+"bold": 206,
+"checked": "2026-12-24"
+},
+"Ixias marianne": {
+"dna": "Ixias marianne",
+"syn": [],
+"cm": [
+[
+"English",
+"White Orange Tip",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"COI": 16,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ixias marianne",
+"bold": 19,
+"checked": "2026-12-24"
+},
+"Jamides bochus": {
+"dna": "Jamides bochus",
+"syn": [],
+"cm": [
+[
+"English",
+"Dark Caerulean",
+"Catalogue of Life"
+],
+[
+"English",
+"Dark Cerulean",
+"Catalogue of Life"
+],
+[
+"English",
+"King Cerulean",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 395,
+"COI": 13,
+"16S": 6,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Jamides bochus",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Junonia almana": {
+"dna": "Junonia almana",
+"syn": [
+[
+"Papilio asterie",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Papilio almana",
+"Linnaeus, 1758",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Peacock Pansy",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"নয়ান",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"மயில் வசீகரன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 96,
+"COI": 65,
+"16S": 21,
+"EF1a": 4,
+"wingless": 4
+},
+"ncbi_name": "Junonia almana",
+"bold": 107,
+"checked": "2026-12-24"
+},
+"Junonia hierta": {
+"dna": "Junonia hierta",
+"syn": [
+[
+"Papilio lintingensis",
+"Osbeck, 1765",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Yellow Pansy",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"हळदी भिरभिरी",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 46,
+"COI": 26,
+"16S": 8,
+"EF1a": 5,
+"wingless": 5
+},
+"ncbi_name": "Junonia hierta",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Junonia orithya": {
+"dna": "Junonia orithya",
+"syn": [
+[
+"Junonia albocincta",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Junonia orithyra",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Junonia albicincta",
+"Butler, 1875",
+"heterotypic"
+],
+[
+"Junonia leechi",
+"Alphéraky, 1897",
+"heterotypic"
+],
+[
+"Precis flava",
+"Wichgraf, 1918",
+"heterotypic"
+],
+[
+"Precis jacouleti",
+"Watari, 1941",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Argus",
+"Catalogue of Life"
+],
+[
+"English",
+"Blue Pansy",
+"Catalogue of Life"
+],
+[
+"English",
+"Eyed Pansy",
+"Catalogue of Life"
+],
+[
+"English",
+"Ox-eyed Pansy",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"টুয়া",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"निल भिरभिरी",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"நீல வசீகரன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 91,
+"COI": 59,
+"16S": 16,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Junonia orithya",
+"bold": 179,
+"checked": "2026-12-24"
+},
+"Kallima inachus": {
+"dna": "Kallima inachus",
+"syn": [
+[
+"Kallima formosana",
+"Fruhstorfer",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dead Leaf",
+"Catalogue of Life"
+],
+[
+"English",
+"Orange Oakleaf",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"নারাংপাত্তি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 72,
+"COI": 18,
+"16S": 5,
+"EF1a": 4,
+"wingless": 3
+},
+"ncbi_name": "Kallima inachus",
+"bold": 13,
+"checked": "2026-12-24"
+},
+"Koruthaialos rubecula": {
+"dna": "Koruthaialos rubecula",
+"syn": [
+[
+"Lychnuchus rubecula",
+"Plötz, 1882",
+"homotypic"
+],
+[
+"Koruthaialos avidha",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Koruthaialos gopaka",
+"Fruhstorfer, 1910",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Narrow-banded Velvet Bob",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 407,
+"COI": 17,
+"16S": 12,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Koruthaialos rubecula",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Lampides elpis": {
+"dna": "Lampides elpis",
+"syn": [
+[
+"Polyommatus elpis",
+"Godart, 1823",
+"homotypic"
+],
+[
+"Lampides atina",
+"Fruhstorfer, 1916",
+"heterotypic"
+],
+[
+"Lampides chinee",
+"Tytler, 1912",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 6,
+"COI": 5,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Jamides elpis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lampides subdita": {
+"dna": "Lampides subdita",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lampides subdita",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lasippa viraja": {
+"dna": "Lasippa viraja",
+"syn": [
+[
+"Neptis viraja",
+"Moore, 1872",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Yellowjack Sailer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lasippa viraja",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Leptotes plinius": {
+"dna": "Leptotes plinius",
+"syn": [
+[
+"Hesperia plinius",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Lampides cassioides",
+"Murray, 1873",
+"heterotypic"
+],
+[
+"Lampides pseudocassius",
+"Murray, 1873",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Plumbago Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Zebra Blue",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"पट्टनील",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"வரி நீலன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 34,
+"COI": 26,
+"16S": 3,
+"EF1a": 0,
+"wingless": 5
+},
+"ncbi_name": "Leptotes plinius",
+"bold": 73,
+"checked": "2026-12-24"
+},
+"Lethe atkinsonia": {
+"dna": "Lethe atkinsonia",
+"syn": [
+[
+"Zophoessa atkinsonia",
+"Hewitson, 1876",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"small goldenfork",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe atkinsonia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe brisanda": {
+"dna": "Lethe brisanda",
+"syn": [
+[
+"Lethe sadona",
+"Evans, 1932",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe brisanda",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe dakwania": {
+"dna": "Lethe dakwania",
+"syn": [],
+"cm": [
+[
+"English",
+"White-wedged Woodbrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe dakwania",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe drypetis": {
+"dna": "Lethe drypetis",
+"syn": [
+[
+"Debis drypetis",
+"Hewitson, 1863",
+"homotypic"
+],
+[
+"Lethe embolima",
+"Butler, 1866",
+"heterotypic"
+],
+[
+"Lethe todara",
+"Moore, 1881",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tamil Treebrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe drypetis",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe europa": {
+"dna": "Lethe europa",
+"syn": [
+[
+"Lethe alaca",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe beroe",
+"Cramer, 1779",
+"heterotypic"
+],
+[
+"Lethe cevanna",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe gada",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe kumara",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe mahamaya",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe niladana",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe nudgara",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe pavida",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Lethe ragalva",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe tamuna",
+"de Nicéville, 1887",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bamboo Treebrown",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বাঁসা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 373,
+"COI": 10,
+"16S": 0,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Lethe europa",
+"bold": 13,
+"checked": "2026-12-24"
+},
+"Lethe gulnihal": {
+"dna": "Lethe gulnihal",
+"syn": [
+[
+"Lethe issa",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe mandersi",
+"Elwes, 1891",
+"heterotypic"
+],
+[
+"Rangbia peguana",
+"Moore",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dull Forester",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe gulnihal",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe jalaurida": {
+"dna": "Lethe jalaurida",
+"syn": [
+[
+"Zophoessa jalaurida",
+"de Nicéville, 1880",
+"homotypic"
+],
+[
+"Lethe plistia",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Zophoessa elwesi",
+"Moore",
+"heterotypic"
+],
+[
+"Lethe gelduba",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Small Silverfork",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe jalaurida",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe kansa": {
+"dna": "Lethe kansa",
+"syn": [
+[
+"Debis kansa",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Lethe vaga",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe zeugitana",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bamboo Forester",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 8,
+"COI": 3,
+"16S": 1,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Lethe kansa",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Lethe margaritae": {
+"dna": "Lethe margaritae",
+"syn": [
+[
+"Neorina margaritae",
+"Marshall & de Nicéville, 1883",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bhutan treebrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe margaritae",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe moelleri": {
+"dna": "Lethe moelleri",
+"syn": [
+[
+"Zophoessa moelleri",
+"Elwes, 1887",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe moelleri",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe nicetella": {
+"dna": "Lethe nicetella",
+"syn": [],
+"cm": [
+[
+"English",
+"small woodbrown",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"স্মল উডব্রাউন",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lethe nicetella",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Lethe rohria": {
+"dna": "Lethe rohria",
+"syn": [
+[
+"Lethe enima",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe gambara",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe godona",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Lethe stenopoides",
+"Mell, 1942",
+"heterotypic"
+],
+[
+"Lethe dyrta",
+"Bingham, 1905",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Tree Brown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 375,
+"COI": 6,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Lethe rohria",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Lethe scanda": {
+"dna": "Lethe scanda",
+"syn": [
+[
+"Debis scanda",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Debis nada",
+"Moore, 1857",
+"heterotypic"
+],
+[
+"Zophoessa dirphia",
+"Druce, 1875",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Forester",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ব্লু ফরেস্টার",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe scanda",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe sidonis": {
+"dna": "Lethe sidonis",
+"syn": [
+[
+"Debis sidonis",
+"Hewitson, 1863",
+"homotypic"
+],
+[
+"Lethe gelduba",
+"Fruhstorfer, 1991",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Woodbrown",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Woodbrown Butterfly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 9,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lethe sidonis",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Lethe tristigmata": {
+"dna": "Lethe tristigmata",
+"syn": [
+[
+"Lethe lyncus",
+"de Nicéville, 1897",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe tristigmata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lethe vindhya": {
+"dna": "Lethe vindhya",
+"syn": [
+[
+"Debis vindhya",
+"Felder, 1859",
+"homotypic"
+],
+[
+"Debis dolopes",
+"Hewitson, 1872",
+"heterotypic"
+],
+[
+"Lethe alberta",
+"Butler, 1871",
+"heterotypic"
+],
+[
+"Lethe ladesta",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Black Forester",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lethe vindhya",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Libythea celtis": {
+"dna": "Libythea celtis",
+"syn": [
+[
+"Papilis celtis",
+"Füssly, 1782",
+"homotypic"
+],
+[
+"Libythea conjuncta",
+"Schawerda, 1924",
+"heterotypic"
+],
+[
+"Libythea denudata",
+"Dannehl, 1925",
+"heterotypic"
+],
+[
+"Libythea ochracea",
+"Millière, 1891",
+"heterotypic"
+],
+[
+"Libythea pallida",
+"Dannehl, 1927",
+"heterotypic"
+],
+[
+"Libythea pygmaea",
+"Dannehl, 1927",
+"heterotypic"
+],
+[
+"Libythea separata",
+"Dannehl, 1925",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"European Beak",
+"Catalogue of Life"
+],
+[
+"English",
+"Nettle-tree Butterfly",
+"National checklists and red lists for European butterflies"
+]
+],
+"ncbi": {
+"all": 490,
+"COI": 73,
+"16S": 6,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Libythea celtis",
+"bold": 77,
+"checked": "2026-12-24"
+},
+"Libythea narina": {
+"dna": "Libythea narina",
+"syn": [],
+"cm": [
+[
+"English",
+"Whitespotted Beak",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Libythea narina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Limenitis daraxa": {
+"dna": "Limenitis daraxa",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 386,
+"COI": 9,
+"16S": 3,
+"EF1a": 4,
+"wingless": 5
+},
+"ncbi_name": "Limenitis daraxa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Limenitis procris": {
+"dna": "Limenitis procris",
+"syn": [
+[
+"Limenitis diluta",
+"Oberthür",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 445,
+"COI": 19,
+"16S": 3,
+"EF1a": 8,
+"wingless": 8
+},
+"ncbi_name": "Moduza procris",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Limenitis zulema": {
+"dna": "Limenitis zulema",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 3,
+"COI": 2,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Limenitis zulema",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Logania marmorata": {
+"dna": "Logania marmorata",
+"syn": [
+[
+"Logania cineraria",
+"Fruhstorfer, 1915",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 9,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Logania marmorata",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Logania watsoniana": {
+"dna": "Logania watsoniana",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Logania watsoniana",
+"bold": null,
+"checked": "2026-12-24"
+},
+"Loxura atymnus": {
+"dna": "Loxura atymnus",
+"syn": [
+[
+"Papilio atymnus",
+"Cramer, 1782",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Yamfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Yamfly",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ফিতেপলাশ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 382,
+"COI": 10,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Loxura atymnus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lycaena iris": {
+"dna": "Lycaena iris",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lycaena iris",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Lycaena orbitulus": {
+"dna": "Lycaena orbitulus",
+"syn": [
+[
+"Papilio orbitulus",
+"Esper, 1800",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Arctic Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Glandon Blue",
+"National checklists and red lists for European butterflies"
+],
+[
+"English",
+"High Mountain Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Primrose Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lycaena orbitulus",
+"bold": 27,
+"checked": "2026-12-24"
+},
+"Lycaena thetis": {
+"dna": "Lycaena thetis",
+"syn": [
+[
+"Chrysophanus zahaltensis",
+"Graves, 1910",
+"heterotypic"
+],
+[
+"Polyommatus ignitus",
+"Herrich-Schäffer, 1846",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Fiery Copper",
+"National checklists and red lists for European butterflies"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 8,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lycaena thetis",
+"bold": 11,
+"checked": "2026-12-24"
+},
+"Lycaenopsis marginata": {
+"dna": "Lycaenopsis marginata",
+"syn": [
+[
+"Cyaniris marginata",
+"de Nicéville, 1884",
+"homotypic"
+],
+[
+"Lycaenopsis carnita",
+"Fruhstorfer",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lycaenopsis marginata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Mandarinia regalis": {
+"dna": "Mandarinia regalis",
+"syn": [
+[
+"Mycalesis regalis",
+"Leech, 1889",
+"homotypic"
+],
+[
+"Mandarinia callotaenia",
+"Fruhstorfer, 1913",
+"heterotypic"
+],
+[
+"Mandarinia defasciata",
+"Mell, 1942",
+"heterotypic"
+],
+[
+"Mandarinia dilatior",
+"Mell, 1923",
+"heterotypic"
+],
+[
+"Mandarinia duchessa",
+"Fruhstorfer, 1913",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Mandarin",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 263,
+"COI": 3,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Mandarinia regalis",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Matapa aria": {
+"dna": "Matapa aria",
+"syn": [
+[
+"Ismene aria",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Hesperia neglecta",
+"Mabille, 1867",
+"heterotypic"
+],
+[
+"Hesperia pulla",
+"Plötz, 1882",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Branded Redeye",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Redeye",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"লালচক্ষু",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"रक्तलोचन",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 371,
+"COI": 7,
+"16S": 1,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Matapa aria",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Matapa purpurascens": {
+"dna": "Matapa purpurascens",
+"syn": [],
+"cm": [
+[
+"English",
+"Purple Redeye",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Matapa purpurascens",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Meandrusa sciron": {
+"dna": "Meandrusa sciron",
+"syn": [
+[
+"Meandrusa sciron abaensis",
+"Sugiyama, 1994",
+"heterotypic"
+],
+[
+"Menandrusa hercules hajiangensis",
+"Funahashi, 2003",
+"heterotypic"
+],
+[
+"Papilio hercules",
+"Blanchard, 1871",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown Gorgon",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 12,
+"COI": 3,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Meandrusa sciron",
+"bold": 9,
+"checked": "2026-12-24"
+},
+"Melanitis leda": {
+"dna": "Melanitis leda",
+"syn": [
+[
+"Melanitis banksia",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Melanitis bernardi",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Papilio leda",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Cyllo helena",
+"Plötz, 1880",
+"heterotypic"
+],
+[
+"Cyllo helena",
+"Westwood",
+"heterotypic"
+],
+[
+"Cyllo obsoleta",
+"Felder, 1867",
+"heterotypic"
+],
+[
+"Melanitis africana",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis bankia",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Melanitis barnardi",
+"Lucas, 1892",
+"heterotypic"
+],
+[
+"Melanitis bouruana",
+"Holland, 1900",
+"heterotypic"
+],
+[
+"Melanitis buruana",
+"Fruhstorfer",
+"heterotypic"
+],
+[
+"Melanitis celebicola",
+"Martin, 1929",
+"heterotypic"
+],
+[
+"Melanitis crimisa",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis desperatat",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis destitans",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis determinata",
+"Butler, 1885",
+"heterotypic"
+],
+[
+"Melanitis dominans",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis fulvescens",
+"Guenée, 1863",
+"heterotypic"
+],
+[
+"Melanitis hopkinsi",
+"Riley, 1929",
+"heterotypic"
+],
+[
+"Melanitis ismenides",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis kiriwinae",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis lacrima",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis levuna",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis moluccarum",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis mycena",
+"Cramer, 1782",
+"heterotypic"
+],
+[
+"Melanitis obsolescens",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis offaka",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis palliata",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis plagiata",
+"Aurivillius, 1911",
+"heterotypic"
+],
+[
+"Melanitis ponapensis",
+"Mathew",
+"heterotypic"
+],
+[
+"Melanitis salomonis",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis simessa",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis solandra",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Melanitis taitensis",
+"Felder, 1862",
+"heterotypic"
+],
+[
+"Melanitis zitenides",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis ambasara",
+"Moore, 1857",
+"heterotypic"
+],
+[
+"Melanitis arcensia",
+"Fruhstorfer, 1908",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Evening Brown",
+"Catalogue of Life"
+],
+[
+"English",
+"Evening Brown",
+"Catalogue of Life"
+],
+[
+"English",
+"Twilight Brown",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সাঁঝলা",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"കരിയില ശലഭം",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"அந்திச் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 876,
+"COI": 198,
+"16S": 23,
+"EF1a": 88,
+"wingless": 87
+},
+"ncbi_name": "Melanitis leda",
+"bold": 363,
+"checked": "2026-12-24"
+},
+"Melitaea arcesia": {
+"dna": "Melitaea arcesia",
+"syn": [
+[
+"Melitaea baikalensis",
+"Bremer, 1861",
+"heterotypic"
+],
+[
+"Melitaea minor",
+"Elwes, 1899",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blackvein Fritillary",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 20,
+"COI": 14,
+"16S": 3,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Melitaea arcesia",
+"bold": 32,
+"checked": "2026-12-24"
+},
+"Melitaea turanica": {
+"dna": "Melitaea turanica",
+"syn": [
+[
+"Melitaea asteroidea",
+"Staudinger, 1881",
+"heterotypic"
+],
+[
+"Melitaea clara",
+"Staudinger, 1887",
+"heterotypic"
+],
+[
+"Melitaea expressa",
+"Grum-Grshimailo, 1887",
+"heterotypic"
+],
+[
+"Melitaea pamira",
+"Staudinger, 1887",
+"heterotypic"
+],
+[
+"Melitaea solona",
+"Alphéraky, 1882",
+"heterotypic"
+],
+[
+"Melitaea uitasica",
+"Wagner, 1913",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Melitaea turanica",
+"bold": 24,
+"checked": "2026-12-24"
+},
+"Mesoacidalia vitatha": {
+"dna": "Mesoacidalia vitatha",
+"syn": [
+[
+"Argynnis vitatha",
+"Moore, 1874",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Argynnis vitatha",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Miletus ancon": {
+"dna": "Miletus ancon",
+"syn": [
+[
+"Gerydus ancon",
+"Doherty, 1889",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Divided Brownie",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Miletus ancon",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Miletus leos": {
+"dna": "Miletus leos",
+"syn": [
+[
+"Simaethus leos",
+"Guérin-Méneville, 1829",
+"homotypic"
+],
+[
+"Gerydus amphiarus",
+"Fruhstorfer, 1913",
+"heterotypic"
+],
+[
+"Gerydus boisduvali",
+"Butler, 1884",
+"heterotypic"
+],
+[
+"Gerydus gardineri",
+"Fruhstorfer, 1914",
+"heterotypic"
+],
+[
+"Gerydus meronus",
+"Fruhstorfer, 1913",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 6,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Miletus leos",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Mota massyla": {
+"dna": "Mota massyla",
+"syn": [
+[
+"Myrina massyla",
+"Hewitson, 1869",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Saffron",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"স্যাফরন",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 365,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Mota massyla",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Mycalesis anaxias": {
+"dna": "Mycalesis anaxias",
+"syn": [
+[
+"Mycalesis aemate",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Mycalesis bisaltia",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Mycalesis manii",
+"Doherty, 1886",
+"heterotypic"
+],
+[
+"Mycalesis miranda",
+"Evans, 1920",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"White-bar Bushbrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 24,
+"COI": 6,
+"16S": 1,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Mycalesis anaxias",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Mycalesis francisca": {
+"dna": "Mycalesis francisca",
+"syn": [
+[
+"Mycalesis albofasciata",
+"Tytler, 1914",
+"heterotypic"
+],
+[
+"Mycalesis coronensis",
+"Matsumura, 1909",
+"heterotypic"
+],
+[
+"Mycalesis formosana",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Mycalesis gomia",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Mycalesis gopa",
+"Felder, 1867",
+"heterotypic"
+],
+[
+"Mycalesis hirtia",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Mycalesis horishana",
+"Matsumura, 1909",
+"heterotypic"
+],
+[
+"Mycalesis latistriata",
+"Mell, 1942",
+"heterotypic"
+],
+[
+"Mycalesis magna",
+"Leech",
+"heterotypic"
+],
+[
+"Mycalesis penicillata",
+"Poujade, 1884",
+"heterotypic"
+],
+[
+"Mycalesis sanatana",
+"Moore, 1857",
+"heterotypic"
+],
+[
+"Mycalesis ulia",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Mycalesis vercella",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Mycalesis perdiccas",
+"Hewitson, 1862",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lilacine Bushbrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 174,
+"COI": 35,
+"16S": 4,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Mycalesis francisca",
+"bold": 30,
+"checked": "2026-12-24"
+},
+"Mycalesis lepcha": {
+"dna": "Mycalesis lepcha",
+"syn": [
+[
+"Samanta lepcha",
+"Moore, 1880",
+"homotypic"
+],
+[
+"Mycalesis kohimensis",
+"Tytler, 1914",
+"heterotypic"
+],
+[
+"Samanta bethami",
+"Moore",
+"heterotypic"
+],
+[
+"Samanta davisoni",
+"Moore",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Mycalesis lepcha",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Mycalesis mamerta": {
+"dna": "Mycalesis mamerta",
+"syn": [
+[
+"Mycalesis annamitica",
+"Fruhstorfer, 1906",
+"heterotypic"
+],
+[
+"Mycalesis mausonia",
+"Fruhstorfer, 1906",
+"heterotypic"
+],
+[
+"Mycalesis watsoni",
+"Evans, 1912",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 7,
+"COI": 2,
+"16S": 0,
+"EF1a": 1,
+"wingless": 2
+},
+"ncbi_name": "Mycalesis mamerta",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Mycalesis misenus": {
+"dna": "Mycalesis misenus",
+"syn": [
+[
+"Mycalesis sericus",
+"Leech",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 11,
+"COI": 2,
+"16S": 0,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Mycalesis misenus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Mycalesis nicotia": {
+"dna": "Mycalesis nicotia",
+"syn": [
+[
+"Mycalesis nudgara",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Mycalesis langi",
+"de Nicéville, 1883",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Mycalesis nicotia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Mycalesis orseis": {
+"dna": "Mycalesis orseis",
+"syn": [
+[
+"Mycalesis borneensis",
+"Fruhstorfer, 1906",
+"heterotypic"
+],
+[
+"Mycalesis flavotincta",
+"Staudinger, 1889",
+"heterotypic"
+],
+[
+"Mycalesis nautilus",
+"Butler, 1867",
+"heterotypic"
+],
+[
+"Mycalesis orsina",
+"Fruhstorfer, 1906",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Purple Bushbrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 25,
+"COI": 4,
+"16S": 0,
+"EF1a": 4,
+"wingless": 4
+},
+"ncbi_name": "Mycalesis orseis",
+"bold": 13,
+"checked": "2026-12-24"
+},
+"Mycalesis perseus": {
+"dna": "Mycalesis perseus",
+"syn": [
+[
+"Papilio perseus",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Coenonympha infuscata",
+"MacLeay, 1866",
+"heterotypic"
+],
+[
+"Mycalesis acarya",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Mycalesis blasius",
+"Fabricius, 1798",
+"heterotypic"
+],
+[
+"Mycalesis caesonia",
+"Wallengren, 1860",
+"heterotypic"
+],
+[
+"Mycalesis cepheus",
+"Butler, 1867",
+"heterotypic"
+],
+[
+"Mycalesis igoleta",
+"Felder, 1863",
+"heterotypic"
+],
+[
+"Mycalesis indistans",
+"Moore, 1880",
+"heterotypic"
+],
+[
+"Mycalesis infuscata",
+"Waterhouse & Lyell, 1914",
+"heterotypic"
+],
+[
+"Mycalesis lalassis",
+"Hewitson, 1864",
+"heterotypic"
+],
+[
+"Mycalesis lugens",
+"Butler, 1875",
+"heterotypic"
+],
+[
+"Mycalesis lurida",
+"Butler, 1879",
+"heterotypic"
+],
+[
+"Mycalesis modestus",
+"Miskin, 1890",
+"heterotypic"
+],
+[
+"Mycalesis persa",
+"Smith & Kirby, 1902",
+"heterotypic"
+],
+[
+"Mycalesis prasias",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Mycalesis samba",
+"Moore, 1857",
+"heterotypic"
+],
+[
+"Mycalesis tabitha",
+"Fabricius, 1763",
+"heterotypic"
+],
+[
+"Mycalesis typhlus",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Mycalesis zia",
+"Butler, 1869",
+"heterotypic"
+],
+[
+"Mycalesis zopyrus",
+"Kollar, 1844",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Bushbrown",
+"Catalogue of Life"
+],
+[
+"English",
+"Dingy Bush-brown",
+"Catalogue of Life"
+],
+[
+"English",
+"Dingy Bushbrown",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"জংলাবিড়া",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"புதர் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 66,
+"COI": 13,
+"16S": 0,
+"EF1a": 8,
+"wingless": 24
+},
+"ncbi_name": "Mycalesis perseus",
+"bold": 118,
+"checked": "2026-12-24"
+},
+"Mycalesis visala": {
+"dna": "Mycalesis visala",
+"syn": [
+[
+"Mycalesis andamana",
+"Moore",
+"heterotypic"
+],
+[
+"Mycalesis neovisala",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Mycalesis orcha",
+"Evans, 1912",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Long Brand Bushbrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 71,
+"COI": 9,
+"16S": 0,
+"EF1a": 7,
+"wingless": 30
+},
+"ncbi_name": "Mycalesis visala",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Nacaduba beroe": {
+"dna": "Nacaduba beroe",
+"syn": [
+[
+"Lycaena beroe",
+"Felder, C. & Felder, R., 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Opaque Sixline Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 6,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Nacaduba beroe",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Nacaduba hermus": {
+"dna": "Nacaduba hermus",
+"syn": [
+[
+"Lycaena hermus",
+"Felder, 1860",
+"homotypic"
+],
+[
+"Nacaduba nabo",
+"Fruhstorfer, 1916",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pale Four-line Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 4,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Nacaduba hermus",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Nacaduba pavana": {
+"dna": "Nacaduba pavana",
+"syn": [
+[
+"Lycaena pavana",
+"Horsfield, 1828",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Nacaduba pavana",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Neope bhadra": {
+"dna": "Neope bhadra",
+"syn": [
+[
+"Lasiommata bhadra",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Lethe beata",
+"Talbot, 1949",
+"heterotypic"
+],
+[
+"Neope khasiana",
+"Moore, 1881",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tailed Labyrinth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 367,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Neope bhadra",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Neope yama": {
+"dna": "Neope yama",
+"syn": [
+[
+"Zophoessa yama",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Neope serica",
+"Leech",
+"heterotypic"
+],
+[
+"Patala yamoides",
+"Moore",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dusky Labyrinth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Neope yama",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Neorina patria": {
+"dna": "Neorina patria",
+"syn": [
+[
+"Neorina saka",
+"Fruhstorfer, 1893",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"White Owl",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Neorina patria",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Neptis antilope": {
+"dna": "Neptis antilope",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 92,
+"COI": 2,
+"16S": 0,
+"EF1a": 2,
+"wingless": 0
+},
+"ncbi_name": "Neptis antilope",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Neptis harita": {
+"dna": "Neptis harita",
+"syn": [
+[
+"Neptis sakala",
+"Fruhstorfer, 1908",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 269,
+"COI": 9,
+"16S": 1,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Neptis harita",
+"bold": 10,
+"checked": "2026-12-24"
+},
+"Neptis leucoporos": {
+"dna": "Neptis leucoporos",
+"syn": [],
+"cm": [
+[
+"English",
+"Grey Sailer",
+"Catalogue of Life"
+],
+[
+"English",
+"Grey Sailor",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 181,
+"COI": 6,
+"16S": 0,
+"EF1a": 2,
+"wingless": 0
+},
+"ncbi_name": "Neptis leucoporos",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Neptis manasa": {
+"dna": "Neptis manasa",
+"syn": [],
+"cm": [
+[
+"English",
+"Pale Hockeystick Sailer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 110,
+"COI": 3,
+"16S": 1,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Neptis manasa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Neptis narayana": {
+"dna": "Neptis narayana",
+"syn": [],
+"cm": [
+[
+"English",
+"Broadstick Sailer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 90,
+"COI": 2,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Neptis narayana",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Neptis nycteus": {
+"dna": "Neptis nycteus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Neptis nycteus",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Neptis sappho": {
+"dna": "Neptis sappho",
+"syn": [],
+"cm": [
+[
+"English",
+"Common Glider",
+"National checklists and red lists for European butterflies"
+],
+[
+"English",
+"Pallas' Sailer",
+"Catalogue of Life"
+],
+[
+"English",
+"Pallas's Sailer",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"চারন বাতাসি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 621,
+"COI": 57,
+"16S": 2,
+"EF1a": 8,
+"wingless": 2
+},
+"ncbi_name": "Neptis sappho",
+"bold": 62,
+"checked": "2026-12-24"
+},
+"Neptis yerburii": {
+"dna": "Neptis yerburii",
+"syn": [],
+"cm": [
+[
+"English",
+"Yerbury's Sailer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 91,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Neptis yerburii",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Niphanda cymbia": {
+"dna": "Niphanda cymbia",
+"syn": [],
+"cm": [
+[
+"English",
+"Small Pointed Pierrot",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Niphanda cymbia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Notocrypta paralysos": {
+"dna": "Notocrypta paralysos",
+"syn": [
+[
+"Plesioneura paralysos",
+"Wood-Mason & de Nicéville, 1881",
+"homotypic"
+],
+[
+"Notocrypta infrapicta",
+"Strand, 1920",
+"heterotypic"
+],
+[
+"Notocrypta sukavata",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Notocrypta alysia",
+"Evans, 1926",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Banded Demon",
+"Catalogue of Life"
+],
+[
+"English",
+"common banded demon",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 14,
+"COI": 7,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Notocrypta paralysos",
+"bold": 11,
+"checked": "2026-12-24"
+},
+"Nymphalis xanthomelas": {
+"dna": "Nymphalis xanthomelas",
+"syn": [
+[
+"Vanessa xanthomelas",
+"[Denis & Schiffermüller], 1775",
+"homotypic"
+],
+[
+"Nymphalis chelys",
+"Mitis",
+"heterotypic"
+],
+[
+"Nymphalis grutzneri",
+"Fischer de Waldheim",
+"heterotypic"
+],
+[
+"Nymphalis testudo",
+"Dahlström",
+"heterotypic"
+],
+[
+"Vanessa cibinensis",
+"Dannehl, 1925",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Scarce Tortoiseshell",
+"Catalogue of Life"
+],
+[
+"English",
+"Yellow-legged Tortoiseshell",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 444,
+"COI": 32,
+"16S": 3,
+"EF1a": 5,
+"wingless": 5
+},
+"ncbi_name": "Nymphalis xanthomelas",
+"bold": 47,
+"checked": "2026-12-24"
+},
+"Ochus subvittatus": {
+"dna": "Ochus subvittatus",
+"syn": [
+[
+"Cyclopides subvittatus",
+"Moore, 1878",
+"homotypic"
+],
+[
+"Ochus intricatus",
+"Fruhstorfer, 1910",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 389,
+"COI": 9,
+"16S": 4,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Ochus subvittatus",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Oeneis buddha": {
+"dna": "Oeneis buddha",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 16,
+"COI": 6,
+"16S": 4,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Oeneis buddha",
+"bold": 13,
+"checked": "2026-12-24"
+},
+"Oriens concinna": {
+"dna": "Oriens concinna",
+"syn": [
+[
+"Telicota concinna",
+"Elwes & Edwards, 1897",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Sahyadri Dartlet",
+"Catalogue of Life"
+],
+[
+"English",
+"Tamil Dartlet",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Oriens concinna",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Orinoma damaris": {
+"dna": "Orinoma damaris",
+"syn": [
+[
+"Orinoma harmostus",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tigerbrown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 371,
+"COI": 4,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Orinoma damaris",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Pachliopta aristolochiae": {
+"dna": "Pachliopta aristolochiae",
+"syn": [
+[
+"Papilio aristolochiae mamilius",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Papilio ascanius",
+"Linnaeus, 1768",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Rose",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Rose Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Rose Swallowtail",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"আলতে",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"गुलाबी मदालसा",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"ரோஜா அழகி",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 463,
+"COI": 64,
+"16S": 10,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Pachliopta aristolochiae",
+"bold": 82,
+"checked": "2026-12-24"
+},
+"Pachliopta pandiyana": {
+"dna": "Pachliopta pandiyana",
+"syn": [],
+"cm": [
+[
+"English",
+"Malabar Rose",
+"Catalogue of Life"
+],
+[
+"English",
+"Malabar Rose Swallowtail",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Pachliopta pandiyana",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Pantoporia hordonia": {
+"dna": "Pantoporia hordonia",
+"syn": [
+[
+"Neptis hordonia",
+"Stoll, 1790",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Lascar",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"மஞ்சள் கறுப்புச் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 457,
+"COI": 10,
+"16S": 4,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Pantoporia hordonia",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Papilio agestor": {
+"dna": "Papilio agestor",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 12,
+"COI": 9,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Papilio agestor",
+"bold": 73,
+"checked": "2026-12-24"
+},
+"Papilio arcturus": {
+"dna": "Papilio arcturus",
+"syn": [
+[
+"Papilio arcturus arcturulus",
+"Fruhstorfer, 1901",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Peacock",
+"Catalogue of Life"
+],
+[
+"English",
+"Blue Peacock Swallowtail",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ব্লু পিকক",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 21,
+"COI": 9,
+"16S": 3,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Papilio arcturus",
+"bold": 9,
+"checked": "2026-12-24"
+},
+"Papilio buddha": {
+"dna": "Papilio buddha",
+"syn": [],
+"cm": [
+[
+"English",
+"Malabar Banded Peacock",
+"Catalogue of Life"
+],
+[
+"English",
+"Malabar Banded Peacock Swallowtail",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"ബുദ്ധമയൂരി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Papilio buddha",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Papilio demoleus": {
+"dna": "Papilio demoleus",
+"syn": [
+[
+"Papilio demoleus libanius",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Papilio demoleus pictus",
+"Fruhstorfer, 1898",
+"heterotypic"
+],
+[
+"Papilio demoleus sthenelinus",
+"Rothschild, 1895",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Checkered Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Chequered Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Citrus Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Lime Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Dingy Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Lemon Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Lemon Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Lime Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Lime Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Small Citrus Butterfly",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"নেমুটেঙা পখিলা",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"लिंबाळी",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"எலுமிச்சை அழகி",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"నిమ్మ చిలుక",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 141,
+"COI": 120,
+"16S": 8,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Papilio demoleus",
+"bold": 115,
+"checked": "2026-12-24"
+},
+"Papilio doddsi": {
+"dna": "Papilio doddsi",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 8,
+"COI": 5,
+"16S": 1,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Papilio doddsi",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Papilio fuscus": {
+"dna": "Papilio fuscus",
+"syn": [
+[
+"Papilio cilix lamponius",
+"Fruhstorfer, 1904",
+"heterotypic"
+],
+[
+"Papilio fuscus epibomius",
+"Fruhstorfer, 1907",
+"heterotypic"
+],
+[
+"Papilio fuscus f. lamponiides",
+"Strand, 1914",
+"heterotypic"
+],
+[
+"Papilio fuscus gyrei",
+"Tennent, 1999",
+"heterotypic"
+],
+[
+"Papilio fuscus lapathus",
+"Fruhstorfer, 1904",
+"heterotypic"
+],
+[
+"Papilio fuscus madanus",
+"Fruhstorfer, 1904",
+"heterotypic"
+],
+[
+"Papilio fuscus metagenes",
+"Fruhstorfer, 1904",
+"heterotypic"
+],
+[
+"Papilio fuscus relmae",
+"Tennent, 1999",
+"heterotypic"
+],
+[
+"Papilio heringi",
+"Niepelt, 1924",
+"heterotypic"
+],
+[
+"Papilio indicatus",
+"Butler, 1876",
+"heterotypic"
+],
+[
+"Papilio prexaspes intricatus",
+"Devyatkin & Monastyrskii, 2003",
+"heterotypic"
+],
+[
+"Papilio septimius",
+"Staudinger, 1895",
+"heterotypic"
+],
+[
+"Papilio xenophilus hasterti",
+"Ribbe, 1907",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Canopus Swallowtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Fuscous Swallowtail",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 124,
+"COI": 32,
+"16S": 30,
+"EF1a": 0,
+"wingless": 31
+},
+"ncbi_name": "Papilio fuscus",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Papilio iswara": {
+"dna": "Papilio iswara",
+"syn": [
+[
+"Papilio araspes",
+"Felder & Felder, 1859",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Great Helen Swallowtail",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 10,
+"COI": 4,
+"16S": 2,
+"EF1a": 0,
+"wingless": 2
+},
+"ncbi_name": "Papilio iswara",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Papilio liomedon": {
+"dna": "Papilio liomedon",
+"syn": [],
+"cm": [
+[
+"English",
+"Malabar Banded Swallowtail",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Papilio liomedon",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Papilio mayo": {
+"dna": "Papilio mayo",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 12,
+"COI": 6,
+"16S": 6,
+"EF1a": 0,
+"wingless": 2
+},
+"ncbi_name": "Papilio mayo",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Papilio noblei": {
+"dna": "Papilio noblei",
+"syn": [
+[
+"Papilio noblei haynei",
+"Tytler, 1926",
+"heterotypic"
+],
+[
+"Papilio noblei hoa",
+"Gabriel, 1945",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Noble's Helen",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 6,
+"16S": 2,
+"EF1a": 1,
+"wingless": 2
+},
+"ncbi_name": "Papilio noblei",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Papilio pitmani": {
+"dna": "Papilio pitmani",
+"syn": [
+[
+"Papilio pitmani leptopsephus",
+"Fruhstorfer, 1909",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Banded Mormon",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Papilio pitmani",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Papilio protenor": {
+"dna": "Papilio protenor",
+"syn": [
+[
+"Papilio protenor euanthes",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Papilio protenor euprotenor",
+"Fruhstorfer, 1908",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spangle",
+"Catalogue of Life"
+],
+[
+"English",
+"Spangle Swallowtail",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 562,
+"COI": 30,
+"16S": 11,
+"EF1a": 5,
+"wingless": 3
+},
+"ncbi_name": "Papilio protenor",
+"bold": 44,
+"checked": "2026-12-24"
+},
+"Paragerydus horsfieldi": {
+"dna": "Paragerydus horsfieldi",
+"syn": [
+[
+"Miletus horsfieldi",
+"Moore, 1857",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 7,
+"COI": 1,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Allotinus horsfieldi",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Parantica melaneus": {
+"dna": "Parantica melaneus",
+"syn": [
+[
+"Papilio melaneus",
+"Cramer",
+"homotypic"
+],
+[
+"Danais melane",
+"Godart, 1819",
+"heterotypic"
+],
+[
+"Hestia ephyre",
+"Hübner, 1816",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Chocolate Tiger",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"চিরানকুচি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 6,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Parantica melaneus",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Parantirrhoea marshalli": {
+"dna": "Parantirrhoea marshalli",
+"syn": [],
+"cm": [
+[
+"English",
+"Travancore evening brown",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Parantirrhoea marshalli",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Pararge schrenckii": {
+"dna": "Pararge schrenckii",
+"syn": [
+[
+"Pronophila schrenckii",
+"Ménétriés, 1859",
+"homotypic"
+],
+[
+"Pararge damontas",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Pararge menalcas",
+"Fruhstorfer, 1909",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Pararge schrenckii",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Parathyma kasa": {
+"dna": "Parathyma kasa",
+"syn": [
+[
+"Athyma kasa",
+"Moore, 1858",
+"homotypic"
+],
+[
+"Pantoporia privata",
+"Fruhstorfer, 1906",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Parathyma kasa",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Parathyma perius": {
+"dna": "Parathyma perius",
+"syn": [
+[
+"Papilio perius",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Athyma eriosine",
+"Cramer, 1782",
+"heterotypic"
+],
+[
+"Athyma leucothoe",
+"Linnaeus, 1764",
+"heterotypic"
+],
+[
+"Athyma polyxena",
+"Donovan, 1799",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 369,
+"COI": 8,
+"16S": 2,
+"EF1a": 2,
+"wingless": 3
+},
+"ncbi_name": "Athyma perius",
+"bold": 5,
+"checked": "2026-12-24"
+},
+"Pareronia avatar": {
+"dna": "Pareronia avatar",
+"syn": [
+[
+"Pareronia avatar paravatar",
+"Bingham, 1907",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pale Wanderer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pareronia avatar",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Parnara guttatus": {
+"dna": "Parnara guttatus",
+"syn": [
+[
+"Eudamus guttatus",
+"Bremer & Grey, 1853",
+"homotypic"
+],
+[
+"Hesperia dalima",
+"Plötz, 1883",
+"heterotypic"
+],
+[
+"Hesperia fortunei",
+"Felder, 1862",
+"heterotypic"
+],
+[
+"Hesperia kolantus",
+"Plötz, 1885",
+"heterotypic"
+],
+[
+"Hesperia mangala",
+"Moore, 1865",
+"heterotypic"
+],
+[
+"Hesperia wambo",
+"Plötz, 1886",
+"heterotypic"
+],
+[
+"Pamphila ormuzd",
+"Grum-Grshimailo, 1888",
+"heterotypic"
+],
+[
+"Pamphila philino",
+"Möschler, 1879",
+"heterotypic"
+],
+[
+"Parnara kirigaminensis",
+"Niimura, 1941",
+"heterotypic"
+],
+[
+"Parnara kotoshona",
+"Sonan, 1936",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Straight Swift",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 550,
+"COI": 66,
+"16S": 18,
+"EF1a": 17,
+"wingless": 14
+},
+"ncbi_name": "Parnara guttatus",
+"bold": 73,
+"checked": "2026-12-24"
+},
+"Parnassius actius": {
+"dna": "Parnassius actius",
+"syn": [
+[
+"Parnassius actius catilina",
+"Eisner & Peschke, 1934",
+"heterotypic"
+],
+[
+"Parnassius actius f. dubitalis",
+"Verity, 1911",
+"heterotypic"
+],
+[
+"Parnassius actius f. separanda",
+"Verity, 1911",
+"heterotypic"
+],
+[
+"Parnassius actius frischi",
+"Bang-Haas, 1938",
+"heterotypic"
+],
+[
+"Parnassius actius hussi",
+"Eisner & Naumann, 1980",
+"heterotypic"
+],
+[
+"Parnassius actius lahulensis",
+"Weiss, 1990",
+"heterotypic"
+],
+[
+"Parnassius actius pseudobrutus",
+"Bryk & Eisner, 1931",
+"heterotypic"
+],
+[
+"Parnassius actius pseudocaesar",
+"Eisner & Sheljuzhko, 1965",
+"heterotypic"
+],
+[
+"Parnassius actius sulla",
+"Bryk & Eisner, 1934",
+"heterotypic"
+],
+[
+"Parnassius actius var. brutus",
+"Bang-Haas, 1915",
+"heterotypic"
+],
+[
+"Parnassius actius var. flora",
+"Bang-Haas, 1915",
+"heterotypic"
+],
+[
+"Parnassius actius var. melaniticus",
+"Bang-Haas, 1915",
+"heterotypic"
+],
+[
+"Parnassius actius var. ornatus",
+"Bang-Haas, 1915",
+"heterotypic"
+],
+[
+"Parnassius actius var. urumtsiensis",
+"Deckert, 1909",
+"heterotypic"
+],
+[
+"Parnassius actius yelyangi",
+"Bang-Haas, 1934",
+"heterotypic"
+],
+[
+"Parnassius ambrosius",
+"Stichel, 1907",
+"heterotypic"
+],
+[
+"Parnassius caesar",
+"Grumm-Grshimailo, 1885",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Scarce Red Apollo",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 19,
+"COI": 8,
+"16S": 4,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Parnassius actius",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Parnassius epaphus": {
+"dna": "Parnassius epaphus",
+"syn": [
+[
+"Parnassius bashahricus",
+"Bang-Haas, 1915",
+"heterotypic"
+],
+[
+"Parnassius epaphus abruptus",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Parnassius epaphus beiki",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius epaphus boschmai",
+"Eisner, 1964",
+"heterotypic"
+],
+[
+"Parnassius epaphus capdevillei",
+"Epstein, 1979",
+"heterotypic"
+],
+[
+"Parnassius epaphus dolma",
+"Kocman, 1999",
+"heterotypic"
+],
+[
+"Parnassius epaphus emeritus",
+"Eisner & Sheljuzhko, 1965",
+"heterotypic"
+],
+[
+"Parnassius epaphus epichorius",
+"Bryk, 1943",
+"heterotypic"
+],
+[
+"Parnassius epaphus epicus",
+"Bryk & Eisner, 1934",
+"heterotypic"
+],
+[
+"Parnassius epaphus gautama",
+"Bryk & Eisner, 1937",
+"heterotypic"
+],
+[
+"Parnassius epaphus gyaella",
+"Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius epaphus heliae",
+"Schulte, 1991",
+"heterotypic"
+],
+[
+"Parnassius epaphus hinducucica",
+"Bang-Haas, 1934",
+"heterotypic"
+],
+[
+"Parnassius epaphus huwei",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Parnassius epaphus kampsi",
+"Kocman, 1999",
+"heterotypic"
+],
+[
+"Parnassius epaphus kotzschi",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius epaphus nomionides",
+"Schulte, 1992",
+"heterotypic"
+],
+[
+"Parnassius epaphus phariensis",
+"Avinoff, 1916",
+"heterotypic"
+],
+[
+"Parnassius epaphus pictor",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius epaphus puer",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius epaphus rafael",
+"Bryk, 1938",
+"heterotypic"
+],
+[
+"Parnassius epaphus rienki",
+"Eisner & Weiss, 1990",
+"heterotypic"
+],
+[
+"Parnassius epaphus robertsi",
+"Epstein, 1979",
+"heterotypic"
+],
+[
+"Parnassius epaphus sculptor",
+"Bryk & Eisner, 1939",
+"heterotypic"
+],
+[
+"Parnassius epaphus shantana",
+"Bang-Haas, 1938",
+"heterotypic"
+],
+[
+"Parnassius epaphus subtilis",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Parnassius epaphus tsaiae",
+"Huang, 1998",
+"heterotypic"
+],
+[
+"Parnassius epaphus var. epaphactius",
+"Bang-Haas, 1915",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Red Apollo",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 927,
+"COI": 75,
+"16S": 12,
+"EF1a": 6,
+"wingless": 5
+},
+"ncbi_name": "Parnassius epaphus",
+"bold": 17,
+"checked": "2026-12-24"
+},
+"Parnassius imperator": {
+"dna": "Parnassius imperator",
+"syn": [
+[
+"Eukoramius imperator cedermarki",
+"Bryk, 1943",
+"heterotypic"
+],
+[
+"Eukoramius imperator f. disjuncta",
+"Bryk, 1938",
+"heterotypic"
+],
+[
+"Parnassius augustus dominikae",
+"Bieber, 2003",
+"heterotypic"
+],
+[
+"Parnassius augustus panna",
+"Kawasaki, 1997",
+"heterotypic"
+],
+[
+"Parnassius imperatar hoshinoi",
+"Kocman, 1999",
+"heterotypic"
+],
+[
+"Parnassius imperator acalanatha",
+"Shinkai & Morita, 1995",
+"heterotypic"
+],
+[
+"Parnassius imperator augustus",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Parnassius imperator aungsani",
+"Nose & Mikami, 1998",
+"heterotypic"
+],
+[
+"Parnassius imperator dominus",
+"Bang-Haas, 1934",
+"heterotypic"
+],
+[
+"Parnassius imperator duohao",
+"Sorimachi & Morita, 1993",
+"heterotypic"
+],
+[
+"Parnassius imperator f. alticola",
+"Verity, 1906",
+"heterotypic"
+],
+[
+"Parnassius imperator gigas",
+"Kotzsch, 1932",
+"heterotypic"
+],
+[
+"Parnassius imperator haveli",
+"Kocman, 1995",
+"heterotypic"
+],
+[
+"Parnassius imperator imposantus",
+"Schulte, 1991",
+"heterotypic"
+],
+[
+"Parnassius imperator jiyetiani",
+"Pierrat, 1990",
+"heterotypic"
+],
+[
+"Parnassius imperator karmapa",
+"Weiss & Michel, 1989",
+"heterotypic"
+],
+[
+"Parnassius imperator kawasakii",
+"",
+"heterotypic"
+],
+[
+"Parnassius imperator luxuriosus",
+"Mrácek & Schulte, 1990",
+"heterotypic"
+],
+[
+"Parnassius imperator mahamayuri",
+"Shinkai & Morita, 1995",
+"heterotypic"
+],
+[
+"Parnassius imperator musetta",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius imperator namchawarwanus",
+"Watanabe, 1995",
+"heterotypic"
+],
+[
+"Parnassius imperator quaidami",
+"Kocman, 1995",
+"heterotypic"
+],
+[
+"Parnassius imperator regina",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius imperator regulus",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius imperator rex",
+"Bang-Haas, 1928",
+"heterotypic"
+],
+[
+"Parnassius imperator soi",
+"Sorimachi, 1997",
+"heterotypic"
+],
+[
+"Parnassius imperator sultan",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius imperator supremus",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Parnassius imperator takashii",
+"Ohya, 1990",
+"heterotypic"
+],
+[
+"Parnassius imperator tara",
+"Shinkai, 1997",
+"heterotypic"
+],
+[
+"Parnassius imperator titus",
+"Kocman, 1997",
+"heterotypic"
+],
+[
+"Parnassius imperator tyrannus",
+"Bang-Haas, 1935",
+"heterotypic"
+],
+[
+"Parnassius imperator vajramusti",
+"Oikawa, 1995",
+"heterotypic"
+],
+[
+"Parnassius imperator var. musageta",
+"Grum-Grshimailo, 1891",
+"heterotypic"
+],
+[
+"Parnassius imperator venustus",
+"Stichel, 1906",
+"heterotypic"
+],
+[
+"Tadumia imperator aino",
+"Bryk, 1932",
+"heterotypic"
+],
+[
+"Tadumia imperator evansi",
+"Bryk, 1932",
+"heterotypic"
+],
+[
+"Tadumia imperator interjungens",
+"Bryk, 1932",
+"heterotypic"
+],
+[
+"Tadumia imperator irmae",
+"Bryk, 1932",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Imperial Apollo",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 538,
+"COI": 38,
+"16S": 9,
+"EF1a": 4,
+"wingless": 3
+},
+"ncbi_name": "Parnassius imperator",
+"bold": 34,
+"checked": "2026-12-24"
+},
+"Parnassius simo": {
+"dna": "Parnassius simo",
+"syn": [
+[
+"Parnassius acco acconus",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Parnassius gylippos",
+"Fruhstorfer, 1903",
+"heterotypic"
+],
+[
+"Parnassius simo avinoffi",
+"Verity, 1911",
+"heterotypic"
+],
+[
+"Parnassius simo bainqenerdini",
+"Huang, 1998",
+"heterotypic"
+],
+[
+"Parnassius simo bieberi",
+"Rose & Kawasaki, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo callianthe",
+"",
+"heterotypic"
+],
+[
+"Parnassius simo chenrezi",
+"Wyatt, 1960",
+"heterotypic"
+],
+[
+"Parnassius simo chikae",
+"Mikami, 1998",
+"heterotypic"
+],
+[
+"Parnassius simo chitulaensis",
+"Kocman, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo colosseus",
+"Bang-Haas, 1935",
+"heterotypic"
+],
+[
+"Parnassius simo confusus",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Parnassius simo demolensis",
+"Mikami, 1998",
+"heterotypic"
+],
+[
+"Parnassius simo demtchokensis",
+"Eisner, 1938",
+"heterotypic"
+],
+[
+"Parnassius simo drigungtilensis",
+"Kocman, 1999",
+"heterotypic"
+],
+[
+"Parnassius simo fickleri",
+"Geith, 1996",
+"heterotypic"
+],
+[
+"Parnassius simo ganymedes",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius simo kangchenus",
+"Omoto & Kawasaki, 1998",
+"heterotypic"
+],
+[
+"Parnassius simo kangruensis",
+"Eisner & Weiss, 1990",
+"heterotypic"
+],
+[
+"Parnassius simo kangtinsis",
+"",
+"heterotypic"
+],
+[
+"Parnassius simo kanoi",
+"Omoto & Kawasaki, 1998",
+"heterotypic"
+],
+[
+"Parnassius simo kazuei",
+"",
+"heterotypic"
+],
+[
+"Parnassius simo khamensis",
+"Kocman, 1999",
+"heterotypic"
+],
+[
+"Parnassius simo kunlunensis",
+"Weiss, 1991",
+"heterotypic"
+],
+[
+"Parnassius simo lanaki",
+"Bryk & Eisner, 1932",
+"heterotypic"
+],
+[
+"Parnassius simo lorimeri",
+"Tytler, 1926",
+"heterotypic"
+],
+[
+"Parnassius simo maedai",
+"Sorimachi, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo miroku",
+"Inaoka & Shinkai, 1994",
+"heterotypic"
+],
+[
+"Parnassius simo peteri",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Parnassius simo prominentus",
+"Kawasaki & Helia, 1996",
+"heterotypic"
+],
+[
+"Parnassius simo qilianshanicus",
+"Schulte, 1992",
+"heterotypic"
+],
+[
+"Parnassius simo saserensis",
+"Bang-Haas, 1937",
+"heterotypic"
+],
+[
+"Parnassius simo shishapangmanus",
+"Kawasaki, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo simoides",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Parnassius simo simplicatus",
+"Stichel, 1907",
+"heterotypic"
+],
+[
+"Parnassius simo tarasovi",
+"Sorimachi, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo teiae",
+"Shinkai, 1996",
+"heterotypic"
+],
+[
+"Parnassius simo tsuchiyaorm",
+"Morita, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo wardi",
+"Mikami, 1998",
+"heterotypic"
+],
+[
+"Parnassius simo yoshikoae",
+"Morita, 1997",
+"heterotypic"
+],
+[
+"Parnassius simo zarraensis",
+"Bang-Haas, 1935",
+"heterotypic"
+],
+[
+"Tadumia simo hingstoni",
+"Bryk, 1932",
+"heterotypic"
+],
+[
+"Tadumia simo lenzeni",
+"Bryk, 1943",
+"heterotypic"
+],
+[
+"Tadumia simo lise",
+"Eisner, 1959",
+"heterotypic"
+],
+[
+"Tadumia simo reinigi",
+"Bryk, 1932",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Black-edged Apollo",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 350,
+"COI": 42,
+"16S": 6,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Parnassius simo",
+"bold": 11,
+"checked": "2026-12-24"
+},
+"Parthenos sylvia": {
+"dna": "Parthenos sylvia",
+"syn": [
+[
+"Papilio sylvia",
+"Cramer, 1776",
+"heterotypic"
+],
+[
+"Parthenos virens",
+"Moore, 1877",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 405,
+"COI": 19,
+"16S": 4,
+"EF1a": 4,
+"wingless": 4
+},
+"ncbi_name": "Parthenos sylvia",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Pedesta pandita": {
+"dna": "Pedesta pandita",
+"syn": [
+[
+"Isoteinon pandita",
+"de Nicéville, 1885",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown Bush Bob",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Pedesta pandita",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Pelopidas conjuncta": {
+"dna": "Pelopidas conjuncta",
+"syn": [
+[
+"Goniloba conjuncta",
+"Herrich-Schäffer, 1869",
+"homotypic"
+],
+[
+"Gegenes javana",
+"Mabille, 1877",
+"heterotypic"
+],
+[
+"Hesperia pelora",
+"Plötz, 1882",
+"heterotypic"
+],
+[
+"Pelopidas reducta",
+"Shirôzu, 1952",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Conjoined Swift",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"ගුමන තුරිතයා",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 2
+},
+"ncbi_name": "Pelopidas conjuncta",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Pelopidas subochracea": {
+"dna": "Pelopidas subochracea",
+"syn": [
+[
+"Pamphila subochracea",
+"Moore, 1878",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Large Branded Swift",
+"Catalogue of Life"
+],
+[
+"English",
+"Moore's Swift",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 9,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pelopidas subochracea",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Petrelaea dana": {
+"dna": "Petrelaea dana",
+"syn": [
+[
+"Nacaduba adima",
+"(de Nicéville, 1884)",
+"homotypic"
+],
+[
+"Nacaduba dana",
+"de Nicéville, 1884",
+"homotypic"
+],
+[
+"Lycaena ardeola",
+"Staudinger, 1889",
+"heterotypic"
+],
+[
+"Nacaduba dima",
+"Rhé-Philipe, 1910",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dingy Lineblue",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"අඳුරු ඉරි-නීලයා",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 319,
+"COI": 4,
+"16S": 0,
+"EF1a": 2,
+"wingless": 0
+},
+"ncbi_name": "Petrelaea dana",
+"bold": 14,
+"checked": "2026-12-24"
+},
+"Phalanta phalantha": {
+"dna": "Phalanta phalantha",
+"syn": [
+[
+"Atella phalantha",
+"Drury, 1773",
+"homotypic"
+],
+[
+"Phalanta araca",
+"Waterhouse & Lyell, 1914",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Leopard",
+"Catalogue of Life"
+],
+[
+"English",
+"Spotted Rustic",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"चित्ता",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 423,
+"COI": 35,
+"16S": 10,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Phalanta phalantha",
+"bold": 68,
+"checked": "2026-12-24"
+},
+"Pieris canidia": {
+"dna": "Pieris canidia",
+"syn": [
+[
+"Pieris canidia mars",
+"Bang-Haas, 1927",
+"heterotypic"
+],
+[
+"Pieris canidia var. palaearctica",
+"Staudinger, 1886",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Cabbage White",
+"Catalogue of Life"
+],
+[
+"English",
+"Cabbage White",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian Cabbage White",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সারিন",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"कोबीवरील फुलपाखरु",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 105,
+"COI": 86,
+"16S": 11,
+"EF1a": 2,
+"wingless": 0
+},
+"ncbi_name": "Pieris canidia",
+"bold": 247,
+"checked": "2026-12-24"
+},
+"Pieris krueperi": {
+"dna": "Pieris krueperi",
+"syn": [
+[
+"Pieris krueperi var. prisca",
+"Staudinger, 1886",
+"heterotypic"
+],
+[
+"Pieris krueperi var. vernalis",
+"Staudinger, 1862",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Krueper's Small White",
+"EUNIS Biodiversity Database"
+],
+[
+"English",
+"Krüper's Small White",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 13,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pieris krueperi",
+"bold": 16,
+"checked": "2026-12-24"
+},
+"Pieris napi": {
+"dna": "Pieris napi",
+"syn": [
+[
+"Papilio napaeae",
+"Esper, [1804]",
+"heterotypic"
+],
+[
+"Pieris napi neobryoniae",
+"Sheljuzhko, 1913",
+"heterotypic"
+],
+[
+"Pieris napi sequoia",
+"Emmel, Emmel & Mattoon, 1998",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Green-veined White",
+"Catalogue of the Lepidoptera of Belgium"
+],
+[
+"English",
+"Green-veined White Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Mustard White",
+"The Integrated Taxonomic Information System"
+],
+[
+"English",
+"Sharp-veined White",
+"Catalogue of Life"
+],
+[
+"English",
+"Weined White",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 27034,
+"COI": 358,
+"16S": 17,
+"EF1a": 7,
+"wingless": 13
+},
+"ncbi_name": "Pieris napi",
+"bold": 40,
+"checked": "2026-12-24"
+},
+"Pithauria marsena": {
+"dna": "Pithauria marsena",
+"syn": [
+[
+"Hesperia marsena",
+"Hewitson, 1866",
+"homotypic"
+],
+[
+"Hesperia subornata",
+"Plötz, 1883",
+"heterotypic"
+],
+[
+"Pamphila glauca",
+"Elwes & Edwards, 1897",
+"heterotypic"
+],
+[
+"Parnara uma",
+"de Nicéville, 1888",
+"heterotypic"
+],
+[
+"Pithauriopsis aitchisoni",
+"Hewitson, 1866",
+"heterotypic"
+],
+[
+"Hesperia ornata",
+"Felder, C. & Felder, R., 1867",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"banded straw ace",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 1,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Pithauria marsena",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Pithecops corvus": {
+"dna": "Pithecops corvus",
+"syn": [],
+"cm": [
+[
+"English",
+"Forest Quaker",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 232,
+"COI": 11,
+"16S": 1,
+"EF1a": 5,
+"wingless": 2
+},
+"ncbi_name": "Pithecops corvus",
+"bold": 9,
+"checked": "2026-12-24"
+},
+"Plastingia naga": {
+"dna": "Plastingia naga",
+"syn": [
+[
+"Plastingia palawata",
+"Staudinger, 1889",
+"heterotypic"
+],
+[
+"Plastingia valenia",
+"Fruhstorfer, 1909",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Chequered Lancer",
+"Catalogue of Life"
+],
+[
+"English",
+"Silver-spotted Lancer",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সিলভার-স্পটেড ল্যান্সার",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 376,
+"COI": 5,
+"16S": 1,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Plastingia naga",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Polygonia egea": {
+"dna": "Polygonia egea",
+"syn": [
+[
+"Vanessa egea",
+"Cramer, 1779",
+"homotypic"
+],
+[
+"Polygonia albescens",
+"Stauder, 1922",
+"heterotypic"
+],
+[
+"Polygonia autumnalis",
+"Stefanelli, 1873",
+"heterotypic"
+],
+[
+"Polygonia l-extincta",
+"Verity, 1950",
+"heterotypic"
+],
+[
+"Vanessa balucha",
+"Evans, 1932",
+"heterotypic"
+],
+[
+"Vanessa triangulum",
+"Fabricius, 1793",
+"heterotypic"
+],
+[
+"Vanessa album",
+"Hübner, 1794",
+"heterotypic"
+],
+[
+"Vanessa f-album",
+"Fabricius, 1793",
+"heterotypic"
+],
+[
+"Vanessa pallida",
+"Evans, 1932",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Southern Comma",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 39,
+"COI": 24,
+"16S": 0,
+"EF1a": 3,
+"wingless": 3
+},
+"ncbi_name": "Polygonia egea",
+"bold": 38,
+"checked": "2026-12-24"
+},
+"Polyommatus gigantea": {
+"dna": "Polyommatus gigantea",
+"syn": [
+[
+"Lycaena gigantea",
+"Grum-Grshimailo, 1885",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Polyommatus gigantea",
+"bold": 8,
+"checked": "2026-12-24"
+},
+"Polyommatus omphisa": {
+"dna": "Polyommatus omphisa",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 6,
+"COI": 6,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Polyommatus omphisa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Polytremis eltola": {
+"dna": "Polytremis eltola",
+"syn": [
+[
+"Hesperia eltola",
+"Hewitson, 1869",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 35,
+"COI": 15,
+"16S": 3,
+"EF1a": 1,
+"wingless": 3
+},
+"ncbi_name": "Polytremis eltola",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Polyura arja": {
+"dna": "Polyura arja",
+"syn": [
+[
+"Charaxes arja",
+"Felder, 1866",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pallid Nawab",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 16,
+"COI": 8,
+"16S": 3,
+"EF1a": 0,
+"wingless": 2
+},
+"ncbi_name": "Polyura arja",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Polyura dolon": {
+"dna": "Polyura dolon",
+"syn": [
+[
+"Charaxes dolon",
+"Westwood, 1848",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Stately Nawab",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 39,
+"COI": 13,
+"16S": 1,
+"EF1a": 0,
+"wingless": 8
+},
+"ncbi_name": "Polyura dolon",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Polyura schreiber": {
+"dna": "Polyura schreiber",
+"syn": [
+[
+"Nymphalis schreiber",
+"Godart, 1824",
+"homotypic"
+],
+[
+"Polyura schreiberi",
+"Godart, 1824",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 50,
+"COI": 15,
+"16S": 1,
+"EF1a": 1,
+"wingless": 8
+},
+"ncbi_name": "Polyura schreiber",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Pontia daplidice": {
+"dna": "Pontia daplidice",
+"syn": [],
+"cm": [
+[
+"English",
+"Bath White",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 481,
+"COI": 117,
+"16S": 2,
+"EF1a": 4,
+"wingless": 1
+},
+"ncbi_name": "Pontia daplidice",
+"bold": 594,
+"checked": "2026-12-24"
+},
+"Poritia erycinoides": {
+"dna": "Poritia erycinoides",
+"syn": [
+[
+"Pseudodipsas erycinoides",
+"Felder, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Gem",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 19,
+"COI": 4,
+"16S": 0,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Poritia erycinoides",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Poritia pleurata": {
+"dna": "Poritia pleurata",
+"syn": [
+[
+"Poritia phama",
+"Druce, 1895",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Poritia pleurata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Potanthus nesta": {
+"dna": "Potanthus nesta",
+"syn": [
+[
+"Padraona nesta",
+"Evans, 1934",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Sikkim Dart",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Potanthus nesta",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Potanthus pava": {
+"dna": "Potanthus pava",
+"syn": [
+[
+"Telicota pava",
+"Fruhstorfer, 1911",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Yellow Band Dart",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Potanthus pava",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Potanthus sita": {
+"dna": "Potanthus sita",
+"syn": [
+[
+"Padraona sita",
+"Evans, 1932",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Potanthus sita",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Pratapa icetas": {
+"dna": "Pratapa icetas",
+"syn": [
+[
+"Iolaus icetas",
+"Hewitson, 1865",
+"homotypic"
+],
+[
+"Iolaus contractus",
+"Leech, 1890",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dark Blue Royal",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pratapa icetas",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Prioneris thestylis": {
+"dna": "Prioneris thestylis",
+"syn": [
+[
+"Prioneris thestylis formosana",
+"Fruhstorfer, 1903",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spotted Sawtooth",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"কাংসা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 370,
+"COI": 9,
+"16S": 3,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Prioneris thestylis",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Prosotas dubiosa": {
+"dna": "Prosotas dubiosa",
+"syn": [
+[
+"Plebeius dubiosa",
+"Semper",
+"homotypic"
+],
+[
+"Lycaena conjungens",
+"Lucas, 1889",
+"heterotypic"
+],
+[
+"Lycaena mackayensis",
+"Miskin, 1890",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"purple line blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Purple Line-blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Small Purple Line Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Tailless Lineblue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বিগ্রি দাঁরি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 15,
+"COI": 11,
+"16S": 2,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Prosotas dubiosa",
+"bold": 33,
+"checked": "2026-12-24"
+},
+"Prosotas noreia": {
+"dna": "Prosotas noreia",
+"syn": [
+[
+"Lycaena noreia",
+"Felder, 1868",
+"homotypic"
+],
+[
+"Nacaduba hampsonii",
+"de Nicéville, 1885",
+"homotypic"
+],
+[
+"Lycaenesthes topa",
+"Evans, 1912",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"White-tipped Line Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Prosotas noreia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Pseudoborbo bevani": {
+"dna": "Pseudoborbo bevani",
+"syn": [
+[
+"Hesperia bevani",
+"Moore, 1878",
+"homotypic"
+],
+[
+"Hesperia vaika",
+"Plötz, 1886",
+"heterotypic"
+],
+[
+"Isoteinon modesta",
+"Moore",
+"heterotypic"
+],
+[
+"Pamphila sarus",
+"Mabille, 1891",
+"heterotypic"
+],
+[
+"Parnara thyone",
+"Leech",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bevan's Swift",
+"Catalogue of Life"
+],
+[
+"English",
+"Bevan’s Swift",
+"Catalogue of Life"
+],
+[
+"English",
+"Lesser Rice Swift",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 24,
+"COI": 7,
+"16S": 2,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Pseudoborbo bevani",
+"bold": 18,
+"checked": "2026-12-24"
+},
+"Pseudophilotes baton": {
+"dna": "Pseudophilotes baton",
+"syn": [
+[
+"Papilio baton",
+"Bergstrasser, 1779",
+"homotypic"
+],
+[
+"Polyommatus vicrama",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Philotes astabene",
+"Hemming, 1932",
+"heterotypic"
+],
+[
+"Philotes postschiffermulleri",
+"Verity, 1946",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Baton Blue",
+"EUNIS Biodiversity Database"
+]
+],
+"ncbi": {
+"all": 163,
+"COI": 90,
+"16S": 0,
+"EF1a": 1,
+"wingless": 11
+},
+"ncbi_name": "Pseudophilotes baton",
+"bold": 339,
+"checked": "2026-12-24"
+},
+"Pudicitia pholus": {
+"dna": "Pudicitia pholus",
+"syn": [
+[
+"Parnara pholus",
+"de Nicéville, 1889",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spotted Redeye",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 3,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Pudicitia pholus",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Quedara basiflava": {
+"dna": "Quedara basiflava",
+"syn": [
+[
+"Plesioneura basiflava",
+"de Nicéville, 1888",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Golden Flitter",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Quedara basiflava",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Rapala buxaria": {
+"dna": "Rapala buxaria",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Rapala buxaria",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Rapala lankana": {
+"dna": "Rapala lankana",
+"syn": [
+[
+"Deudorix lankana",
+"Moore, 1879",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Malabar Flash",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Rapala lankana",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Rapala micans": {
+"dna": "Rapala micans",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 7,
+"COI": 7,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Rapala micans",
+"bold": null,
+"checked": "2026-12-24"
+},
+"Rapala rosacea": {
+"dna": "Rapala rosacea",
+"syn": [],
+"cm": [
+[
+"English",
+"Rosy Flash",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Rapala rosacea",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Rapala scintilla": {
+"dna": "Rapala scintilla",
+"syn": [],
+"cm": [
+[
+"English",
+"Scarce Slate Flash",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Rapala scintilla",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Rapala varuna": {
+"dna": "Rapala varuna",
+"syn": [
+[
+"Thecla varuna",
+"Horsfield, 1829",
+"homotypic"
+],
+[
+"Deudorix simsoni",
+"Miskin, 1874",
+"heterotypic"
+],
+[
+"Rapala kuraruna",
+"Umeno, 1936",
+"heterotypic"
+],
+[
+"Rapala zulkarna",
+"Seitz, 1926",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 370,
+"COI": 5,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Rapala varuna",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Rhaphicera satricus": {
+"dna": "Rhaphicera satricus",
+"syn": [
+[
+"Lasiommata satricus",
+"Doubleday, 1849",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"large tawny wall",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Rhaphicera satricus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Salanoemia noemi": {
+"dna": "Salanoemia noemi",
+"syn": [
+[
+"Plastingia noemi",
+"de Nicéville, 1885",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spotted Yellow Lancer",
+"Catalogue of Life"
+],
+[
+"English",
+"Yellow Spotted Lancer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Salanoemia noemi",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Sarangesa dasahara": {
+"dna": "Sarangesa dasahara",
+"syn": [
+[
+"Nisoniades dasahara",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Antigonus sezendis",
+"Plötz, 1885",
+"heterotypic"
+],
+[
+"Hesperia philippus",
+"Mabille, 1883",
+"heterotypic"
+],
+[
+"Sarangesa davidsoni",
+"Swinhoe, 1912",
+"homotypic"
+],
+[
+"Sarangesa hampsoni",
+"Swinhoe, 1912",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Small Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 387,
+"COI": 14,
+"16S": 2,
+"EF1a": 4,
+"wingless": 3
+},
+"ncbi_name": "Sarangesa dasahara",
+"bold": 16,
+"checked": "2026-12-24"
+},
+"Satarupa gopala": {
+"dna": "Satarupa gopala",
+"syn": [
+[
+"Satarupa hainana",
+"Evans, 1932",
+"heterotypic"
+],
+[
+"Satarupa malaya",
+"Evans, 1932",
+"heterotypic"
+],
+[
+"Satarupa tonkiniana",
+"Fruhstorfer, 1909",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Large White Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 363,
+"COI": 2,
+"16S": 1,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Satarupa gopala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Satyrus actaea": {
+"dna": "Satyrus actaea",
+"syn": [
+[
+"Satyrus aigoualensis",
+"Foulquier, 1923",
+"heterotypic"
+],
+[
+"Satyrus altaica",
+"Grum-Grshimailo",
+"heterotypic"
+],
+[
+"Satyrus ampla",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus andromorpha",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus atlantea",
+"Verity, 1927",
+"heterotypic"
+],
+[
+"Satyrus bellorum",
+"Verity, 1927",
+"heterotypic"
+],
+[
+"Satyrus bicoeca",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus biocellata",
+"Pionneau, 1927",
+"heterotypic"
+],
+[
+"Satyrus bipunctata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus carsicola",
+"Stauder, 1914",
+"heterotypic"
+],
+[
+"Satyrus castiliana",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Satyrus coeca",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus coeculus",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus decorata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus espunae",
+"Ribbe, 1928",
+"heterotypic"
+],
+[
+"Satyrus espunaensis",
+"Korb, 1916",
+"heterotypic"
+],
+[
+"Satyrus excedens",
+"Stauder, 1921",
+"heterotypic"
+],
+[
+"Satyrus ferulaeformis",
+"Verity, 1927",
+"heterotypic"
+],
+[
+"Satyrus ganssuensis",
+"Grum-Grshimailo",
+"heterotypic"
+],
+[
+"Satyrus gavina",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Satyrus herminia",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus hippolytus",
+"Herbst, 1796",
+"heterotypic"
+],
+[
+"Satyrus kenteana",
+"Staudinger",
+"heterotypic"
+],
+[
+"Satyrus macrophthalma",
+"Hafner, 1912",
+"heterotypic"
+],
+[
+"Satyrus maroccana",
+"Lucas, 1920",
+"heterotypic"
+],
+[
+"Satyrus maroccana",
+"Oberthür, 1921",
+"heterotypic"
+],
+[
+"Satyrus mattozi",
+"Monteiro, 1883",
+"heterotypic"
+],
+[
+"Satyrus megalomma",
+"Stauder, 1921",
+"heterotypic"
+],
+[
+"Satyrus meknesensis",
+"Strand",
+"heterotypic"
+],
+[
+"Satyrus merula",
+"Schultz, 1910",
+"heterotypic"
+],
+[
+"Satyrus microrientalpium",
+"Verity, 1953",
+"heterotypic"
+],
+[
+"Satyrus molykreia",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Satyrus monocellata",
+"Verity, 1953",
+"heterotypic"
+],
+[
+"Satyrus monoculus",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Satyrus monotona",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus monteiroi",
+"Mendes, 1910",
+"heterotypic"
+],
+[
+"Satyrus nevadensis",
+"Ribbe, 1905",
+"heterotypic"
+],
+[
+"Satyrus orientalpium",
+"Verity, 1927",
+"heterotypic"
+],
+[
+"Satyrus peas",
+"Hübner, 1798",
+"heterotypic"
+],
+[
+"Satyrus peascarsicola",
+"Stauder, 1922",
+"heterotypic"
+],
+[
+"Satyrus penastigma",
+"Stauder, 1921",
+"heterotypic"
+],
+[
+"Satyrus pentastigma",
+"Stauder, 1921",
+"heterotypic"
+],
+[
+"Satyrus pimpla",
+"Felder, 1867",
+"heterotypic"
+],
+[
+"Satyrus podarce",
+"Esper, 1806",
+"heterotypic"
+],
+[
+"Satyrus podarcina",
+"Fruhstorfer, 1909",
+"heterotypic"
+],
+[
+"Satyrus poeas",
+"Spuler, 1908",
+"heterotypic"
+],
+[
+"Satyrus posticealbopunctata",
+"Verity, 1953",
+"heterotypic"
+],
+[
+"Satyrus postpupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus quadripupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus radipupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus rickmersi",
+"Rosen, 1921",
+"heterotypic"
+],
+[
+"Satyrus sarita",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus statilinus",
+"Verity, 1927",
+"heterotypic"
+],
+[
+"Satyrus striata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus subtusbiocellata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus subtusbipupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus subtusunipupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus subtusvariegata",
+"Stauder, 1924",
+"heterotypic"
+],
+[
+"Satyrus subtusviolacea",
+"Stauder, 1921",
+"heterotypic"
+],
+[
+"Satyrus tripupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus tristriata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus umbra",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus unipunctata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus vivian",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus bipupillata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus caeca",
+"Schawerda, 1914",
+"heterotypic"
+],
+[
+"Satyrus exoculata",
+"Agenjo, 1963",
+"heterotypic"
+],
+[
+"Satyrus magna",
+"Evans, 1924",
+"heterotypic"
+],
+[
+"Satyrus ornata",
+"Schultz, 1910",
+"heterotypic"
+],
+[
+"Satyrus punctata",
+"Höfer, 1935",
+"heterotypic"
+],
+[
+"Satyrus tripunctata",
+"Agenjo, 1963",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Black Satyr",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 76,
+"COI": 30,
+"16S": 1,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Satyrus actaea",
+"bold": 10,
+"checked": "2026-12-24"
+},
+"Satyrus palaearcticus": {
+"dna": "Satyrus palaearcticus",
+"syn": [
+[
+"Oenis palaearcticus",
+"Staudinger, 1889",
+"homotypic"
+],
+[
+"Satyrus iole",
+"Leech, 1892",
+"heterotypic"
+],
+[
+"Satyrus lama",
+"Alphéraky, 1889",
+"heterotypic"
+],
+[
+"Satyrus nanshanica",
+"Grum-Grshimailo, 1902",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 22,
+"COI": 11,
+"16S": 4,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Paroeneis palaearcticus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Satyrus thelephassa": {
+"dna": "Satyrus thelephassa",
+"syn": [
+[
+"Eumenis thelephassa",
+"Hübner",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Satyrus thelephassa",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Scobura isota": {
+"dna": "Scobura isota",
+"syn": [
+[
+"Isma isota",
+"Swinhoe, 1893",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Khasi Forest Bob",
+"Catalogue of Life"
+],
+[
+"English",
+"Swinhoe's Forest Bob",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 287,
+"COI": 5,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Scobura isota",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Sebastonyma dolopia": {
+"dna": "Sebastonyma dolopia",
+"syn": [
+[
+"Hesperia dolopia",
+"Hewitson, 1868",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Tufted Ace",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 381,
+"COI": 9,
+"16S": 0,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Sebastonyma dolopia",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Seseria dohertyi": {
+"dna": "Seseria dohertyi",
+"syn": [
+[
+"Satarupa dohertyi",
+"Watson, 1893",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Himalayan White Flat",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ধলভিরিংগি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 378,
+"COI": 5,
+"16S": 2,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Seseria dohertyi",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Sinthusa chandrana": {
+"dna": "Sinthusa chandrana",
+"syn": [
+[
+"Hypolycaena chandrana",
+"Moore, 1882",
+"homotypic"
+],
+[
+"Sinthusa chandrana",
+"Seitz, 1926",
+"heterotypic"
+],
+[
+"Sinthusa discolor",
+"Seitz, 1926",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 5,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Sinthusa chandrana",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Sovia grahami": {
+"dna": "Sovia grahami",
+"syn": [
+[
+"Halpe grahami",
+"Evans, 1926",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Graham's Ace",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 14,
+"COI": 5,
+"16S": 0,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Sovia grahami",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Spalgis epeus": {
+"dna": "Spalgis epeus",
+"syn": [
+[
+"Gerydus epeus",
+"Westwood, 1851",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 343,
+"COI": 7,
+"16S": 5,
+"EF1a": 3,
+"wingless": 2
+},
+"ncbi_name": "Spalgis epeus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Spialia galba": {
+"dna": "Spialia galba",
+"syn": [
+[
+"Hesperia galba",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Hesperia minuscula",
+"Reverdin, 1933",
+"heterotypic"
+],
+[
+"Pyrgus superna",
+"Moore, 1865",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Grizzled Skipper",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian Grizzled Skipper",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian Skipper",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"सैराट",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"நரைச்சிறகுத் தாவி",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Spialia galba",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Spindasis lohita": {
+"dna": "Spindasis lohita",
+"syn": [
+[
+"Amblypodia lohita",
+"Horsfield, 1829",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 20,
+"COI": 11,
+"16S": 1,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Spindasis lohita",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Spitosa fylla": {
+"dna": "Spitosa fylla",
+"syn": [
+[
+"Taxila fylla",
+"Westwood, 1851",
+"homotypic"
+],
+[
+"Abisara fylla",
+"(Westwood, 1851)",
+"heterotypic"
+],
+[
+"Abisara fyllaria",
+"Fruhstorfer, 1914",
+"heterotypic"
+],
+[
+"Sospita fylla",
+"(Westwood, 1851)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 8,
+"COI": 6,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Abisara fylla",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Stichophthalma camadeva": {
+"dna": "Stichophthalma camadeva",
+"syn": [],
+"cm": [
+[
+"English",
+"Northern Jungle Queen",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Stichophthalma camadeva",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Stichophthalma sparta": {
+"dna": "Stichophthalma sparta",
+"syn": [
+[
+"Stichophthalma archbaldi",
+"Tytler, 1928",
+"heterotypic"
+],
+[
+"Stichophthalma evansi",
+"Tytler, 1928",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Stichophthalma sparta",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Strymon mackwoodi": {
+"dna": "Strymon mackwoodi",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Strymon mackwoodi",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Suastus gremius": {
+"dna": "Suastus gremius",
+"syn": [
+[
+"Hesperia gremius",
+"Fabricius, 1798",
+"homotypic"
+],
+[
+"Hesperia disu",
+"Kollar, 1844",
+"heterotypic"
+],
+[
+"Hesperia divodasa",
+"Moore, 1865",
+"heterotypic"
+],
+[
+"Suastus centripuncta",
+"Seitz, 1927",
+"heterotypic"
+],
+[
+"Suastus robsonii",
+"de Nicéville, 1895",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian Palm Bob",
+"Catalogue of Life"
+],
+[
+"English",
+"Oriental Palm Bob",
+"Catalogue of Life"
+],
+[
+"English",
+"Palm Bob",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"খয়েরা",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"ताड पपगा",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 371,
+"COI": 11,
+"16S": 3,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Suastus gremius",
+"bold": 25,
+"checked": "2026-12-24"
+},
+"Surendra quercetorum": {
+"dna": "Surendra quercetorum",
+"syn": [
+[
+"Amblypodia quercetorum",
+"Moore, 1857",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Acacia Blue",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"কল্কা রাংচিতি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 365,
+"COI": 6,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Surendra quercetorum",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Symbrenthia hypselis": {
+"dna": "Symbrenthia hypselis",
+"syn": [
+[
+"Symbrenthia assama",
+"Fruhstorfer, 1900",
+"homotypic"
+],
+[
+"Symbrenthia lilaea",
+"Hewitson, 1864",
+"heterotypic"
+],
+[
+"Symbrenthia cotanda",
+"Moore, 1874",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Himalayan jester",
+"Catalogue of Life"
+],
+[
+"English",
+"Spotted Jester",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 52,
+"COI": 22,
+"16S": 1,
+"EF1a": 3,
+"wingless": 11
+},
+"ncbi_name": "Symbrenthia hypselis",
+"bold": 54,
+"checked": "2026-12-24"
+},
+"Symphaedra nais": {
+"dna": "Symphaedra nais",
+"syn": [
+[
+"Papilio nais",
+"Forster, 1771",
+"homotypic"
+],
+[
+"Symphaedra alcandra",
+"Hübner, 1818",
+"heterotypic"
+],
+[
+"Symphaedra thyelia",
+"Fabricius, 1793",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 379,
+"COI": 5,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Symphaedra nais",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tagiades gana": {
+"dna": "Tagiades gana",
+"syn": [
+[
+"Pterygospidea gana",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Tagiades avala",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Tagiades javanus",
+"Kallis, 1933",
+"heterotypic"
+],
+[
+"Tagiades mahinda",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Tagiades menanto",
+"Plötz, 1885",
+"heterotypic"
+],
+[
+"Tagiades paceka",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Tagiades parakana",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Tagiades alica",
+"Moore, 1877",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Large Snow Flat",
+"Catalogue of Life"
+],
+[
+"English",
+"Suffused Snow Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 386,
+"COI": 10,
+"16S": 3,
+"EF1a": 4,
+"wingless": 3
+},
+"ncbi_name": "Tagiades gana",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Tagiades menaka": {
+"dna": "Tagiades menaka",
+"syn": [
+[
+"Pterygospidea menaka",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Tagiades gavina",
+"Fruhstorfer, 1910",
+"heterotypic"
+],
+[
+"Tagiades hainana",
+"Sonan, 1939",
+"heterotypic"
+],
+[
+"Tagiades vulturna",
+"Plötz, 1884",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dark-edged Snow Flat",
+"Catalogue of Life"
+],
+[
+"English",
+"Spotted Snow Flat",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 17,
+"COI": 6,
+"16S": 5,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Tagiades menaka",
+"bold": 4,
+"checked": "2026-12-24"
+},
+"Tajuria illurgioides": {
+"dna": "Tajuria illurgioides",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Tajuria illurgioides",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tajuria jalajala": {
+"dna": "Tajuria jalajala",
+"syn": [
+[
+"Myrina jalajala",
+"Felder, 1862",
+"homotypic"
+],
+[
+"Tajuria drucei",
+"Swinhoe, 1911",
+"heterotypic"
+],
+[
+"Tajuria sebonga",
+"Tytler, 1915",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pale Blue Royal",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Tajuria jalajala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tajuria maculatus": {
+"dna": "Tajuria maculatus",
+"syn": [
+[
+"Iolaus maculatus",
+"Hewitson, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"spotted royal",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Tajuria maculatus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tajuria thyia": {
+"dna": "Tajuria thyia",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Tajuria thyia",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tanaecia cocytus": {
+"dna": "Tanaecia cocytus",
+"syn": [
+[
+"Euthalia cocytus",
+"Fabricius, 1787",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lavender Count",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Tanaecia cocytus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tanaecia lepidea": {
+"dna": "Tanaecia lepidea",
+"syn": [
+[
+"Euthalia lepidea",
+"Butler, 1868",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Grey Count",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"মেঘা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 346,
+"COI": 16,
+"16S": 2,
+"EF1a": 4,
+"wingless": 2
+},
+"ncbi_name": "Tanaecia lepidea",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Taractrocera danna": {
+"dna": "Taractrocera danna",
+"syn": [
+[
+"Pamphila danna",
+"Moore, 1865",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Himalayan Grass Dart",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Taractrocera danna",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tarucus alteratus": {
+"dna": "Tarucus alteratus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Tarucus alteratus",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tarucus dharta": {
+"dna": "Tarucus dharta",
+"syn": [
+[
+"Taracus dharta",
+"Bethune-Baker, 1918",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Tarucus dharta",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tarucus theophrastus": {
+"dna": "Tarucus theophrastus",
+"syn": [
+[
+"Hesperia theophrastus",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Lycaena micaerulescens",
+"Oberthür, 1910",
+"heterotypic"
+],
+[
+"Lycaena nara",
+"Kollar, 1848",
+"heterotypic"
+],
+[
+"Lycaena radiata",
+"Oberthür, 1910",
+"heterotypic"
+],
+[
+"Tarucus indica",
+"Evans, 1932",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"African Pierrot",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Tiger Blue",
+"EUNIS Biodiversity Database"
+],
+[
+"English",
+"Pointed Pierrot",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 397,
+"COI": 23,
+"16S": 0,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Tarucus theophrastus",
+"bold": 17,
+"checked": "2026-12-24"
+},
+"Teinopalpus imperialis": {
+"dna": "Teinopalpus imperialis",
+"syn": [
+[
+"Teinopalpus imperialis bhumipholi",
+"Nakano & Sukkit, 1985",
+"heterotypic"
+],
+[
+"Teinopalpus imperialis f. kabruana",
+"Turlin, 1991",
+"heterotypic"
+],
+[
+"Teinopalpus imperialis f. leucopterus",
+"Nose, 1998",
+"heterotypic"
+],
+[
+"Teinopalpus imperialis gillesi",
+"Turlin, 1991",
+"heterotypic"
+],
+[
+"Teinopalpus imperialis hakkaorum",
+"Schäffler, 2004",
+"heterotypic"
+],
+[
+"Teinopalpus imperialis miecoae",
+"Morita, 1997",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Kaiser-I-Hind",
+"Catalogue of Life"
+],
+[
+"English",
+"Kaiserihind",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"কায়জার-ই-হিন্দ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 379,
+"COI": 10,
+"16S": 4,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Teinopalpus imperialis",
+"bold": 3,
+"checked": "2026-12-24"
+},
+"Telicota colon": {
+"dna": "Telicota colon",
+"syn": [
+[
+"Papilio colon",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Hesperia argeus",
+"Plötz, 1883",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Palm Dart",
+"Catalogue of Life"
+],
+[
+"English",
+"Pale Palm Dart",
+"Catalogue of Life"
+],
+[
+"English",
+"Pale-orange Darter",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 28,
+"COI": 16,
+"16S": 3,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Telicota colon",
+"bold": 19,
+"checked": "2026-12-24"
+},
+"Teratozephyrus tsangkie": {
+"dna": "Teratozephyrus tsangkie",
+"syn": [
+[
+"Thecla tsangkie",
+"Oberthür, 1886",
+"homotypic"
+],
+[
+"Zephyrus doni",
+"Tytler, 1915",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Teratozephyrus tsangkie",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Thauria aliris": {
+"dna": "Thauria aliris",
+"syn": [],
+"cm": [
+[
+"English",
+"Tufted Jungle King",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 385,
+"COI": 8,
+"16S": 0,
+"EF1a": 3,
+"wingless": 3
+},
+"ncbi_name": "Thauria aliris",
+"bold": 11,
+"checked": "2026-12-24"
+},
+"Thecla leechii": {
+"dna": "Thecla leechii",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Thecla leechii",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Thecla ziha": {
+"dna": "Thecla ziha",
+"syn": [
+[
+"Dipsas ziha",
+"Hewitson, 1865",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Thecla ziha",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Thoressa aina": {
+"dna": "Thoressa aina",
+"syn": [
+[
+"Halpe aina",
+"de Nicéville, 1890",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Thoressa aina",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Thoressa gupta": {
+"dna": "Thoressa gupta",
+"syn": [
+[
+"Halpe gupta",
+"de Nicéville, 1886",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Thoressa gupta",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Thoressa sitala": {
+"dna": "Thoressa sitala",
+"syn": [
+[
+"Halpe sitala",
+"de Nicéville, 1885",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Nilgiri Plain Ace",
+"Catalogue of Life"
+],
+[
+"English",
+"Tamil Ace",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Thoressa sitala",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Tirumala limniace": {
+"dna": "Tirumala limniace",
+"syn": [
+[
+"Papilio limniace",
+"Cramer, 1775",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Tiger",
+"Catalogue of Life"
+],
+[
+"English",
+"Blue Tiger Butterfly",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"হিমলকুচি",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"निल रूईकर",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"நீல வரியன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 390,
+"COI": 27,
+"16S": 8,
+"EF1a": 3,
+"wingless": 4
+},
+"ncbi_name": "Tirumala limniace",
+"bold": 10,
+"checked": "2026-12-24"
+},
+"Troides amphrysus": {
+"dna": "Troides amphrysus",
+"syn": [
+[
+"Ornithoptera amphrysus euthydemus",
+"Fruhstorfer, 1913",
+"heterotypic"
+],
+[
+"Ornithoptera amphrysus niasicus",
+"Fruhstorfer, 1898",
+"heterotypic"
+],
+[
+"Ornithoptera flavicollis",
+"Druce, 1873",
+"heterotypic"
+],
+[
+"Papilio amphrysus arasada",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Troides amphrysus centralis",
+"Deslisle, 1993",
+"heterotypic"
+],
+[
+"Troides amphrysus chrysomelas",
+"Parrott & Schmidt, 1984",
+"heterotypic"
+],
+[
+"Troides amphrysus gardineri",
+"Fruhstorfer, 1902",
+"heterotypic"
+],
+[
+"Troides amphrysus joanae",
+"Parrott, 1989",
+"heterotypic"
+],
+[
+"Troides amphrysus kecilensis",
+"Schäffler, 1999",
+"heterotypic"
+],
+[
+"Troides amphrysus naokae",
+"Morita, 1996",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Malay Birdwing",
+"The IUCN Red List of Threatened Species"
+],
+[
+"English",
+"Malayan Birdwing",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 41,
+"COI": 17,
+"16S": 11,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Troides amphrysus",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Troides minos": {
+"dna": "Troides minos",
+"syn": [],
+"cm": [
+[
+"English",
+"Malabar Birdwing",
+"Catalogue of Life"
+],
+[
+"English",
+"Southern Birdwing",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"ഗരുഡശലഭം",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"பொன்னழகி",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 5,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Troides minos",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Una usta": {
+"dna": "Una usta",
+"syn": [
+[
+"Zizera usta",
+"Distant, 1886",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Singleton",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 368,
+"COI": 5,
+"16S": 0,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Una usta",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Vanessa cardui": {
+"dna": "Vanessa cardui",
+"syn": [
+[
+"Papilio cardui",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Cynthia elymi",
+"Rambur, 1829",
+"heterotypic"
+],
+[
+"Cynthia litoralis",
+"de Souza, 1926",
+"heterotypic"
+],
+[
+"Papilio carduelis",
+"Seba, 1765",
+"heterotypic"
+],
+[
+"Pryrameis martha-maria",
+"Stephan, 1924",
+"heterotypic"
+],
+[
+"Pyrameis brunnea-albimaculata",
+"Reuss, 1915",
+"heterotypic"
+],
+[
+"Pyrameis carduelina",
+"Alphéraky, 1908",
+"heterotypic"
+],
+[
+"Pyrameis carduelis",
+"Cramer, 1775",
+"heterotypic"
+],
+[
+"Pyrameis carduelis",
+"Schultz, 1906",
+"heterotypic"
+],
+[
+"Pyrameis elymnias",
+"Rambur, 1829",
+"heterotypic"
+],
+[
+"Pyrameis japonica",
+"Stichel, 1908",
+"heterotypic"
+],
+[
+"Pyrameis johni",
+"Fischer de Waldheim, 1932",
+"heterotypic"
+],
+[
+"Pyrameis minor",
+"Cannaviello, 1900",
+"heterotypic"
+],
+[
+"Pyrameis pallens",
+"Noel, 1881",
+"heterotypic"
+],
+[
+"Pyrameis rogeri",
+"Meilhan, 1929",
+"heterotypic"
+],
+[
+"Pyrameis rosacea",
+"Reuss, 1915",
+"heterotypic"
+],
+[
+"Pyrameis rosea",
+"Pionneau, 1926",
+"heterotypic"
+],
+[
+"Pyrameis schoenfellneri",
+"Hoffmann, 1925",
+"heterotypic"
+],
+[
+"Pyrameis subfracta",
+"Stach, 1925",
+"heterotypic"
+],
+[
+"Pyrameis takesakiana",
+"Katô, 1925",
+"heterotypic"
+],
+[
+"Pyrameis varini",
+"Meilhan, 1929",
+"heterotypic"
+],
+[
+"Vanessa albicans",
+"Verity, 1950",
+"heterotypic"
+],
+[
+"Vanessa albipuncta",
+"Lempke, 1956",
+"heterotypic"
+],
+[
+"Vanessa ate",
+"Strecker",
+"heterotypic"
+],
+[
+"Vanessa belladonna",
+"Godart, 1821",
+"heterotypic"
+],
+[
+"Vanessa carnea",
+"Fritsch",
+"heterotypic"
+],
+[
+"Vanessa inops",
+"Verity & Querci, 1924",
+"heterotypic"
+],
+[
+"Vanessa inornata",
+"Bramson, 1886",
+"heterotypic"
+],
+[
+"Vanessa koreana",
+"Bryk, 1946",
+"heterotypic"
+],
+[
+"Vanessa minor",
+"Gunder, 1928",
+"heterotypic"
+],
+[
+"Vanessa nigripuncta",
+"Lempke, 1956",
+"heterotypic"
+],
+[
+"Vanessa universa",
+"Verity, 1919",
+"heterotypic"
+],
+[
+"Vanessa wiskotti",
+"Standfuss, 1896",
+"heterotypic"
+],
+[
+"Pyrameis flava",
+"Bandermann, 1928",
+"heterotypic"
+],
+[
+"Pyrameis pallida",
+"Schøyen, 1881",
+"heterotypic"
+],
+[
+"Vanessa ushuwaia",
+"Bryk, 1944",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Cosmopolitan",
+"Catalogue of Life"
+],
+[
+"English",
+"Cosmopolitan Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Painted Lady",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Painted Lady Butterfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Thistle Butterfly",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"ചിത്രിത",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 23401,
+"COI": 330,
+"16S": 26,
+"EF1a": 15,
+"wingless": 14
+},
+"ncbi_name": "Vanessa cardui",
+"bold": 500,
+"checked": "2026-12-24"
+},
+"Vindula erota": {
+"dna": "Vindula erota",
+"syn": [
+[
+"Cynthia erota",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Cynthia gedeana",
+"Fruhstorfer, 1906",
+"heterotypic"
+],
+[
+"Cynthia saloma",
+"de Nicéville, 1886",
+"homotypic"
+],
+[
+"Cynthia saloma",
+"Swinhoe, 1889",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Cruiser",
+"Catalogue of Life"
+],
+[
+"English",
+"Cruiser",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"ঝাঁকপাল্লা",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 15,
+"COI": 9,
+"16S": 2,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Vindula erota",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Yasoda tripunctata": {
+"dna": "Yasoda tripunctata",
+"syn": [
+[
+"Loxura tripunctata",
+"Hewitson, 1863",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Branded Yamfly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 361,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Yasoda tripunctata",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Ypthima baldus": {
+"dna": "Ypthima baldus",
+"syn": [
+[
+"Ypthima gallienus",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Ypthima horsfieldii",
+"Moore, 1884",
+"heterotypic"
+],
+[
+"Ypthima humei",
+"Elwes",
+"heterotypic"
+],
+[
+"Ypthima ishigakina",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Ypthima madrasa",
+"Evans, 1924",
+"heterotypic"
+],
+[
+"Ypthima marshalli",
+"Butler, 1882",
+"heterotypic"
+],
+[
+"Ypthima morus",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Ypthima newboldi",
+"Distant, 1882",
+"heterotypic"
+],
+[
+"Ypthima pasitelides",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Ypthima satpura",
+"Evans, 1924",
+"heterotypic"
+],
+[
+"Ypthima scota",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Ypthima selinuntius",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Ypthima zodina",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Five ring",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Five-ring",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"পাঁচ বুঁদি",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"ஐந்து வளையன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 554,
+"COI": 118,
+"16S": 5,
+"EF1a": 28,
+"wingless": 3
+},
+"ncbi_name": "Ypthima baldus",
+"bold": 288,
+"checked": "2026-12-24"
+},
+"Ypthima chenu": {
+"dna": "Ypthima chenu",
+"syn": [
+[
+"Satyrus chenu",
+"Guérin-Méneville, 1843",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Nilgiri Four-ring",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Ypthima chenu",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Ypthima inica": {
+"dna": "Ypthima inica",
+"syn": [
+[
+"Yphthima inica",
+"Hewitson, 1864",
+"homotypic"
+],
+[
+"Ypthima alkibie",
+"Swinhoe, 1886",
+"heterotypic"
+],
+[
+"Ypthima ariaspa",
+"Moore, 1874",
+"heterotypic"
+],
+[
+"Ypthima complexiva",
+"Swinhoe, 1886",
+"heterotypic"
+],
+[
+"Ypthima daedala",
+"Swinhoe, 1886",
+"heterotypic"
+],
+[
+"Ypthima rara",
+"Butler, 1883",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lesser Three-ring",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ypthima inica",
+"bold": 6,
+"checked": "2026-12-24"
+},
+"Ypthima methora": {
+"dna": "Ypthima methora",
+"syn": [
+[
+"Ypthima gela",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Ypthima persimilis",
+"Elwes & Edwards, 1893",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Ypthima methora",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Ypthima nikaea": {
+"dna": "Ypthima nikaea",
+"syn": [
+[
+"Yphthima sakra",
+"Moore, 1857",
+"homotypic"
+],
+[
+"Thymipa austeni",
+"Moore",
+"heterotypic"
+],
+[
+"Ypthima leechi",
+"Forster, 1948",
+"heterotypic"
+],
+[
+"Ypthima matinia",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Kumaon Five-ring",
+"Catalogue of Life"
+],
+[
+"English",
+"Moore’s Fivering",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ypthima nikaea",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Ypthima savara": {
+"dna": "Ypthima savara",
+"syn": [
+[
+"Ypthima tonkiniana",
+"Fruhstorfer, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pallid Fivering",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ypthima savara",
+"bold": 2,
+"checked": "2026-12-24"
+},
+"Ypthima ypthimoides": {
+"dna": "Ypthima ypthimoides",
+"syn": [
+[
+"Ypthima robinsoni",
+"Distant, 1882",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Palni Four-ring",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Ypthima ypthimoides",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Zela zeus": {
+"dna": "Zela zeus",
+"syn": [],
+"cm": [
+[
+"English",
+"Orange-ciliate Palmer",
+"Catalogue of Life"
+],
+[
+"English",
+"Red Palmer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 364,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Zela zeus",
+"bold": 1,
+"checked": "2026-12-24"
+},
+"Zemeros flegyas": {
+"dna": "Zemeros flegyas",
+"syn": [
+[
+"Papilio allica",
+"Fabricius, 1787",
+"heterotypic"
+],
+[
+"Zemeros annamensis",
+"Fruhstorfer, 1912",
+"heterotypic"
+],
+[
+"Zemeros confucius",
+"Moore, 1878",
+"heterotypic"
+],
+[
+"Zemeros esla",
+"Fruhstorfer, 1912",
+"heterotypic"
+],
+[
+"Zemeros indicus",
+"Fruhstorfer, 1898",
+"heterotypic"
+],
+[
+"Zemeros pullus",
+"Talbot, 1936",
+"heterotypic"
+]
+],
+"cm": [
+[
+"Bengali",
+"পুঞ্চিনেল্লো",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 397,
+"COI": 21,
+"16S": 2,
+"EF1a": 4,
+"wingless": 4
+},
+"ncbi_name": "Zemeros flegyas",
+"bold": 10,
+"checked": "2026-12-24"
+},
+"Zinaspa todara": {
+"dna": "Zinaspa todara",
+"syn": [
+[
+"Surendra todara",
+"Moore, 1883",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Silver Streaked Acacia Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Zinaspa todara",
+"bold": 0,
+"checked": "2026-12-24"
+},
+"Zizeeria karsandra": {
+"dna": "Zizeeria karsandra",
+"syn": [
+[
+"Polyommatus karsandra",
+"Moore, 1865",
+"homotypic"
+],
+[
+"Lampides neis",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Lycaena brahmina",
+"Felder, C. & Felder, R., 1865",
+"heterotypic"
+],
+[
+"Lycaena conformis",
+"Butler, 1877",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Dark Grass Blue",
+"National checklists and red lists for European butterflies"
+],
+[
+"English",
+"Spotted Grass-blue",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கரும்புல் நீலன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 411,
+"COI": 31,
+"16S": 2,
+"EF1a": 2,
+"wingless": 2
+},
+"ncbi_name": "Zizeeria karsandra",
+"bold": 191,
+"checked": "2026-12-24"
+},
+"Zizina otis": {
+"dna": "Zizina otis",
+"syn": [
+[
+"Papilio otis",
+"Fabricius, 1787",
+"homotypic"
+],
+[
+"Zizera sylvia",
+"Nakahara, 1922",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Grass-Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Lesser Grass Blue",
+"Catalogue of Life"
+],
+[
+"English",
+"Lesser Grass-Blue",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 564,
+"COI": 61,
+"16S": 5,
+"EF1a": 2,
+"wingless": 3
+},
+"ncbi_name": "Zizina otis",
+"bold": 271,
+"checked": "2026-12-24"
+},
+"Zographetus satwa": {
+"dna": "Zographetus satwa",
+"syn": [
+[
+"Isoteinon satwa",
+"de Nicéville, 1884",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Purple and Gold Flitter",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সোনা জিরানি",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 3,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Zographetus satwa",
+"bold": 0,
+"checked": "2026-12-24"
+}
+}
