@@ -150,8 +150,8 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
     ok('Version 2: current name in brackets', /\(.+\)/.test(v.lab), v.lab);
     ok('Version 2: every known name has its synonyms, common names and DNA looked up', v.noex.length === 0 && v.syn > 0 && v.cm > 0 && v.coi > 0, `${v.syn} with synonyms, ${v.cm} common names, ${v.coi} COI, ${v.bold} BOLD; missing ${v.noex.length} ${v.noex.slice(0, 3).join(', ')}`);
     ok('Version 2: today\'s card (name, family, IUCN, COI, BOLD)', /Catalogue of Life/.test(v.taxT) && /Family now/.test(v.taxT) && /IUCN Red List now/.test(v.taxT) && /COI \d/.test(v.taxT) && /BOLD Systems/.test(v.taxT), v.taxT);
-    ok('Version 2: synonyms now', /Accepted name/.test(v.synT) && /\d+ names/.test(v.synT), (v.synT || '').slice(0, 120));
-    ok('Version 2: common names now', /Common names now.*English|Common names now.*\d+ names/.test(v.cmT), (v.cmT || '').slice(0, 120));
+    ok('Version 2: synonyms now', /Accepted name/.test(v.synT) && /\d+ names?/.test(v.synT), (v.synT || '').slice(0, 120));
+    ok('Version 2: common names now', /Common names now.*English|Common names now.*\d+ names?/.test(v.cmT), (v.cmT || '').slice(0, 120));
     ok('Version 2: today\'s details open for every butterfly', v.err.length === 0, v.err.slice(0, 3).join('; '));
   }
   if (LIVE) await require('./retry-busy.js')(bad);

@@ -168,13 +168,13 @@ function synNow(D) {
   const u = NOWN.get(+D.key), x = D.ex; let h = `<div style="font:bold 12px var(--arial);color:#7d0000;margin-bottom:4px">Synonyms now &ndash; Catalogue of Life (2026)</div>`;
   if (!x) return h + 'The name is not known to the Catalogue of Life at species level, so it has no synonyms there.';
   h += `<div style="margin-bottom:4px"><b>Accepted name:</b> <i>${esc(u[0] || D.row[2] + ' ' + D.row[3])}</i> ${esc(u[1] || '')}</div>`;
-  return h + (x.s.length ? x.s.map(([n, a, k]) => `<div>${k === 'homotypic' ? '&equiv;' : k === 'misapplied' ? '&ne;' : '='} <i>${esc(n)}</i> ${esc(a)}${k === 'misapplied' ? ' (misapplied)' : ''}</div>`).join('') + `<div style="margin-top:6px;color:#555;font-size:11px">&equiv; same type &nbsp; = different type &middot; ${x.s.length} names</div>` : 'No synonyms are listed.');
+  return h + (x.s.length ? x.s.map(([n, a, k]) => `<div>${k === 'homotypic' ? '&equiv;' : k === 'misapplied' ? '&ne;' : '='} <i>${esc(n)}</i> ${esc(a)}${k === 'misapplied' ? ' (misapplied)' : ''}</div>`).join('') + `<div style="margin-top:6px;color:#555;font-size:11px">&equiv; same type &nbsp; = different type &middot; ${x.s.length} name${x.s.length === 1 ? "" : "s"}</div>` : 'No synonyms are listed.');
 }
 function cmNow(D) {
   const x = D.ex; let h = `<div style="font:bold 12px var(--arial);color:#7d0000;margin-bottom:4px">Common names now &ndash; GBIF (2026)</div>`, last = '';
   if (!x || !x.c.length) return h + 'No common names in English or the languages of India are recorded there today for this butterfly.';
   for (const [l, n, src] of x.c) { if (l !== last) { h += `<div style="margin-top:4px;color:#008080;font-weight:bold">${esc(l)}</div>`; last = l; } h += `<div title="${esc(src)}">${esc(n)}</div>`; }
-  return h + `<div style="margin-top:6px;color:#555;font-size:11px">${x.c.length} names</div>`;
+  return h + `<div style="margin-top:6px;color:#555;font-size:11px">${x.c.length} name${x.c.length === 1 ? "" : "s"}</div>`;
 }
 
 // ---------- list boxes and the four-list panel ----------
