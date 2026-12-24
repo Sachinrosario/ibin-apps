@@ -1873,6 +1873,78 @@
       ]
     },
     {
+      "name": "Cyber Taxonomy",
+      "icon": "apps/cyber-taxonomy.png",
+      "origin": "Cyber Taxonomy: valid names, synonyms and basionyms of plants compared across the floras of India.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Plants",
+      "editions": [
+        {
+          "id": "cyber-taxonomy",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original program rebuilt screen for screen. Choose a genus and a name of the coffee family (Rubiaceae) and see which of 20 floras of India accept it, treat it as a synonym or give it as a basionym; move between valid names, synonyms and basionyms with the history tree; open the publication, herbarium pictures, scanned flora pages and the distribution table. Names can be corrected and saved, as in the original.",
+          "facts": [
+            "464 names",
+            "103 genera",
+            "20 floras",
+            "1,221 distribution records",
+            "Valid names, synonyms and basionyms"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/cyber-taxonomy/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "CyberTaxonomy_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "CyberTaxonomy.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "CyberTaxonomy_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "CyberTaxonomy_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "CyberTaxonomy_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "Faithful rebuild of Cyber Taxonomy."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Jeeva Sampada",
       "icon": "apps/jeeva-sampada.png",
       "origin": "Jeeva Sampada (2012): biodiversity databases of India under one roof, pooled by the DBT assembling project from databases made by scientists at centres across the country.",

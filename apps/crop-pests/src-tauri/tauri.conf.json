@@ -28,8 +28,8 @@
     "publisher": "IBIN Apps",
     "copyright": "Crop Pests (c) K.N. Ganeshaiah, University of Agricultural Sciences, Bangalore. Rebuild 2026.",
     "category": "Education",
-    "shortDescription": "Medicinal and economically important plants of India",
-    "longDescription": "Version 1: Crop Pests, the plant resources database of Jeeva Sampada, as a program of its own: 1,956 medicinal and economically important plants with classification, common names, floras, distribution maps, web pages, pictures, accessions, uses, pests and patents.",
+    "shortDescription": "Insects of Indian crops: pests, vectors, natural enemies and pollinators",
+    "longDescription": "Version 1: the four databases of crop pests, vectors, natural enemies and pollinators of Indian crops, with classification, distribution maps, diagnosis, hosts, references, pictures and web pages.",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",

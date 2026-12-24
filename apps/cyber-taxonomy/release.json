@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Cyber Taxonomy – Version 1 – Original (1.0.0)",
+  "fileBase": "CyberTaxonomy",
+  "test": "tests/cyber-taxonomy.test.js"
+}

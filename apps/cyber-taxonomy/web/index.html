@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Taxonomy</title>
+<link rel="icon" href="ui/icon.png">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1024px;height:768px;transform-origin:0 0;background:#d4d0c8;overflow:hidden;user-select:none;-webkit-user-select:none;font:bold 13px Arial,Helvetica,sans-serif;color:#000}
+#stage *{box-sizing:border-box}
+.abs{position:absolute}
+.cap{position:absolute;left:0;height:18px;background:linear-gradient(90deg,#0a246a,#a6caf0);color:#fff;font:bold 11px/18px Tahoma,Verdana,Arial,sans-serif;padding-left:20px;white-space:nowrap}
+.cap img{position:absolute;left:3px;top:1px;width:16px;height:16px}
+.cb{position:absolute;top:2px;width:16px;height:14px;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;color:#000;font:bold 11px/11px Arial;text-align:center}
+.sunk{position:absolute;background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #404040}
+.btn{position:absolute;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px 0 #808080;font:bold 13px/15px Arial,Helvetica,sans-serif;color:#000;text-align:center;display:flex;align-items:center;justify-content:center;white-space:pre;cursor:default}
+.btn.foc{border-color:#000;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #808080;outline:1px dotted #000;outline-offset:-5px}
+.btn.off,.ib.off{pointer-events:none}
+.btn.off{color:#808080;text-shadow:1px 1px 0 #fff}
+.ib{position:absolute;cursor:default}
+.lst{position:absolute;overflow:auto;white-space:pre}
+.lst::-webkit-scrollbar{width:16px;height:16px;background:#ebe8e3}
+.lst::-webkit-scrollbar-thumb{background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff}
+.lst::-webkit-scrollbar-corner{background:#d4d0c8}
+.row{padding:0 2px;min-width:100%;width:max-content;line-height:15px}
+.pick:hover{outline:1px dotted #000;outline-offset:-1px}
+.valid{color:#008000}.synonym{color:#e00000}.basionym,.synbasionym{color:#0000c0}
+input.sunk{font:bold 13px Arial,Helvetica,sans-serif;padding:0 2px;border-radius:0;outline:0;user-select:text;-webkit-user-select:text}
+table.dt{border-collapse:collapse;font:bold 11px Verdana,Arial,sans-serif;font-family:Arial,sans-serif;color:#804040;table-layout:fixed;width:780px}
+table.dt th{background:#804040;color:#fff;text-align:left;border:1px solid #000;height:33px;padding:0 3px}
+table.dt td{border:1px solid #808080;padding:0 3px;height:33px}
+table.dt .a{background:#ccb8b0}table.dt .b{background:#dfd0cc}
+</style></head>
+<body>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script>
+"use strict";
+const VERSION = '1.0.0', {stage, el, img, box, esc} = CL, U = 'ui/', KEY = 'cyber-taxonomy-changes';
+// ---- the tables ----
+const T = n => CT[n].r;
+const FLO = new Map(T('flora_master').map(r => [r[0], r]));
+const floraText = f => { const r = FLO.get(f); return `${r[1]} ; ${r[3]} ; ${r[2]} ; ${r[4]} ; ${r[5]}`; };
+const MASTER = T('species_master').map(r => ({id: r[0], g: r[1], s: r[2], ssp: r[3], v: r[4], n: r[5], st: r[6]}));
+const NAME = new Map(MASTER.map(m => [m.id, m]));
+const GENERA = [...new Set(MASTER.map(m => m.g))].sort((a, b) => a.toLowerCase() < b.toLowerCase() ? -1 : 1);
+const idx = (rows, c) => { const m = new Map(); rows.forEach(r => (m.get(r[c]) || m.set(r[c], []).get(r[c])).push(r)); return m; };
+const REC = new Map(T('species_data').map(r => [r[0], r]));                               // record id -> the accepted name in one flora
+const SP = idx(T('species_data'), 2), SYN = idx(T('synonym_data'), 1), BAS = idx(T('basionym_data'), 1), SB = idx(T('synonym_basionym_data'), 0);
+const SYNREC = idx(T('synonym_data'), 0), BASREC = idx(T('basionym_data'), 0), SYNBAS = idx(T('synonym_data'), 4), SBBAS = idx(T('synonym_basionym_data'), 3);
+const FST = new Map();                                                                     // species -> flora -> set of statuses
+T('temp').forEach(([s, f, st]) => { const a = FST.get(s) || FST.set(s, new Map()).get(s); (a.get(f) || a.set(f, new Set()).get(f)).add(st); });
+const floraOf = rec => REC.has(rec) ? REC.get(rec)[1] : null;
+// every place where a name is recorded: {row, nameCol, pubCol, flora}
+function uses(st, sp, F) {
+  let u = [];
+  if (st === 'valid') u = (SP.get(sp) || []).map(r => ({t: 'species_data', r, n: 3, p: 4, f: r[1]}));
+  else if (st === 'synonym') u = (SYN.get(sp) || []).map(r => ({t: 'synonym_data', r, n: 2, p: 3, f: floraOf(r[0])}));
+  else if (st === 'basionym') u = (BAS.get(sp) || []).map(r => ({t: 'basionym_data', r, n: 2, p: 3, f: floraOf(r[0])}));
+  else u = (SB.get(sp) || []).flatMap(r => (SYNBAS.get(r[3]) || []).map(s => ({t: 'synonym_basionym_data', r, n: 1, p: 2, f: floraOf(s[0])})));   // basionym of a synonym
+  return F ? u.filter(x => x.f === F) : u;
+}
+function nameOf(st, sp, F) {                                                               // in one flora: its spelling; in all: the most frequent one
+  const c = new Map(); uses(st, sp, F).forEach(x => c.set(x.r[x.n], (c.get(x.r[x.n]) || 0) + 1));
+  let best = '', k = 0; for (const [n, v] of c) if (v > k) { best = n; k = v; }
+  return best || (NAME.get(sp) || {}).n || '';
+}
+const pubOf = (st, sp, F) => { const u = uses(st, sp, F)[0]; return u && u.r[u.p] !== '0' ? u.r[u.p] : ''; };
+function links(h) {                                                                        // the two buttons: left and right lists of the name shown
+  const F = h.F, inF = rec => REC.has(rec) && (!F || floraOf(rec) === F), same = n => F || n === h.n, L = [], R = [];   // over all floras only the spelling shown counts
+  const add = (a, st, sp, n) => { if (!a.some(x => x.st === st && x.sp === sp && x.n === n)) a.push({st, sp, n}); };
+  if (h.st === 'valid') (SP.get(h.sp) || []).filter(r => (!F || r[1] === F) && same(r[3])).forEach(r => { (SYNREC.get(r[0]) || []).forEach(s => add(L, 'synonym', s[1], s[2])); (BASREC.get(r[0]) || []).forEach(b => add(R, 'basionym', b[1], b[2])); });
+  else if (h.st === 'synonym') (SYN.get(h.sp) || []).filter(s => inF(s[0]) && same(s[2])).forEach(s => { const r = REC.get(s[0]); add(L, 'valid', r[2], r[3]); if (s[4]) (SBBAS.get(s[4]) || []).forEach(b => add(R, 'synbasionym', b[0], b[1])); });
+  else if (h.st === 'basionym') (BAS.get(h.sp) || []).filter(b => inF(b[0]) && same(b[2])).forEach(b => { const r = REC.get(b[0]); add(L, 'valid', r[2], r[3]); });
+  else (SB.get(h.sp) || []).filter(b => same(b[1])).forEach(b => (SYNBAS.get(b[3]) || []).filter(s => inF(s[0])).forEach(s => add(L, 'synonym', s[1], s[2])));
+  return [L, R];
+}
+const floras = sp => [...(FST.get(sp) || new Map()).keys()].filter(f => FLO.has(f)).sort((a, b) => FLO.get(a)[1].toLowerCase() < FLO.get(b)[1].toLowerCase() ? -1 : 1);
+const subs = sp => { const m = NAME.get(sp); return m ? [...new Set(MASTER.filter(x => x.g === m.g && x.s === m.s && (x.ssp !== '0' || x.v !== '0')).map(x => x.n))].sort() : []; };
+const speciesList = g => { const o = {valid: 0, synonym: 1, basionym: 2, synbasionym: 2}, seen = new Set(); return MASTER.filter(m => m.g === g).filter(m => { const k = m.n + o[m.st]; if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => a.n === b.n ? o[a.st] - o[b.st] : a.n < b.n ? -1 : 1); };
+// ---- changes typed into the boxes; kept in this browser when Exit asks and the answer is OK ----
+let changes = [], dirty = false;
+const setCell = (t, i, c, v) => { CT[t].r[i][c] = v; };
+try { (JSON.parse(localStorage.getItem(KEY)) || []).forEach(x => { setCell(...x); changes.push(x); }); } catch (e) {}
+function edit(which, v) {
+  const h = H[cur]; if (!h) return; const old = which === 'n' ? h.n : pubOf(h.st, h.sp, h.F); if (v === old || (which === 'n' && !v.trim())) return;
+  uses(h.st, h.sp, h.F).filter(u => u.r[u[which]] === old).forEach(u => { const x = [u.t, CT[u.t].r.indexOf(u.r), u[which], v]; setCell(...x); changes.push(x); dirty = true; });
+  if (which === 'n') { h.n = v; H.forEach(o => { if (o.st === h.st && o.sp === h.sp && o.n === old) o.n = v; }); drawHistory(); }
+}
+// ---- the windows ----
+let H = [], cur = -1, clicked = false, genus = '', openList = null, form = null, dlg = null;
+const B = (p, x, y, w, h, t, fn, off, extra) => { const b = el('div', box(x, y, w, h) + (extra || ''), p, 'btn' + (off ? ' off' : '')); b.textContent = t; b.addEventListener('click', e => { e.stopPropagation(); fn(b); }); return b; };
+const cap = (p, y, w, t, icon) => { const c = el('div', `top:${y}px;width:${w}px;`, p, 'cap'); c.textContent = t; img(U + icon, 3, 1, c); return c; };
+const capBtn = (c, x, t, fn, title) => { const b = el('div', `left:${x}px;`, c, 'cb'); b.textContent = t; b.title = title; b.addEventListener('click', fn); return b; };
+function quitApp() { try { window.close(); } catch (e) {} setTimeout(() => { document.body.innerHTML = '<div style="position:fixed;inset:0;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:20px Arial"><div>Cyber Taxonomy is closed.</div><button style="font:16px Arial;padding:8px 18px" onclick="location.reload()">Open again</button></div>'; }, 150); }
+const main = el('div', box(0, 0, 1024, 768));
+main.className = 'abs';
+{ const c = cap(main, 0, 1024, 'MDIForm1', 'icon16.png'); capBtn(c, 972, '_', () => document.exitFullscreen && document.fullscreenElement && document.exitFullscreen(), 'Minimise');
+  capBtn(c, 988, '\u25a1', () => document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(), 'Full screen'); capBtn(c, 1006, '\u00d7', () => exit(), 'Close'); }
+const menu = el('div', box(0, 18, 1024, 21) + 'font:11px/21px Tahoma,Verdana,Arial,sans-serif;', main, 'abs');
+{ const v = el('div', box(2, 0, 34, 21) + 'padding-left:4px;cursor:default;', menu, 'abs'); v.id = 'view'; v.textContent = 'view'; v.addEventListener('click', openForm); }
+const mdi = el('div', box(0, 39, 1024, 729) + 'background:#808080;border:2px solid;border-color:#404040 #fff #fff #404040;', main, 'abs');
+{ const c = el('div', box(0, 560, 1020, 110) + 'text-align:center;color:#fff;font:bold 15px/24px Arial,Helvetica,sans-serif;', mdi, 'abs'); c.id = 'credit';
+  c.innerHTML = `Proprietary right holder - Dr. K.N. Ganeshaiah<br>Updated in 2026 by Dr. Sachin A. Rosario<br><span style="font:12px Arial">Version 1 (${VERSION}) &middot; click <u>view</u> at the top left to open the names</span>`; }
+let F3 = null, W = {};
+function openForm() {
+  if (F3) return; genus = ''; H = []; cur = -1;
+  F3 = el('div', box(2, 20, 1022, 748) + 'background:#d4d0c8;border-left:2px solid #404040;border-top:2px solid #fff;', main, 'abs'); F3.id = 'form3';
+  // children are placed with the co-ordinates of the whole 1024 x 768 screen
+  const P = el('div', 'left:-4px;top:-22px;width:1024px;height:768px;', F3, 'abs');
+  { const c = cap(P, 24, 1019, 'Form3', 'icon16.png'); c.style.left = '5px'; capBtn(c, 1000, '\u00d7', closeForm, 'Close'); }
+  const lab = (x, y, t) => { const l = el('div', `left:${x}px;top:${y}px;font:bold 16px/18px Arial,Helvetica,sans-serif;white-space:nowrap;`, P, 'abs'); l.textContent = t; return l; };
+  lab(23, 53, 'Genus :'); lab(247, 53, 'Species List :');
+  W.genus = el('div', box(95, 53, 145, 23) + 'cursor:default;', P, 'sunk'); W.genus.id = 'genus'; W.genus.addEventListener('click', e => { e.stopPropagation(); genusList(); });
+  W.gtxt = el('span', 'position:absolute;left:5px;top:1px;line-height:16px;white-space:nowrap;', W.genus); dropBtn(W.genus, 125, 0, 16, 19);
+  W.sp = el('div', box(359, 53, 418, 25) + 'cursor:default;', P, 'sunk'); W.sp.id = 'species'; W.sp.addEventListener('click', e => { e.stopPropagation(); spList(); });
+  W.stxt = el('span', 'position:absolute;left:1px;top:1px;line-height:18px;white-space:nowrap;', W.sp); dropBtn(W.sp, 390, -1, 25, 24);
+  B(P, 950, 53, 50, 33, 'Exit', exit, false, 'font-size:16px;').id = 'exit';
+  W.P = P; W.body = el('div', box(0, 90, 1024, 678), P, 'abs'); W.body.style.display = 'none'; build();
+  P.addEventListener('click', closeDrop);
+}
+function dropBtn(p, x, y, w, h) { const b = el('div', box(x, y, w, h) + 'font:9px/9px Arial;', p, 'btn'); b.textContent = '\u25bc'; b.style.pointerEvents = 'none'; }
+function closeForm() { closeDrop(); if (F3) { F3.remove(); F3 = null; } }
+function exit() { commit(); if (dirty) ask('Save', 'Want to save all the changes you made?', ['OK', 'Cancel'], a => { if (a === 'OK') { try { localStorage.setItem(KEY, JSON.stringify(changes)); } catch (e) {} } dirty = false; quitApp(); }); else quitApp(); }
+const commit = () => { if (F3 && document.activeElement && document.activeElement.tagName === 'INPUT') document.activeElement.blur(); };
+function closeDrop() { if (openList) { openList.remove(); openList = null; } }
+function genusList() {
+  if (openList && openList.id === 'glist') return closeDrop(); closeDrop();
+  openList = el('div', box(96, 76, 143, 108) + 'background:#fff;border:1px solid #000;z-index:50;', W.P, 'lst'); openList.id = 'glist';
+  GENERA.forEach(g => { const r = el('div', 'line-height:13px;', openList, 'row pick'); r.textContent = g; r.addEventListener('click', e => { e.stopPropagation(); closeDrop(); setGenus(g); }); });
+}
+function setGenus(g) { genus = g; W.gtxt.innerHTML = `<span style="background:#0a246a;color:#fff;padding:0 1px">${esc(g)}</span>`; W.stxt.textContent = ''; W.body.style.display = 'none'; H = []; cur = -1; }
+function spList() {
+  if (openList && openList.id === 'slist') return closeDrop(); closeDrop(); if (!genus) return;
+  openList = el('div', box(360, 78, 416, 158) + 'background:#fff;border:1px solid #808080;z-index:50;', W.P, 'abs'); openList.id = 'slist';
+  const h = el('div', box(0, 0, 414, 18) + 'background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;padding-left:7px;font:bold 12px/15px Arial;', openList, 'abs'); h.textContent = 'Species Name';
+  const l = el('div', box(0, 18, 414, 138), openList, 'lst');
+  speciesList(genus).forEach(m => { const r = el('div', 'padding-left:5px;line-height:16px;', l, 'row pick ' + m.st); r.textContent = m.n; r.addEventListener('click', e => { e.stopPropagation(); closeDrop(); H = []; cur = -1; go({st: m.st, sp: m.id, F: 0, first: true}); }); });
+}
+// ---- a name: shown, and added to the history ----
+function go(h) {
+  commit(); const fl = floras(h.sp); h.root = h.root || h.sp;
+  if (!h.F && fl.length === 1) h.F = fl[0];
+  h.n = h.n || nameOf(h.st, h.sp, h.F); if (h.F) { const n = nameOf(h.st, h.sp, h.F); if (n && !uses(h.st, h.sp, h.F).some(u => u.r[u.n] === h.n)) h.n = n; }
+  H.push(h); cur = H.length - 1; clicked = false; draw();
+}
+const line = (d, w, h, x, y) => { const s = el('div', box(x, y, w, h) + 'pointer-events:none;', W.body, 'abs'); s.innerHTML = `<svg width="${w}" height="${h}" style="position:absolute;left:0;top:0"><path d="${d}" fill="none" stroke="#000" shape-rendering="crispEdges"/></svg>`; return s; };
+function build() {   // positions are those of the original, 90 lower
+  const b = W.body, Y = y => y - 90;
+  el('div', box(15, Y(98), 992, 627) + 'border:1px solid #808080;box-shadow:inset 1px 1px 0 #fff,1px 1px 0 #fff;pointer-events:none;', b, 'abs');
+  const f = el('div', box(24, Y(110), 734, 167), b, 'sunk'); const fh = el('div', box(0, 0, 730, 16) + 'background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;font:bold 11px/14px Arial;padding-left:5px;', f, 'abs'); fh.textContent = 'Flora Name';
+  W.flo = el('div', box(0, 16, 730, 147) + 'font:bold 11px Arial,Helvetica,sans-serif;', f, 'lst'); W.flo.id = 'floras';
+  const hl = el('div', box(775, Y(102), 200, 14) + 'text-align:center;font:12px/14px Tahoma,Verdana,Arial,sans-serif;', b, 'abs'); hl.textContent = 'History';
+  const hs = el('div', box(775, Y(117), 225, 153), b, 'sunk'); W.his = el('div', box(0, 0, 221, 149) + 'font:11px Tahoma,Verdana,Arial,sans-serif;', hs, 'lst'); W.his.id = 'history';
+  const up = 'M7.5 1V32M0.5 8.5L7.5 1.5L14.5 8.5'; line(up, 16, 32, 416, Y(405)); line(up, 16, 32, 512, Y(405));
+  W.bSp = B(b, 390, Y(364), 74, 42, 'Species\n       list', () => sideList('sp'), false, 'justify-content:flex-start;padding-left:1px;'); W.bSp.id = 'bspecies';
+  W.bSub = B(b, 478, Y(364), 90, 42, 'Sub Sp & \nVariety  list', () => sideList('sub')); W.bSub.id = 'bsub';
+  W.nm = el('input', box(136, Y(438), 719, 23), b, 'sunk'); W.nm.id = 'name'; W.nm.spellcheck = false;
+  W.pub = el('input', box(223, Y(485), 545, 25) + 'text-align:center;', b, 'sunk'); W.pub.id = 'pub'; W.pub.spellcheck = false;
+  [['n', W.nm], ['p', W.pub]].forEach(([k, i]) => { i.addEventListener('blur', () => edit(k, i.value)); i.addEventListener('keydown', e => { if (e.key === 'Enter') i.blur(); }); });
+  line('M65 0.5H8.5V24M0.5 16.5L8.5 24.5L16.5 16.5', 66, 26, 71, Y(453)); line('M0 0.5H64.5V24M56.5 16.5L64.5 24.5L72.5 16.5', 74, 26, 856, Y(453));
+  W.aPub = line('M8.5 0V23M0.5 15.5L8.5 23.5L16.5 15.5', 18, 25, 463, Y(461));
+  W.bL = B(b, 23, Y(477), 105, 41, '', () => sideList('L')); W.bL.id = 'bleft'; W.bR = B(b, 870, Y(477), 90, 41, 'Basionym', () => sideList('R')); W.bR.id = 'bright';
+  const ib = (id, s, x, w, fn) => { const i = img(U + s, x, Y(517), b, `width:${w}px;height:58px;`); i.className = 'ib'; i.id = id; i.addEventListener('click', e => { e.stopPropagation(); fn(); }); return i; };
+  W.three = [ib('images', 'images.png', 351, 66, showImages), ib('pdf', 'pdf.png', 431, 66, showPdf), ib('dist', 'dist.png', 511, 82, showDist)];
+  W.nav = [263, 287, 415, 439].map((x, i) => { const n = img(U + 'd' + i + '.png', x, Y(693), b, 'width:24px;height:21px;'); n.className = 'ib'; n.id = 'nav' + i; n.addEventListener('click', e => { e.stopPropagation(); jump([0, cur - 1, cur + 1, H.length - 1][i]); }); return n; });
+  W.cnt = el('div', box(311, Y(693), 105, 21) + 'text-align:center;font:12px/17px Arial;color:#808080;', b, 'sunk'); W.cnt.id = 'count';
+  B(b, 511, Y(693), 73, 25, 'Clear', clearAll).id = 'clear';
+  [[679, '#008000', 'Valid'], [775, '#f00', 'Synonym'], [887, '#00f', 'Basionym']].forEach(([x, c, t]) => { el('div', box(x, Y(693), 17, 17) + `background:${c};border:1px solid #000;`, b, 'abs'); const l = el('div', `left:${x + 24}px;top:${Y(693)}px;line-height:16px;`, b, 'abs'); l.textContent = t; });
+}
+function clearAll() { commit(); H = []; cur = -1; genus = ''; W.gtxt.textContent = ''; W.stxt.textContent = ''; W.body.style.display = 'none'; closeSide(); }
+function jump(i) { commit(); if (i < 0 || i >= H.length) return; cur = i; clicked = false; draw(); }
+function drawHistory() {
+  W.his.innerHTML = '';
+  // children stand under the name they were opened from
+  const put = (par, d) => H.forEach((h, i) => { if ((h.from ?? -1) !== par) return; const r = el('div', `line-height:14px;padding-left:${2 + d * 37}px;position:relative;`, W.his, 'row');
+    if (d) r.innerHTML = `<span style="position:absolute;left:${d * 37 - 18}px;top:0;width:18px;height:8px;border-left:1px dotted #808080;border-bottom:1px dotted #808080"></span>`;
+    const s = el('span', i === cur ? (clicked ? 'background:#0a246a;color:#fff;' : 'background:#0f0;') + 'padding:1px 0;' : '', r, h.st); s.textContent = h.n; s.dataset.i = i; s.addEventListener('click', e => { e.stopPropagation(); commit(); cur = i; clicked = true; draw(); });
+    put(i, d + 1); });
+  put(-1, 0);
+}
+function draw() {
+  const h = H[cur]; closeSide(); W.body.style.display = '';
+  W.stxt.textContent = (NAME.get(h.sp) || {}).n || ''; W.stxt.className = h.st;
+  W.nm.value = h.n; W.nm.className = 'sunk ' + h.st; W.nm.style.textAlign = h.first && H.length === 1 && !h.F ? 'center' : 'left';
+  W.flo.innerHTML = ''; const list = floras(h.root), own = new Set(uses(h.st, h.sp, 0).filter(u => u.r[u.n] === h.n).map(u => u.f));
+  list.forEach(f => { const on = h.F ? f === h.F : own.has(f), r = el('div', `line-height:13px;padding-left:3px;width:auto;overflow:hidden;text-overflow:ellipsis;${on ? '' : 'color:#c0c0c0;'}`, W.flo, 'row'); r.dataset.f = f;
+    const s = el('span', on && h.F ? 'background:#0a246a;color:#fff;padding:0 3px 0 1px;margin-left:-1px;' : '', r); s.textContent = floraText(f); r.addEventListener('click', e => { e.stopPropagation(); pickFlora(f); }); });
+  drawHistory();
+  const [L, R] = links(h); W.L = L; W.R = R;
+  W.bL.textContent = {valid: 'Synonyms', synonym: 'Valid name', basionym: 'Transfered to', synbasionym: 'Transfered to'}[h.st]; W.bL.classList.toggle('off', !L.length); W.bR.classList.toggle('off', !R.length); W.bSub.classList.toggle('off', !subs(h.sp).length);
+  [W.pub, W.aPub, ...W.three].forEach(x => { x.style.display = h.F ? '' : 'none'; }); if (h.F) W.pub.value = pubOf(h.st, h.sp, h.F);
+  W.nav.forEach((n, i) => { const on = i < 2 ? cur > 0 : cur < H.length - 1; n.src = U + (on ? 'n' : 'd') + i + '.png'; n.classList.toggle('off', !on); });
+  W.cnt.textContent = `[${cur + 1} / ${H.length}]`;
+}
+function pickFlora(f) {   // the name as this flora gives it: it can be the valid name in one flora and a synonym in another
+  const h = H[cur]; let sp = h.sp, st = (FST.get(sp) || new Map()).get(f); if (!st) { sp = h.root; st = (FST.get(sp) || new Map()).get(f); } if (!st) return;
+  if (h.F === f && sp === h.sp) return;
+  const s = st.has(h.st) ? h.st : ['valid', 'synonym', 'basionym', 'synbasionym'].find(x => st.has(x)); go({st: s, sp, F: f, root: h.root});
+}
+// ---- the small lists beside the buttons ----
+function closeSide() { (W.side || []).forEach(x => x.remove()); W.side = []; [W.bSp, W.bSub, W.bL, W.bR].forEach(x => x && x.classList.remove('foc')); W.open = null; }
+function sideList(k) {
+  if (W.open === k) return closeSide(); commit(); closeSide(); W.open = k; const h = H[cur], Y = y => y - 90;
+  const S = {sp: [24, 284, 353, 124, W.bSp, ['M14 8.5H0M8.5 0.5L0.5 8.5L8.5 16.5', 15, 18, 376, 373]], sub: [591, 285, 409, 124, W.bSub, ['M0 8.5H23M15.5 0.5L23.5 8.5L15.5 16.5', 25, 18, 567, 373]],
+    L: [31, 581, 417, 95, W.bL, ['M8.5 0V63M0.5 55.5L8.5 63.5L16.5 55.5', 18, 65, 71, 517]], R: [551, 581, 440, 95, W.bR, ['M8.5 0V63M0.5 55.5L8.5 63.5L16.5 55.5', 18, 65, 911, 517]]}[k];
+  S[4].classList.add('foc'); const o = el('div', box(S[0], Y(S[1]), S[2], S[3]), W.body, 'sunk'), l = el('div', box(0, 0, S[2] - 4, S[3] - 4), o, 'lst'); l.id = 'side';
+  const [d, w, hh, x, y] = S[5]; W.side = [o, line(d, w, hh, x, Y(y))];
+  const items = k === 'L' ? W.L : k === 'R' ? W.R : (k === 'sub' ? subs(h.sp) : [...new Set(MASTER.filter(m => m.g === NAME.get(h.sp).g).map(m => m.n))].sort()).map(n => { const m = MASTER.filter(z => z.n === n), b = m.find(z => z.st === 'valid') || m[0]; return {n, sp: b.id, st: b.st, plain: true}; });
+  items.forEach(it => { const r = el('div', '', l, 'row pick ' + (it.plain ? '' : it.st)); r.textContent = it.n; r.addEventListener('click', e => { e.stopPropagation(); it.plain ? go({st: it.st, sp: it.sp, F: 0}) : go({st: it.st, sp: it.sp, F: h.F, n: it.n, from: cur, root: h.root}); }); });
+}
+// ---- pictures, publication and distribution ----
+function ask(title, msg, btns, fn) {
+  if (dlg) dlg.remove(); const w = Math.max(144, msg.length * 6 + 24), W2 = btns.length > 1 ? Math.max(w, 226) : w; dlg = el('div', box(0, 0, 1024, 768) + 'z-index:200;', stage, 'abs'); dlg.id = 'dialog';
+  const d = el('div', box(512 - W2 / 2, 341, W2, 85) + 'background:#d4d0c8;border:2px solid;border-color:#fff #404040 #404040 #fff;', dlg, 'abs'); const c = cap(d, 1, W2 - 6, title, 'icon16.png'); c.style.cssText += 'left:1px;padding-left:4px;'; c.querySelector('img').remove(); const done = a => { dlg.remove(); dlg = null; fn && fn(a); }; capBtn(c, W2 - 24, '\u00d7', () => done('Cancel'), 'Close');
+  const m = el('div', box(0, 27, W2 - 4, 16) + 'text-align:center;font:11px/16px Tahoma,Verdana,Arial,sans-serif;', d, 'abs'); m.textContent = msg;
+  btns.forEach((t, i) => B(d, W2 / 2 - 2 + (btns.length > 1 ? i * 88 - 76 : -24), 49, btns.length > 1 ? 68 : 48, 24, t, () => done(t), false, 'font:11px Tahoma,Verdana,Arial;').classList.toggle('foc', !i));
+}
+function sheet(title, bg) { commit(); form = el('div', box(0, 0, 1024, 768) + `background:${bg};z-index:100;`, stage, 'abs'); form.id = 'sheet'; const c = cap(form, 0, 1024, title, 'form16.png'); capBtn(c, 1006, '\u00d7', closeSheet, 'Close'); return form; }
+function closeSheet() { if (form) { form.remove(); form = null; } }
+const path = p => p.split('/').map(encodeURIComponent).join('/');
+function showImages() {
+  const all = T('images').filter(r => r[0] === H[cur].sp); if (!all.length) return ask('Project1', 'No Images Available', ['OK']);
+  const f = sheet('Images', '#d4d0c8'), cats = ['Herbarium Images', 'Line Diagrams', 'Photographs']; let c = cats.find(k => all.some(r => r[1] === k)), i = 0;
+  const area = el('div', box(33, 66, 982, 624) + 'background:#c0c0c0;', f, 'lst'), pic = el('img', 'display:block;margin:1px;', area); pic.id = 'picture';
+  const tabs = cats.map((k, j) => B(f, [160, 344, 544][j], 27, [177, 193, 193][j], 33, k, () => { c = k; i = 0; show(); }, !all.some(r => r[1] === k), 'font-size:16px;'));
+  el('div', box(27, 703, 210, 25) + 'background:#c0c0c0;', f, 'abs'); const nav = [34, 58, 186, 210].map((x, k) => { const n = img('', x, 705, f, 'width:24px;height:21px;'); n.className = 'ib'; n.id = 'pnav' + k; n.addEventListener('click', () => { const m = all.filter(r => r[1] === c).length; i = [0, i - 1, i + 1, m - 1][k]; show(); }); return n; });
+  const cnt = el('div', box(82, 705, 105, 21) + 'text-align:center;font:12px/17px Arial;color:#808080;', f, 'sunk'); cnt.id = 'pcount';
+  function show() { const l = all.filter(r => r[1] === c); pic.src = path('Images/' + l[i][2]); area.scrollTo(0, 0); cnt.textContent = `[${i + 1}/${l.length} ]`; tabs.forEach((t, j) => t.classList.toggle('foc', cats[j] === c)); nav.forEach((n, k) => { const on = k < 2 ? i > 0 : i < l.length - 1; n.src = U + (on ? 'n' : 'd') + k + '.png'; n.classList.toggle('off', !on); }); }
+  B(f, 474, 703, 73, 33, 'Back', closeSheet, false, 'font-size:16px;').id = 'back'; show();
+}
+function showPdf() {
+  const r = T('scan').find(r => r[0] === H[cur].sp); if (!r) return ask('Project1', 'No Publication Available', ['OK']);
+  const f = sheet('Publications', '#d4d0c8'), a = el('div', box(33, 52, 900, 576) + 'background:#c0c0c0;', f, 'lst'), p = el('img', 'display:block;margin:1px;', a); p.id = 'picture'; p.src = path('scanimages/' + r[1]);
+  B(f, 433, 662, 65, 33, 'Back', closeSheet).id = 'back';
+}
+function distRows(sp, F) { const c = CT.distribution_data.c, I = ['Country', 'Zone', 'State', 'District', 'Talluk', 'Misc', 'latlong'].map(k => c.indexOf(k)), seen = new Map();
+  T('distribution_data').forEach(r => { if (r[1] === sp && r[0] === F) { const v = I.map(i => r[i]); seen.set(v.join('\u0001').toLowerCase(), v); } });
+  return [...seen.entries()].sort((a, b) => a[0] < b[0] ? -1 : 1).map(x => x[1].slice(0, 6)); }
+function showDist() {
+  const h = H[cur], rows = distRows(h.sp, h.F); if (!rows.length) return ask('Project1', 'No Distribution Available', ['OK']);
+  const f = sheet('Distribution data', '#ccb8b0'); img(U + 'distcorner.png', 0, 19, f); const a = el('div', box(16, 35, 906, 504) + 'border:2px solid;border-color:#808080 #fff #fff #808080;', f, 'lst');
+  const v = x => !x || x === 'None' || x === '0' ? '' : x, n = rows.length; let t = '<table class="dt"><colgroup><col style="width:117px"><col style="width:57px"><col style="width:113px"><col style="width:113px"><col style="width:113px"><col style="width:267px"></colgroup><tr>' + ['Country/Continent', 'Zone', 'State', 'District', 'Taluk', 'Place'].map(x => `<th>${x}</th>`).join('') + '</tr>';
+  const same = (i, j, c) => { for (let k = 0; k <= c; k++) if (rows[i][k] !== rows[j][k]) return false; return v(rows[i][c]) !== ''; };   // equal cells one below the other are joined
+  rows.forEach((r, i) => { t += '<tr>'; r.forEach((x, c) => { if (i && same(i, i - 1, c)) return; let s = 1; while (i + s < n && same(i + s, i, c)) s++; t += `<td class="${c % 2 ? 'b' : 'a'}"${s > 1 ? ` rowspan="${s}"` : ''}>${esc(v(x))}</td>`; }); t += '</tr>'; });
+  a.innerHTML = t + '</table>'; B(f, 360, 547, 89, 28, 'Back', closeSheet, false, 'font-size:16px;').id = 'back';
+}
+const READY = true;
+</script>
+</body></html>

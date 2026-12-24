@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Cyber Taxonomy",
+  "mainBinaryName": "cyber-taxonomy",
+  "version": "1.0.0",
+  "identifier": "in.ibinapps.cybertaxonomy",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Cyber Taxonomy",
+        "width": 1100,
+        "height": 840,
+        "minWidth": 380,
+        "minHeight": 560,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "IBIN Apps",
+    "copyright": "Cyber Taxonomy (c) K.N. Ganeshaiah, University of Agricultural Sciences, Bangalore. Rebuild 2026.",
+    "category": "Education",
+    "shortDescription": "Names, synonyms and basionyms of the plant family Rubiaceae in 20 Indian floras",
+    "longDescription": "Version 1: the original Cyber Taxonomy program rebuilt screen for screen: 464 names of the plant family Rubiaceae in 20 floras of India, with valid names, synonyms, basionyms, publications, pictures, scanned pages and distribution.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}
