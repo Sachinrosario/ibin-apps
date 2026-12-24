@@ -4,10 +4,12 @@ Sources (all free, no key):
   Catalogue of Life (ChecklistBank, latest release 3LR): synonyms of the accepted name (homotypic and heterotypic)
   GBIF species API: common (vernacular) names in English and the languages of India, with their source
   NCBI Entrez (nucleotide): all sequences, and the plant DNA-barcode regions rbcL, matK, ITS and trnH-psbA
+    (with KINGDOM=Animalia: COI, 16S, EF-1a and wingless)
   BOLD Systems public barcode records, counted through GBIF (BOLD's own API refuses cloud computers)"""
 import json, sys, time, glob, os, threading, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 SRC, OUT = sys.argv[1:3]
+KING = os.environ.get('KINGDOM') or 'Plantae'
 T = {}
 for f in sorted(glob.glob(os.path.join(SRC, '*.json'))): T.update(json.load(open(f)))
 UA = {'User-Agent': 'ibin-apps/1.0 (IBIN Apps rebuild; https://sachinrosario.github.io/ibin-apps/)'}
@@ -49,7 +51,7 @@ INDIA = {'eng': 'English', 'hin': 'Hindi', 'kan': 'Kannada', 'tam': 'Tamil', 'te
          'brx': 'Bodo', 'doi': 'Dogri', 'kas': 'Kashmiri', 'mai': 'Maithili', 'snd': 'Sindhi', 'lus': 'Mizo', 'kha': 'Khasi', 'grt': 'Garo', 'tcy': 'Tulu', 'new': 'Newari', 'bho': 'Bhojpuri', 'sin': 'Sinhala',
          'en': 'English', 'hi': 'Hindi', 'kn': 'Kannada', 'ta': 'Tamil', 'te': 'Telugu', 'ml': 'Malayalam', 'mr': 'Marathi', 'bn': 'Bengali', 'gu': 'Gujarati', 'or': 'Odia', 'pa': 'Punjabi', 'sa': 'Sanskrit', 'ur': 'Urdu', 'as': 'Assamese', 'ne': 'Nepali'}
 def col_id(name):
-    j = get('https://api.checklistbank.org/dataset/3LR/match/nameusage?' + urllib.parse.urlencode({'scientificName': name, 'kingdom': 'Plantae', 'verbose': 'false'})) or {}
+    j = get('https://api.checklistbank.org/dataset/3LR/match/nameusage?' + urllib.parse.urlencode({'scientificName': name, 'kingdom': KING, 'verbose': 'false'})) or {}
     u = j.get('usage') or {}
     if u.get('status') == 'accepted': return u.get('id')
     for c in u.get('classification') or []:
@@ -87,6 +89,8 @@ def _slot():      # NCBI: at most 3 requests a second from one address
         if w > 0: time.sleep(w)
         _last[0] = time.time()
 MARK = {'rbcL': 'rbcL[All Fields]', 'matK': '(matK[All Fields] OR "maturase K"[All Fields])', 'ITS': '("internal transcribed spacer"[All Fields] OR ITS1[All Fields] OR ITS2[All Fields])', 'trnH-psbA': '("trnH-psbA"[All Fields] OR "psbA-trnH"[All Fields] OR (trnH[All Fields] AND psbA[All Fields]))'}
+if KING == 'Animalia':   # animal DNA barcode (COI) and the other regions sequenced most often in insects
+    MARK = {'COI': '(COI[All Fields] OR COX1[All Fields] OR CO1[All Fields] OR "cytochrome oxidase subunit I"[All Fields] OR "cytochrome c oxidase subunit I"[All Fields])', '16S': '(16S[All Fields] OR "large subunit ribosomal RNA"[All Fields])', 'EF1a': '("elongation factor 1 alpha"[All Fields] OR "elongation factor-1 alpha"[All Fields] OR EF1a[All Fields])', 'wingless': 'wingless[All Fields]'}
 def ncbi(n):
     def c(term):
         _slot(); j = get('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?' + urllib.parse.urlencode({'db': 'nucleotide', 'term': term, 'retmode': 'json', 'retmax': 0}))
