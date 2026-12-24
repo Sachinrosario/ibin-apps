@@ -34,6 +34,7 @@ jobs:
       - name: Look up
         run: set -o pipefail; mkdir out && KINGDOM=${{ inputs.kingdom }} PREV_DIR=prevx python3 .github/tools/taxa_extra.py prev out/${{ inputs.list }}-extra-${{ matrix.part }}.json ${{ matrix.part }}/${{ inputs.parts }} | tail -60
       - name: Push to branch taxa-extra-<list>
+        if: always()
         run: |
           cd out
           for t in 1 2 3 4 5 6 7 8; do

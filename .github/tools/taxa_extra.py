@@ -99,10 +99,18 @@ def ncbi(n):
         for k, q in MARK.items(): r[k] = c(f'{org} AND {q}')
     return r
 BOLD_DS = '040c5662-da76-4782-a48e-cdea1892d14c'   # "International Barcode of Life project (iBOL)" - BOLD's public records in GBIF
-def bold(gkey):
-    if not gkey: return None
-    j = get(f'https://api.gbif.org/v1/occurrence/search?datasetKey={BOLD_DS}&taxonKey={gkey}&limit=0')
-    return (j or {}).get('count')
+def bold_all(ks):      # the counts of many taxa in one request: GBIF refuses thousands of single ones (429)
+    out = {}
+    def ask(p):
+        j = get(f'https://api.gbif.org/v1/occurrence/search?datasetKey={BOLD_DS}&' + '&'.join('taxonKey=' + k for k in p) + '&limit=0&facet=taxonKey&facetMincount=1&facetLimit=1000', to=120)
+        c = ((j or {}).get('facets') or [{}])[0].get('counts') or []
+        if len(c) >= 1000 and len(p) > 1: h = len(p) // 2; ask(p[:h]); ask(p[h:]); return      # at most 1,000 counts come back
+        got = {str(x['name']): x['count'] for x in c}
+        for k in p: out[k] = got.get(k, 0)
+    for i in range(0, len(ks), 80): ask(ks[i:i + 80]); time.sleep(1)
+    return out
+BOLD = {}
+def bold(gkey): return BOLD[str(gkey)] if gkey else None
 def one(k):
     t = tasks[k]; r = {'dna': t['dna']}
     try:
@@ -129,6 +137,11 @@ def one(k):
     r['checked'] = time.strftime('%Y-%m-%d')
     return k, r
 d = get(f'https://api.gbif.org/v1/dataset/{BOLD_DS}'); print('BOLD dataset in GBIF:', (d or {}).get('title'))
+BOLD.update(bold_all(sorted({str(tasks[k]['gbif']) for k in keys if tasks[k]['gbif']}))); print('BOLD counts for', sum(1 for v in BOLD.values() if v), 'of', len(BOLD), 'taxa')
+_known = [str(tasks[k]['gbif']) for k in keys if tasks[k]['gbif']]      # compare a few with single requests
+for g in [g for g in _known if BOLD[g]][:4] + [g for g in _known if not BOLD[g]][:4]:
+    n = (get(f'https://api.gbif.org/v1/occurrence/search?datasetKey={BOLD_DS}&taxonKey={g}&limit=0') or {}).get('count'); print('check', g, n, BOLD.get(g, 0))
+    if n != BOLD.get(g, 0): raise SystemExit(f'the BOLD count of {g} differs: {n} alone, {BOLD.get(g, 0)} in the list')
 print(len(keys), 'names in this part')
 res = {}
 with ThreadPoolExecutor(6) as ex:
@@ -139,4 +152,4 @@ json.dump(res, open(OUT, 'w'), ensure_ascii=False, indent=0)
 print('failed requests:', len(FAILS), '| entries with errors:', sum(1 for r in res.values() if any(k.endswith('_error') for k in r)))
 print('synonyms for', sum(1 for r in res.values() if r.get('syn')), '| common names for', sum(1 for r in res.values() if r.get('cm')), '| DNA for', sum(1 for r in res.values() if (r.get('ncbi') or {}).get('all')), '| BOLD for', sum(1 for r in res.values() if r.get('bold')))
 bad = sum(1 for r in res.values() if any(k.endswith('_error') for k in r))
-if bad > max(5, len(res) * .01): raise SystemExit(f'{bad} of {len(res)} names could not be looked up: the services are not answering properly, so nothing is kept')
+if bad > max(5, len(res) * .01): raise SystemExit(f'{bad} of {len(res)} names could not be looked up: the services are not answering properly, so the part is marked as failed (what was found is saved)')
