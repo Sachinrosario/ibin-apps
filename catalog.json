@@ -14,8 +14,8 @@
           "key": "v2",
           "label": "Version 2 – Updated (2026)",
           "versionName": "Version 2 – Updated",
-          "version": "2.0.3",
-          "released": "2026-11-17",
+          "version": "2.0.4",
+          "released": "2026-12-24",
           "published": true,
           "summary": "Search first, on phones too: find plants by scientific name, family, local name in any language, synonym or habit. Current names (GBIF / Catalogue of Life, 2015 names kept in brackets), one page per plant, a draggable map with species-count maps, and GIS export of grids as GeoJSON, KML or CSV.",
           "facts": [
@@ -31,7 +31,7 @@
             {
               "os": "windows",
               "kind": "Installer",
-              "file": "AndamanMapping2_2.0.3_Setup.exe",
+              "file": "AndamanMapping2_2.0.4_Setup.exe",
               "size": "31 MB",
               "note": "Installs beside Version 1. No administrator password."
             },
@@ -45,26 +45,31 @@
             {
               "os": "mac",
               "kind": "App",
-              "file": "AndamanMapping2_2.0.3_universal.dmg",
+              "file": "AndamanMapping2_2.0.4_universal.dmg",
               "size": "65 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
-              "file": "AndamanMapping2_2.0.3_amd64.deb",
+              "file": "AndamanMapping2_2.0.4_amd64.deb",
               "size": "30 MB",
               "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
             },
             {
               "os": "any",
               "kind": "Offline folder",
-              "file": "AndamanMapping2_2.0.3_offline.zip",
+              "file": "AndamanMapping2_2.0.4_offline.zip",
               "size": "29 MB",
               "note": "Any computer. Extract, then double-click Open Kit.html."
             }
           ],
           "changes": [
+            {
+              "version": "2.0.4",
+              "date": "2026-12-24",
+              "text": "191 of the 340 plant names left to check are settled against the Catalogue of Life and GBIF; 149 remain for a taxonomist, with the possible plants listed where one name has been given to several."
+            },
             {
               "version": "2.0.3",
               "date": "2026-11-17",
@@ -2148,6 +2153,78 @@
               "version": "1.0.0",
               "date": "2026-11-16",
               "text": "Faithful rebuild of Sahyadri Pathanga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crop Pests, Natural Enemies & Pollinators",
+      "icon": "apps/crop-pests.png",
+      "origin": "Digitized Inventory of Crop Pests, Natural Enemies & Pollinators (2009): four databases of the insects of Indian crops.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Bioresource databases",
+      "editions": [
+        {
+          "id": "crop-pests",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-24",
+          "published": false,
+          "summary": "The original inventory as a program of its own: crop pests, vectors, natural enemies and pollinators with classification, common names, distribution maps, diagnosis, hosts and diseases, references, pictures and web pages; name, common-name and ten kinds of search, and links between pests, hosts and their enemies.",
+          "facts": [
+            "Original screens",
+            "4,634 crop pests",
+            "94 vectors",
+            "3,408 natural enemies",
+            "539 pollinators"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/crop-pests/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "CropPests_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "CropPests.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "CropPests_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "CropPests_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "CropPests_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-24",
+              "text": "First release, built from the same rebuild as the one inside Jeeva Sampada. 1,103 picture and document names corrected so that they open on the web."
             }
           ]
         }
