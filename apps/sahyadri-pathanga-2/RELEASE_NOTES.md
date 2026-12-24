@@ -1,0 +1,3 @@
+The Version 1 screens and flow, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. The Taxonomic Hierarchy screen adds the family now, the IUCN Red List status and the DNA records in GenBank (COI, 16S, EF-1a, wingless) and BOLD; the Synonym and Common Names screens add the names in use now, and host plants carry their current names. 13 entries whose species name could not be traced today are left as the original program has them.
+
+Every name change is listed in name-changes.csv. Proprietary right holder - Dr. K.N. Ganeshaiah. Updated in 2026 by Dr. Sachin A. Rosario.

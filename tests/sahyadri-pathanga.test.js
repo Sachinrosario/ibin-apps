@@ -5,10 +5,11 @@ const http = require('http'), fs = require('fs'), path = require('path');
 const APP = process.argv[2] || 'sahyadri-pathanga', MODE = process.argv[3] || 'desktop', SMALL = process.argv[4] === 'small', LIVE = process.argv[4] === 'live';
 const ROOT = path.join(__dirname, '..', 'apps');
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.csv': 'text/csv' };
+const BASE = APP.replace(/-2$/, ''), V2 = APP !== BASE;   // Version 2 shares Version 1's pictures and records
 const REMOTE_PREFIXES = ['img/photos/'];
 const srv = http.createServer((q, r) => {
   const u = decodeURIComponent(q.url.split('?')[0]); let f;
-  if (u.startsWith('/app/')) { const rel = u.slice(5) || 'index.html'; if (SMALL && REMOTE_PREFIXES.some(p => rel.startsWith(p))) f = null; else f = path.join(ROOT, APP, 'web', rel); }
+  if (u.startsWith('/app/')) { const rel = u.slice(5) || 'index.html'; if (SMALL && REMOTE_PREFIXES.some(p => rel.startsWith(p))) f = null; else { f = path.join(ROOT, APP, 'web', rel); if (V2 && !fs.existsSync(f) && REMOTE_PREFIXES.some(p => rel.startsWith(p))) f = path.join(ROOT, BASE, 'web', rel); } }
   if (!f || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
 }).listen(0);
@@ -25,7 +26,7 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
   p.on('response', r => { const u = r.url(); if (r.status() >= 400 && !(u.includes('/app/') && REMOTE_PREFIXES.some(x => u.includes('/app/' + x)))) bad.push(r.status() + ' ' + u); });
   const OPEN_FILE = process.env.OPEN_FILE;
   if (OPEN_FILE) await ctx.route(/^https?:/, rt => rt.abort());
-  const remoteHits = []; if (!LIVE && !OPEN_FILE) await p.route('https://sachinrosario.github.io/ibin-apps/' + APP + '/**', rt => { const rel = decodeURIComponent(rt.request().url().split('/ibin-apps/' + APP + '/')[1].split('?')[0]); remoteHits.push(rel); const f = path.join(ROOT, APP, 'web', rel);
+  const remoteHits = []; if (!LIVE && !OPEN_FILE) await p.route('https://sachinrosario.github.io/ibin-apps/' + BASE + '/**', rt => { const rel = decodeURIComponent(rt.request().url().split('/ibin-apps/' + BASE + '/')[1].split('?')[0]); remoteHits.push(rel); const f = path.join(ROOT, BASE, 'web', rel);
     if (fs.existsSync(f)) rt.fulfill({ path: f, contentType: MIME[path.extname(f)] }); else rt.fulfill({ status: 404, body: '' }); });
   await p.goto(OPEN_FILE ? 'file://' + OPEN_FILE : LIVE ? `https://sachinrosario.github.io/ibin-apps/${APP}/?t=${Date.now()}` : `http://localhost:${PORT()}/app/index.html`);
   await p.waitForFunction(() => 1, null, { timeout: 90000 });
@@ -136,6 +137,23 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
   await p.evaluate(() => go('open')); await tap(900, 700); await p.waitForTimeout(400); ok('Exit closes the program', await p.evaluate(() => getComputedStyle(document.getElementById('quit')).display === 'flex'));
   if (!LIVE && !OPEN_FILE && SMALL) ok('pictures came from the IBIN web copy', remoteHits.some(r => r.startsWith('img/photos/')), remoteHits.length + ' files');
   ok('no script errors', errors.length === 0, errors.slice(0, 5).join(' | '));
+  if (V2) {
+    ok('Version 2: opening screen says so', /Version 2 \(2\./.test(await txt('#ver')) && /Names in brackets/.test(await p.evaluate(() => document.getElementById('open').textContent)));
+    const v = await p.evaluate(async () => { if (typeof ensureData === 'function') await ensureData(); await loadJs('data/extra.js');
+      const o = { n: SB.sp.length, noup: 0, changed: 0, noex: [], err: [], syn: 0, cm: 0, coi: 0, bold: 0 };
+      for (const r of SB.sp) { const u = NOWN.get(r[0]); if (!u) { o.noup++; continue; } if (u[0]) o.changed++; if (u[5] && !SB.ex[u[5]]) o.noex.push(u[5]); const x = SB.ex[u[5]]; if (x) { o.syn += !!x.s.length; o.cm += !!x.c.length; o.coi += x.n[1] > 0; o.bold += x.b > 0; } }
+      const c = SB.sp.find(r => (NOWN.get(r[0]) || [])[0]); o.lab = LABEL(c[2] + ' ' + c[3]); const best = SB.sp.filter(r => { const x = SB.ex[(NOWN.get(r[0]) || [])[5]]; return x && x.s.length && x.c.length && x.n[1]; })[0];
+      if (best) { for (const t of ['tax', 'syn', 'cm']) { await detail('S', best[0], t); o[t + 'T'] = (document.querySelector('#dBody .v2x') || {}).textContent || ''; } }
+      for (const r of SB.sp) { try { await detail('S', r[0], 'tax'); const D = DET; for (const h of [nowCard(D), synNow(D), cmNow(D)]) if (!h || /undefined|NaN|\[object/.test(h)) throw new Error('card text'); } catch (e) { o.err.push(r[2] + ' ' + r[3] + ': ' + e.message); } }
+      return o; });
+    ok('Version 2: every butterfly was looked up', v.noup === 0 && v.changed > 0, `${v.n} names, ${v.changed} with another current name`);
+    ok('Version 2: current name in brackets', /\(.+\)/.test(v.lab), v.lab);
+    ok('Version 2: every known name has its synonyms, common names and DNA looked up', v.noex.length === 0 && v.syn > 0 && v.cm > 0 && v.coi > 0, `${v.syn} with synonyms, ${v.cm} common names, ${v.coi} COI, ${v.bold} BOLD; missing ${v.noex.length} ${v.noex.slice(0, 3).join(', ')}`);
+    ok('Version 2: today\'s card (name, family, IUCN, COI, BOLD)', /Catalogue of Life/.test(v.taxT) && /Family now/.test(v.taxT) && /IUCN Red List now/.test(v.taxT) && /COI \d/.test(v.taxT) && /BOLD Systems/.test(v.taxT), v.taxT);
+    ok('Version 2: synonyms now', /Accepted name/.test(v.synT) && /\d+ names?/.test(v.synT), (v.synT || '').slice(0, 120));
+    ok('Version 2: common names now', /Common names now.*English|Common names now.*\d+ names?/.test(v.cmT), (v.cmT || '').slice(0, 120));
+    ok('Version 2: today\'s details open for every butterfly', v.err.length === 0, v.err.slice(0, 3).join('; '));
+  }
   if (LIVE) await require('./retry-busy.js')(bad);
   ok('no failed downloads', bad.filter(x => !OPEN_FILE || !x.startsWith('0 ')).length === 0, bad.slice(0, 5).join(' | '));
   ok('no unexpected messages', dialogs.length === 0, dialogs.join(' | '));

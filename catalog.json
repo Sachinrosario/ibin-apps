@@ -1743,70 +1743,6 @@
       "category": "Plants",
       "editions": [
         {
-          "id": "sasya-sampada",
-          "key": "v1",
-          "label": "Version 1 – Original",
-          "versionName": "Version 1 – Original",
-          "version": "1.0.0",
-          "released": "2026-11-12",
-          "published": true,
-          "summary": "The plant resources database of Jeeva Sampada as a program of its own: 1,956 medicinal and economically important plants with classification, common names, floras, distribution maps, the original plant web pages and pictures, accessions, uses and actions, pests and patents.",
-          "facts": [
-            "Original screens",
-            "1,956 plants",
-            "11 major categories",
-            "2,600 plant web pages",
-            "969 pictures",
-            "26,900 patents"
-          ],
-          "web": "https://sachinrosario.github.io/ibin-apps/sasya-sampada/",
-          "preview": "",
-          "downloads": [
-            {
-              "os": "windows",
-              "kind": "Installer",
-              "file": "SasyaSampada_1.0.0_Setup.exe",
-              "size": "",
-              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
-            },
-            {
-              "os": "windows",
-              "kind": "No-install",
-              "file": "SasyaSampada.exe",
-              "size": "",
-              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
-            },
-            {
-              "os": "mac",
-              "kind": "App",
-              "file": "SasyaSampada_1.0.0_universal.dmg",
-              "size": "",
-              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
-            },
-            {
-              "os": "ubuntu",
-              "kind": "Package",
-              "file": "SasyaSampada_1.0.0_amd64.deb",
-              "size": "",
-              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
-            },
-            {
-              "os": "any",
-              "kind": "Offline folder",
-              "file": "SasyaSampada_1.0.0_offline.zip",
-              "size": "",
-              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
-            }
-          ],
-          "changes": [
-            {
-              "version": "1.0.0",
-              "date": "2026-11-12",
-              "text": "Sasya Sampada as a separate program, built from the same rebuild as the one inside Jeeva Sampada."
-            }
-          ]
-        },
-        {
           "id": "sasya-sampada-2",
           "key": "v2",
           "label": "Version 2 – Updated names",
@@ -1867,6 +1803,70 @@
               "version": "2.0.0",
               "date": "2026-11-14",
               "text": "Current names and families in brackets, IUCN Red List status, synonyms, common names and DNA barcodes added."
+            }
+          ]
+        },
+        {
+          "id": "sasya-sampada",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-11-12",
+          "published": true,
+          "summary": "The plant resources database of Jeeva Sampada as a program of its own: 1,956 medicinal and economically important plants with classification, common names, floras, distribution maps, the original plant web pages and pictures, accessions, uses and actions, pests and patents.",
+          "facts": [
+            "Original screens",
+            "1,956 plants",
+            "11 major categories",
+            "2,600 plant web pages",
+            "969 pictures",
+            "26,900 patents"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-sampada/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaSampada_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaSampada.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaSampada_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaSampada_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaSampada_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-11-12",
+              "text": "Sasya Sampada as a separate program, built from the same rebuild as the one inside Jeeva Sampada."
             }
           ]
         }
@@ -2094,6 +2094,69 @@
       "category": "Butterflies",
       "editions": [
         {
+          "id": "pathanga-bharathi-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The Version 1 screens and flow, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. The Taxonomic Hierarchy screen adds the family now, the IUCN Red List status and the DNA records in GenBank (COI, 16S, EF-1a, wingless) and BOLD; the Synonym and Common Names screens add the names in use now, and host plants carry their current names. 476 entries whose species name could not be traced today are left as the original program has them.",
+          "facts": [
+            "2,043 butterfly species",
+            "621 with another current name",
+            "1,174 with synonyms, common names or DNA records",
+            "IUCN Red List status",
+            "24 host plants renamed"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/pathanga-bharathi-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PathangaBharathi2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PathangaBharathi2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PathangaBharathi2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PathangaBharathi2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PathangaBharathi2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Current names in brackets, IUCN status, synonyms, common names and DNA barcode records added to the Version 1 program."
+            }
+          ]
+        },
+        {
           "id": "pathanga-bharathi",
           "key": "v1",
           "label": "Version 1 – Original",
@@ -2165,6 +2228,69 @@
       "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
       "category": "Butterflies",
       "editions": [
+        {
+          "id": "sahyadri-pathanga-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The Version 1 screens and flow, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. The Taxonomic Hierarchy screen adds the family now, the IUCN Red List status and the DNA records in GenBank (COI, 16S, EF-1a, wingless) and BOLD; the Synonym and Common Names screens add the names in use now, and host plants carry their current names. 13 entries whose species name could not be traced today are left as the original program has them.",
+          "facts": [
+            "305 butterfly species",
+            "48 with another current name",
+            "250 with COI barcode sequences",
+            "IUCN Red List status",
+            "72 host plants renamed"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sahyadri-pathanga-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SahyadriPathanga2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SahyadriPathanga2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SahyadriPathanga2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SahyadriPathanga2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SahyadriPathanga2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Current names in brackets, IUCN status, synonyms, common names and DNA barcode records added to the Version 1 program."
+            }
+          ]
+        },
         {
           "id": "sahyadri-pathanga",
           "key": "v1",
