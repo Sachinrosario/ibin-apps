@@ -1,0 +1,9 @@
+name: Probe the name services
+on: {workflow_dispatch: {}}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: .github}
+      - run: python3 .github/tools/probe.py
