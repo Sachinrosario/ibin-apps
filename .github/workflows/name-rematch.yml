@@ -1,0 +1,20 @@
+# Second, stricter look at names the first match left "to check". Reads .github/tools/taxa/<list>.tsv, writes branch rematch-<list>.
+name: Re-match unsettled names
+on:
+  workflow_dispatch:
+    inputs:
+      list: {description: ".github/tools/taxa/<list>.tsv", required: true}
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir out && python3 .github/tools/name_rematch.py ".github/tools/taxa/${{ inputs.list }}.tsv" "out/${{ inputs.list }}.json"
+      - name: Push to branch rematch-<list>
+        run: |
+          cd out && git init -q -b "rematch-${{ inputs.list }}" && git add -A
+          git -c user.name=ci -c user.email=ci@local commit -qm "re-matched names"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "rematch-${{ inputs.list }}"
