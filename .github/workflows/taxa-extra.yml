@@ -39,6 +39,6 @@ jobs:
           cd out
           for t in 1 2 3 4 5 6 7 8; do
             rm -rf r && git clone -q --depth 1 -b taxa-extra-${{ inputs.list }} "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" r 2>/dev/null || { mkdir -p r && (cd r && git init -q -b taxa-extra-${{ inputs.list }} && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"); }
-            cp *.json r/ && cd r && git add -A && git -c user.name=ci -c user.email=ci@local commit -qm "synonyms, common names, barcodes part ${{ matrix.part }}" && git push -q origin taxa-extra-${{ inputs.list }} && exit 0
+            cp *.json r/ && cd r && git add -A && { git diff --cached --quiet && [ -n "$(git log -1 --format=%H 2>/dev/null)" ] && exit 0; true; } && git -c user.name=ci -c user.email=ci@local commit -qm "synonyms, common names, barcodes part ${{ matrix.part }}" && git push -q origin taxa-extra-${{ inputs.list }} && exit 0
             cd ..; sleep $((RANDOM % 25 + 5))
           done; exit 1
