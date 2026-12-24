@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "title": "Crop Pests, Natural Enemies & Pollinators – Version 1 – Original (1.0.0)",
+  "fileBase": "CropPests",
+  "remote": ["Documents", "Pollinators", "natural enemies images", "pest images", "pollinator images", "vector images"],
+  "test": "tests/crop-pests.test.js"
+}
