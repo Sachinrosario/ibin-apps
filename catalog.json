@@ -1,0 +1,2242 @@
+{
+  "updated": "2026-12-24",
+  "owner": "Sachinrosario",
+  "releasesRepo": "ibin-apps",
+  "apps": [
+    {
+      "name": "Andaman Mapping",
+      "icon": "apps/andaman-mapping.png",
+      "origin": "Andaman Mapping: Distribution, Taxonomy & Diversity of Plants of Andaman (2015). Andaman Resource Assessment and Mapping, School of Ecology and Conservation, UAS Bangalore, with the Botanical Survey of India and partners.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "andaman-mapping-2",
+          "key": "v2",
+          "label": "Version 2 – Updated (2026)",
+          "versionName": "Version 2 – Updated",
+          "version": "2.0.4",
+          "released": "2026-12-24",
+          "published": true,
+          "summary": "Search first, on phones too: find plants by scientific name, family, local name in any language, synonym or habit. Current names (GBIF / Catalogue of Life, 2015 names kept in brackets), one page per plant, a draggable map with species-count maps, and GIS export of grids as GeoJSON, KML or CSV.",
+          "facts": [
+            "2,213 plants",
+            "309 names updated",
+            "35,000 local names",
+            "Works on phones",
+            "GIS export"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/andaman-mapping-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "AndamanMapping2_2.0.4_Setup.exe",
+              "size": "31 MB",
+              "note": "Installs beside Version 1. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "AndamanMapping2.exe",
+              "size": "41 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "AndamanMapping2_2.0.4_universal.dmg",
+              "size": "65 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "AndamanMapping2_2.0.4_amd64.deb",
+              "size": "30 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "AndamanMapping2_2.0.4_offline.zip",
+              "size": "29 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.4",
+              "date": "2026-12-24",
+              "text": "191 of the 340 plant names left to check are settled against the Catalogue of Life and GBIF; 149 remain for a taxonomist, with the possible plants listed where one name has been given to several."
+            },
+            {
+              "version": "2.0.3",
+              "date": "2026-11-17",
+              "text": "Island names in the map's \"Go to\" list are written in full (the 2015 database cut them at 15 letters); the \"to check\" note explains why in plain words. Found by installing and testing the Windows installer."
+            },
+            {
+              "version": "2.0.2",
+              "date": "2026-11-11",
+              "text": "All original images and fliers are fetched automatically from the public Pictures and Fliers pack (no separate pack Setup needed)."
+            },
+            {
+              "version": "2.0.1",
+              "date": "2026-11-06",
+              "text": "The link to the Google Drive folder is removed. This app shows one picture per plant so that it stays small and works offline."
+            },
+            {
+              "version": "2.0.0",
+              "date": "2026-11-04",
+              "text": "Plant names checked against the GBIF Backbone (309 updated, 2015 names kept; 340 left for a taxonomist to check); search first; works on phones; one page per plant; draggable and pinchable map; GIS export (GeoJSON, KML, CSV)."
+            }
+          ]
+        },
+        {
+          "id": "andaman-mapping",
+          "key": "v1",
+          "label": "Version 1 – Original (2015 screens)",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.6",
+          "released": "2026-11-14",
+          "published": true,
+          "summary": "The 2015 program rebuilt screen for screen, without MapInfo: search the plants of the Andaman Islands by genus, species, habit or common name, or select map grids to list the species recorded there; see each species' taxonomy, distribution map, picture, distribution data, synonyms and common names.",
+          "facts": [
+            "2,213 species",
+            "1,038 map grids",
+            "35,000 common names",
+            "20,000 synonyms",
+            "Thematic maps"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/andaman-mapping/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "AndamanMapping_1.0.6_Setup.exe",
+              "size": "36 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "AndamanMapping.exe",
+              "size": "45 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "AndamanMapping_1.0.6_universal.dmg",
+              "size": "73 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "AndamanMapping_1.0.6_amd64.deb",
+              "size": "34 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "AndamanMapping_1.0.6_offline.zip",
+              "size": "34 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.6",
+              "date": "2026-11-14",
+              "text": "Fixed Textform Search: clicking a species in the result list now selects it, so its details open. Every screen and button is tested before each release."
+            },
+            {
+              "version": "1.0.5",
+              "date": "2026-11-11",
+              "text": "All original images and fliers are fetched automatically from the public Pictures and Fliers pack (no separate pack Setup needed)."
+            },
+            {
+              "version": "1.0.4",
+              "date": "2026-11-06",
+              "text": "Closer to the 2015 program: the original six map shades (cyan to dark green) with natural-break ranges and its legend wording; new Point Select Info tool; zoom, scale and cursor readout under the map."
+            },
+            {
+              "version": "1.0.3",
+              "date": "2026-11-06",
+              "text": "The link to the Google Drive folder is removed. The original images and fliers now come only from the separate Pictures and Fliers pack."
+            },
+            {
+              "version": "1.0.2",
+              "date": "2026-11-06",
+              "text": "Shows all original images (19,502) and fliers (2,218 slides) of each species when the separate Pictures and Fliers pack is installed; without the pack nothing changes."
+            },
+            {
+              "version": "1.0.1",
+              "date": "2026-11-05",
+              "text": "The Windows Setup now uses the same kind of installer wizard as the 2015 program. No administrator password needed; the program itself is unchanged."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-11-04",
+              "text": "Faithful rebuild of Andaman Mapping (2015) with the same screens and data; no MapInfo needed. One representative picture per species;."
+            }
+          ]
+        }
+      ],
+      "category": "Mapping and GIS"
+    },
+    {
+      "name": "Western Ghats Mapping",
+      "icon": "apps/western-ghats-mapping.png",
+      "origin": "Western Ghats Mapping: Distribution, Taxonomy & Diversity of Plants of Western Ghats (2015). Western Ghat Resource Assessment and Mapping, School of Ecology and Conservation, UAS Bangalore, with partner institutions.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "western-ghats-mapping-2",
+          "key": "v2",
+          "label": "Version 2 – Updated (2026)",
+          "versionName": "Version 2 – Updated",
+          "version": "2.0.1",
+          "released": "2026-11-11",
+          "published": true,
+          "summary": "Search first, on phones too: find plants by scientific name, family, local name in any language, synonym or habit. Current names (GBIF / Catalogue of Life, 2015 names kept in brackets), one page per plant, a draggable map with states, districts and taluks, species-count maps, and GIS export of grids as GeoJSON, KML or CSV.",
+          "facts": [
+            "5,103 plants",
+            "1,667 names updated",
+            "68,895 local names",
+            "Works on phones",
+            "GIS export"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/western-ghats-mapping-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "WesternGhatsMapping2_2.0.1_Setup.exe",
+              "size": "62 MB",
+              "note": "Installs beside Version 1. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "WesternGhatsMapping2.exe",
+              "size": "87 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "WesternGhatsMapping2_2.0.1_universal.dmg",
+              "size": "128 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "WesternGhatsMapping2_2.0.1_amd64.deb",
+              "size": "62 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "WesternGhatsMapping2_2.0.1_offline.zip",
+              "size": "62 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.1",
+              "date": "2026-11-11",
+              "text": "All original images and fliers are fetched automatically from the public Pictures and Fliers pack (no separate pack Setup needed)."
+            },
+            {
+              "version": "2.0.0",
+              "date": "2026-11-06",
+              "text": "Plant names checked against the GBIF Backbone (1,667 updated, 2015 names kept; 381 left for a taxonomist to check); search first; works on phones; one page per plant; draggable and pinchable map with state, district and taluk layers; GIS export (GeoJSON, KML, CSV)."
+            }
+          ]
+        },
+        {
+          "id": "western-ghats-mapping",
+          "key": "v1",
+          "label": "Version 1 – Original (2015 screens)",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.2",
+          "released": "2026-11-14",
+          "published": true,
+          "summary": "The 2015 program rebuilt screen for screen, without MapInfo: search the plants of the Western Ghats by genus, species, habit, common name or taluk, or select map grids to list the species recorded there; ten thematic maps including disturbance and threat indices; see each species' taxonomy, distribution map, picture, flier, distribution data, synonyms and common names.",
+          "facts": [
+            "5,103 species",
+            "3,231 map grids",
+            "68,895 common names",
+            "49,758 synonyms",
+            "Thematic maps"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/western-ghats-mapping/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "WesternGhatsMapping_1.0.2_Setup.exe",
+              "size": "67 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "WesternGhatsMapping.exe",
+              "size": "89 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "WesternGhatsMapping_1.0.2_universal.dmg",
+              "size": "133 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "WesternGhatsMapping_1.0.2_amd64.deb",
+              "size": "65 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "WesternGhatsMapping_1.0.2_offline.zip",
+              "size": "65 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.2",
+              "date": "2026-11-14",
+              "text": "Fixed Textform Search: clicking a species in the result list now selects it, so its details open. Every screen and button is tested before each release."
+            },
+            {
+              "version": "1.0.1",
+              "date": "2026-11-11",
+              "text": "All original images and fliers are fetched automatically from the public Pictures and Fliers pack (no separate pack Setup needed)."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-11-06",
+              "text": "Faithful rebuild of Western Ghats Mapping (2015) with the same screens and data; no MapInfo needed. One representative picture per species; all original images and fliers come from the separate Pictures and Fliers pack."
+            }
+          ]
+        }
+      ],
+      "category": "Mapping and GIS"
+    },
+    {
+      "name": "Eastern Ghats Mapping",
+      "icon": "apps/eastern-ghats-mapping.png",
+      "origin": "Eastern Ghats Mapping: Distribution, Taxonomy & Diversity of Plants of Eastern Ghats (2015). Eastern Ghat Resource Assessment and Mapping, Biodiversity Conservation Division, Sri Krishnadevaraya University, Anantapur, with partner institutions.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "eastern-ghats-mapping-2",
+          "key": "v2",
+          "label": "Version 2 – Updated (2026)",
+          "versionName": "Version 2 – Updated",
+          "version": "2.0.0",
+          "released": "2026-11-16",
+          "published": true,
+          "summary": "Search first, on phones too: find plants by scientific name, family, local name in any language, synonym or habit. Current names (Catalogue of Life, 2015 names kept in brackets), IUCN Red List status, current synonyms and common names, DNA-barcode counts, one page per plant, a draggable map, species-count maps, and GIS export of grids as GeoJSON, KML or CSV.",
+          "facts": [
+            "3,668 plants",
+            "1,048 names updated",
+            "IUCN status",
+            "Synonyms and common names",
+            "DNA barcodes",
+            "Works on phones",
+            "GIS export"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/eastern-ghats-mapping-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "EasternGhatsMapping2_2.0.0_Setup.exe",
+              "size": "52 MB",
+              "note": "Installs beside Version 1. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "EasternGhatsMapping2.exe",
+              "size": "81 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "EasternGhatsMapping2_2.0.0_universal.dmg",
+              "size": "110 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "EasternGhatsMapping2_2.0.0_amd64.deb",
+              "size": "52 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "EasternGhatsMapping2_2.0.0_offline.zip",
+              "size": "52 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-11-16",
+              "text": "Plant names checked against the Catalogue of Life; IUCN status, current synonyms and common names and DNA-barcode counts added."
+            }
+          ]
+        },
+        {
+          "id": "eastern-ghats-mapping",
+          "key": "v1",
+          "label": "Version 1 – Original (2015 screens)",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-11-14",
+          "published": true,
+          "summary": "The 2015 program rebuilt screen for screen, without MapInfo: search the plants of the Eastern Ghats by genus, species, habit or common name, or select map grids to list the species recorded there; ten thematic maps including disturbance and threat indices; see each species' taxonomy, distribution map, picture, flier, distribution data, synonyms and common names.",
+          "facts": [
+            "3,668 species",
+            "4,093 map grids",
+            "64,874 common names",
+            "11,134 synonyms",
+            "Thematic maps"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/eastern-ghats-mapping/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "EasternGhatsMapping_1.0.0_Setup.exe",
+              "size": "56 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "EasternGhatsMapping.exe",
+              "size": "81 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "EasternGhatsMapping_1.0.0_universal.dmg",
+              "size": "114 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "EasternGhatsMapping_1.0.0_amd64.deb",
+              "size": "54 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "EasternGhatsMapping_1.0.0_offline.zip",
+              "size": "55 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-11-14",
+              "text": "Faithful rebuild of Eastern Ghats Mapping (2015) with the same screens and data; no MapInfo needed. One representative picture and the first flier slide per species built in; all original images and fliers fetched from the public Pictures and Fliers pack."
+            }
+          ]
+        }
+      ],
+      "category": "Mapping and GIS"
+    },
+    {
+      "name": "Birds Group Identification (with Prob)",
+      "icon": "apps/birds-group-identification.png",
+      "origin": "Bird group identification key with probability ranking, by K.N. Ganeshaiah (database of 2019).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "birds-group-identification-3",
+          "key": "v3",
+          "label": "Version 3 – Species (2026)",
+          "versionName": "Version 3 – Species",
+          "version": "3.0.0",
+          "released": "2026-10-27",
+          "published": true,
+          "summary": "Identifies the species, not only the group: 1,326 birds of India with eBird/Clements 2025 names. Answer simple questions in any order (kind, size, colours, markings, bill, legs, tail, habitat), follow the best next question, and use place and month as a backup. Species pages with credited photos, records by state and month, similar birds and compare.",
+          "facts": [
+            "1,326 species",
+            "Names: eBird 2025",
+            "Best next question",
+            "Place & month backup",
+            "Works on phones"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/birds-group-identification-3/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BirdIdentification3_3.0.0_Setup.exe",
+              "size": "96 MB",
+              "note": "Installs beside Versions 1 and 2. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BirdIdentification3.exe",
+              "size": "101 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BirdIdentification3_3.0.0_universal.dmg",
+              "size": "192 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BirdIdentification3_3.0.0_amd64.deb",
+              "size": "95 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BirdIdentification3_3.0.0_offline.zip",
+              "size": "95 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "3.0.0",
+              "date": "2026-10-27",
+              "text": "Species-level identification of 1,326 Indian birds; eBird/Clements 2025 names; 13 questions with Don't know; best next question; male and female plumages; place and month as backup; species pages with photos, records, similar birds; compare; search; 48 new drawings; feedback by e-mail."
+            }
+          ]
+        },
+        {
+          "id": "birds-group-identification-2",
+          "key": "v2",
+          "label": "Version 2 – Updated (2026)",
+          "versionName": "Version 2 – Updated",
+          "version": "2.0.0",
+          "released": "2026-10-27",
+          "published": true,
+          "summary": "New design that also works on phones: each bird group with its chance in percent, a forgiving ranking, the best next question, Why? for every group, where-and-when filters, group pages with Indian species (Catalogue of Life names, IUCN status), records by state and month, credited photos, compare, and 47 new drawings.",
+          "facts": [
+            "222 bird groups",
+            "1,432 Indian species",
+            "Chance in %",
+            "Best next question",
+            "Works on phones"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/birds-group-identification-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BirdsGroupIdentification2_2.0.0_Setup.exe",
+              "size": "104 MB",
+              "note": "Installs beside Version 1. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BirdsGroupIdentification2.exe",
+              "size": "107 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BirdsGroupIdentification2_2.0.0_universal.dmg",
+              "size": "206 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BirdsGroupIdentification2_2.0.0_amd64.deb",
+              "size": "102 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BirdsGroupIdentification2_2.0.0_offline.zip",
+              "size": "103 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-10-27",
+              "text": "New design; chance in percent with a forgiving ranking; best next question; Why?; where and when filters; group pages with 1,432 Indian species, Catalogue of Life names, IUCN status, records by state and month, credited photos; compare; search; Feet Color question; 47 new drawings; feedback by e-mail."
+            }
+          ]
+        },
+        {
+          "id": "birds-group-identification",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-10-24",
+          "published": true,
+          "summary": "The original program rebuilt screen for screen: describe a sitting or flying bird by clicking its parts, and see 222 bird groups ranked by probability, with pictures.",
+          "facts": [
+            "222 bird groups",
+            "Sitting or flying",
+            "21 characters",
+            "Ranked by probability",
+            "Group pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/birds-group-identification/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BirdsGroupIdentification_1.0.0_Setup.exe",
+              "size": "46 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BirdsGroupIdentification.exe",
+              "size": "50 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BirdsGroupIdentification_1.0.0_universal.dmg",
+              "size": "91 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BirdsGroupIdentification_1.0.0_amd64.deb",
+              "size": "45 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BirdsGroupIdentification_1.0.0_offline.zip",
+              "size": "45 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-10-24",
+              "text": "Faithful rebuild with the same screens, thumbnails and probability ranking, checked against the original on Windows. Pictures open in the program's own viewer; the Images and Home buttons are no longer hidden under the taskbar."
+            }
+          ]
+        }
+      ],
+      "category": "Birds"
+    },
+    {
+      "name": "Birds Identification",
+      "icon": "apps/birds-identification.png",
+      "origin": "Species-level identification of birds of India, IBIN project (UAS Bangalore with DBT, Government of India), 2018.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Birds",
+      "editions": [
+        {
+          "id": "birds-identification-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-11-11",
+          "published": true,
+          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (37 of 151 changed), families of the bird groups, IUCN Red List status now and in 2018, and GenBank / BOLD DNA records for every species.",
+          "facts": [
+            "Catalogue of Life names",
+            "IUCN status 2018 and now",
+            "GenBank COI barcodes",
+            "BOLD links",
+            "Same screens as 2018"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/birds-identification-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BirdsIdentification2_2.0.0_Setup.exe",
+              "size": "9 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Photographs are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BirdsIdentification2.exe",
+              "size": "14 MB",
+              "note": "Runs straight from a folder or pen drive. Photographs are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BirdsIdentification2_2.0.0_universal.dmg",
+              "size": "19 MB",
+              "note": "Intel and Apple-silicon Macs. Photographs are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BirdsIdentification2_2.0.0_amd64.deb",
+              "size": "9 MB",
+              "note": "Ubuntu 22.04 or newer. Photographs are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BirdsIdentification2_2.0.0_offline.zip",
+              "size": "103 MB",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-11-11",
+              "text": "Same program as Version 1; scientific names checked against the Catalogue of Life (new names in brackets), IUCN Red List status and DNA records added."
+            }
+          ]
+        },
+        {
+          "id": "birds-identification",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-11-11",
+          "published": true,
+          "summary": "The 2018 species-level program rebuilt screen for screen: describe a sitting or flying bird by clicking its parts and picking picture thumbnails, and see the matching species (male, female, young) and bird groups, with photographs.",
+          "facts": [
+            "420 entries (152 species)",
+            "Water and sea birds, 24 groups",
+            "Sitting or flying",
+            "26 characters",
+            "1,896 photographs"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/birds-identification/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BirdsIdentification_1.0.0_Setup.exe",
+              "size": "9 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Photographs are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BirdsIdentification.exe",
+              "size": "14 MB",
+              "note": "Runs straight from a folder or pen drive. Photographs are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BirdsIdentification_1.0.0_universal.dmg",
+              "size": "19 MB",
+              "note": "Intel and Apple-silicon Macs. Photographs are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BirdsIdentification_1.0.0_amd64.deb",
+              "size": "9 MB",
+              "note": "Ubuntu 22.04 or newer. Photographs are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BirdsIdentification_1.0.0_offline.zip",
+              "size": "103 MB",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-11-11",
+              "text": "Faithful rebuild from the original program and its source code: same screens, thumbnails, matching rules and photographs. Small installer; photographs come from the IBIN site when first viewed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pathanga Suchya",
+      "icon": "apps/pathanga-suchya.png",
+      "origin": "Butterfly identification program for the butterflies of Bangalore, K.N. Ganeshaiah, GKVK (2006–2007; Version 3.0 of 2018).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "pathanga-suchya-4",
+          "key": "v4",
+          "label": "Version 4 – Updated (2026)",
+          "versionName": "Version 4 – Updated",
+          "version": "4.0.0",
+          "released": "2026-10-23",
+          "published": true,
+          "summary": "New design that also works on phones: a guided key that suggests the best next question and shows how many butterflies each answer leaves, Catalogue of Life names (2007 names kept in brackets), month-by-month 'what flies when', similar butterflies on every page.",
+          "facts": [
+            "120 butterflies",
+            "Catalogue of Life names",
+            "8,582 photos",
+            "What flies when",
+            "Works on phones"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/pathanga-suchya-4/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PathangaSuchya4_4.0.0_Setup.exe",
+              "size": "181 MB",
+              "note": "Installs beside Version 3. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PathangaSuchya4.exe",
+              "size": "187 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PathangaSuchya4_4.0.0_universal.dmg",
+              "size": "365 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PathangaSuchya4_4.0.0_amd64.deb",
+              "size": "181 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PathangaSuchya4_4.0.0_offline.zip",
+              "size": "183 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "4.0.0",
+              "date": "2026-10-23",
+              "text": "New design and palette; guided key with best next question and counts; Catalogue of Life names with 2007 names in brackets; month-by-month seasonality and 'what flies when'; similar butterflies; search."
+            }
+          ]
+        },
+        {
+          "id": "pathanga-suchya",
+          "key": "v3",
+          "label": "Version 3 – Original (2018 screens)",
+          "versionName": "Version 3 – Original",
+          "version": "3.0.2",
+          "released": "2026-10-24",
+          "published": true,
+          "summary": "The 2018 program rebuilt screen for screen: identification keys, quick finding by patch, spot and eye-spot colours, butterfly photos, host plants, life cycles and seasonality wheels.",
+          "facts": [
+            "120 butterflies",
+            "8,582 photos",
+            "Host plants",
+            "Life cycles",
+            "Seasonality"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/pathanga-suchya/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PathangaSuchya_3.0.2_Setup.exe",
+              "size": "181 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PathangaSuchya.exe",
+              "size": "188 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PathangaSuchya_3.0.2_universal.dmg",
+              "size": "365 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PathangaSuchya_3.0.2_amd64.deb",
+              "size": "181 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PathangaSuchya_3.0.2_offline.zip",
+              "size": "183 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "3.0.2",
+              "date": "2026-10-24",
+              "text": "Exit on the opening screen now closes the program, and the minimise button of the windows works."
+            },
+            {
+              "version": "3.0.1",
+              "date": "2026-10-23",
+              "text": "The program's screen is now centred in wide browser windows and desktop windows. No other changes."
+            },
+            {
+              "version": "3.0.0",
+              "date": "2026-10-23",
+              "text": "Faithful rebuild of Pathanga Suchya 3.0 (2018) with the same screens and behaviour. Butterfly View shows the photos in each species folder (the original looked for file names that are not in the package)."
+            }
+          ]
+        }
+      ],
+      "category": "Butterflies"
+    },
+    {
+      "name": "Phyllanthus & Rattans Identification Kit",
+      "icon": "apps/phyllanthus-rattans-kit.png",
+      "origin": "Indian Barcode of Life kit (DBT, Government of India), 2010. Built by ATREE Bangalore, UAS Bangalore and BSI Kolkata.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "phyllanthus-rattans-kit-2",
+          "key": "v2",
+          "label": "Version 2 – Updated (2026)",
+          "versionName": "Version 2 – Updated",
+          "version": "2.0.0",
+          "released": "2026-10-22",
+          "published": true,
+          "summary": "Names updated to the Catalogue of Life (2010 names kept), GenBank DNA barcode records, guided key, India distribution map with GIS export, comparison and glossary.",
+          "facts": [
+            "59 species",
+            "Catalogue of Life names",
+            "GenBank records",
+            "India map",
+            "GIS export"
+          ],
+          "gis": "Exports localities as GeoJSON, KML and CSV for QGIS or ArcGIS (desktop and published web version).",
+          "web": "https://sachinrosario.github.io/ibin-apps/phyllanthus-rattans-kit-2/",
+          "preview": "https://claude.ai/artifact/WEmJbGHc8LigJW9fY9LmrQ",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PhyllanthusRattansKit2_2.0.0_Setup.exe",
+              "size": "19 MB",
+              "note": "Installs beside Version 1. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PhyllanthusRattansKit2.exe",
+              "size": "24 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PhyllanthusRattansKit2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PhyllanthusRattansKit2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PhyllanthusRattansKit2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-10-22",
+              "text": "Catalogue of Life names with 2010 names kept; GenBank barcode records; guided key; India map with GIS export; comparison; glossary."
+            }
+          ]
+        },
+        {
+          "version": "1.0.1",
+          "versionName": "Version 1 – Original",
+          "released": "2026-10-22",
+          "published": true,
+          "web": "https://sachinrosario.github.io/ibin-apps/phyllanthus-rattans-kit/",
+          "preview": "https://claude.ai/artifact/56VWoteCcb6azsGiqrxxsQ",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PhyllanthusRattansKit_1.0.1_Setup.exe",
+              "size": "19 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PhyllanthusRattansKit.exe",
+              "size": "23.5 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PhyllanthusRattansKit_1.0.1_universal.dmg",
+              "size": "38 MB",
+              "note": "Built by the GitHub build robot. Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PhyllanthusRattansKit_1.0.1_amd64.deb",
+              "size": "18 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PhyllanthusRattansKit_1.0.1_offline.zip",
+              "size": "17 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.1",
+              "date": "2026-10-22",
+              "text": "Opening screen now credits the proprietary right holder, Dr. K.N. Ganeshaiah, and the 2026 update by Dr. Sachin A. Rosario. No other changes."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-10-22",
+              "text": "Faithful rebuild of the 2010 program. Same species, data and identification keys; results checked against the original database on 1,290 combinations."
+            }
+          ],
+          "facts": [
+            "59 species",
+            "4 identification keys",
+            "264 images",
+            "1,117 localities",
+            "DNA barcodes"
+          ],
+          "gis": "Not needed. Locality coordinates can be exported to GIS from Version 2.",
+          "id": "phyllanthus-rattans-kit",
+          "key": "v1",
+          "label": "Version 1 – Original (2010)",
+          "summary": "The 2010 program as it was: original names and data, with the 2026 credits."
+        }
+      ],
+      "category": "Plants"
+    },
+    {
+      "name": "Threatened Plants of Western Ghats",
+      "icon": "apps/threatened-plants.png",
+      "origin": "RET Kit: A Field Guide to Threatened Plants of Western Ghats, Prof. K.N. Ganeshaiah, School of Ecology and Conservation, UAS Bangalore (2015–2016).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "threatened-plants-2",
+          "key": "v2",
+          "label": "Version 2 – Updated (2026)",
+          "versionName": "Version 2 – Updated",
+          "version": "2.0.0",
+          "released": "2026-10-27",
+          "published": true,
+          "summary": "New design that also works on phones: 178 threatened plants (77 added in 2026), Catalogue of Life names (2015 names kept in brackets), current IUCN status with year, FRLHT/TDU status by state, close matches and best next question, credited field photos and a 'What's changed' page.",
+          "facts": [
+            "178 threatened plants",
+            "77 added in 2026",
+            "Catalogue of Life names",
+            "IUCN status updated",
+            "Works on phones"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/threatened-plants-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "ThreatenedPlants2_2.0.0_Setup.exe",
+              "size": "56 MB",
+              "note": "Installs beside Version 1. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "ThreatenedPlants2.exe",
+              "size": "59 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "ThreatenedPlants2_2.0.0_universal.dmg",
+              "size": "116 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "ThreatenedPlants2_2.0.0_amd64.deb",
+              "size": "55 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "ThreatenedPlants2_2.0.0_offline.zip",
+              "size": "54 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-10-27",
+              "text": "New design; names checked in Catalogue of Life (12 renamed, old names in brackets); IUCN status updated with year (60 changes); FRLHT/TDU status by state; 77 threatened species added with characters from published descriptions; 11 species marked no longer threatened; credited photos; What's changed page."
+            }
+          ]
+        },
+        {
+          "id": "threatened-plants",
+          "key": "v1",
+          "label": "Version 1 – Original (2015 screens)",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.1",
+          "released": "2026-10-24",
+          "published": true,
+          "summary": "The 2015 field guide rebuilt screen for screen: choose characters on the tree, pick thumbnails, see the matching species, open their detail sheets, or look them up by family and genus.",
+          "facts": [
+            "101 threatened plants",
+            "26 characters",
+            "Species sheets",
+            "Character photos",
+            "Species search"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/threatened-plants/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "ThreatenedPlants_1.0.1_Setup.exe",
+              "size": "33 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "ThreatenedPlants.exe",
+              "size": "36 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "ThreatenedPlants_1.0.1_universal.dmg",
+              "size": "70 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "ThreatenedPlants_1.0.1_amd64.deb",
+              "size": "32 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "ThreatenedPlants_1.0.1_offline.zip",
+              "size": "31 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.1",
+              "date": "2026-10-24",
+              "text": "The title-bar buttons now work: minimise hides the window behind a button at the bottom, the square button switches full screen on and off, and the close button on the opening screen closes the program."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-10-23",
+              "text": "Faithful rebuild of the 2015 RET Kit with the same screens and behaviour, checked against the original on Windows. Clear works on every screen, the first thumbnail combines like the others, and all 101 species sheets open (the original crashed, dropped the first thumbnail, and missed eight sheets)."
+            }
+          ]
+        }
+      ],
+      "category": "Plants"
+    },
+    {
+      "name": "Vrikshayurveda",
+      "icon": "apps/vrikshayurveda.png",
+      "origin": "Vrikshayurveda (2011): verses of five Sanskrit works on plant science with plants, pictures and recitations. Western Ghats team, UAS Bangalore.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "vrikshayurveda-3",
+          "key": "v3",
+          "label": "Version 3 – Search-first (2026)",
+          "versionName": "Version 3 – Search-first",
+          "version": "3.0.0",
+          "released": "2026-10-29",
+          "published": true,
+          "summary": "One search over verses, plants, Sanskrit names, subjects and keywords. Current plant names with the 2011 names kept, verse pages with recitation, plant pages with distribution map, synonyms and pictures. Works on phones and offline.",
+          "facts": [
+            "869 verses",
+            "235 plants",
+            "428 Sanskrit names",
+            "Current names",
+            "Distribution map",
+            "Recitations"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/vrikshayurveda-3/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "Vrikshayurveda3_3.0.0_Setup.exe",
+              "size": "155 MB",
+              "note": "Installs beside Versions 1 and 2. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "Vrikshayurveda3.exe",
+              "size": "163 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "Vrikshayurveda3_3.0.0_universal.dmg",
+              "size": "309 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "Vrikshayurveda3_3.0.0_amd64.deb",
+              "size": "153 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "Vrikshayurveda3_3.0.0_offline.zip",
+              "size": "156 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "3.0.0",
+              "date": "2026-10-29",
+              "text": "Search-first rebuild: one search box, current plant names (2011 names kept), verse and plant pages, distribution map, synonyms, subjects and keywords, phone layout and offline use."
+            }
+          ]
+        },
+        {
+          "id": "vrikshayurveda-2",
+          "key": "v2",
+          "label": "Version 2 – Scientific names updated (2026)",
+          "versionName": "Version 2 – Scientific names updated",
+          "version": "2.0.0",
+          "released": "2026-10-29",
+          "published": true,
+          "summary": "Exactly like Version 1, with the scientific names brought up to date: the 2011 name is kept and the current accepted name is shown in brackets.",
+          "facts": [
+            "Same screens as Version 1",
+            "41 names updated",
+            "New name in brackets",
+            "869 verses",
+            "3,754 pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/vrikshayurveda-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "Vrikshayurveda2_2.0.0_Setup.exe",
+              "size": "155 MB",
+              "note": "Installs beside Versions 1 and 3. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "Vrikshayurveda2.exe",
+              "size": "164 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "Vrikshayurveda2_2.0.0_universal.dmg",
+              "size": "309 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "Vrikshayurveda2_2.0.0_amd64.deb",
+              "size": "154 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "Vrikshayurveda2_2.0.0_offline.zip",
+              "size": "156 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-10-29",
+              "text": "Version 1 with updated scientific names: the current accepted name (GBIF Backbone / Catalogue of Life) is shown in brackets after the 2011 name. 11 doubtful names are left unchanged for a taxonomist to check."
+            }
+          ]
+        },
+        {
+          "id": "vrikshayurveda",
+          "key": "v1",
+          "label": "Version 1 – Original (2011 screens)",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-10-29",
+          "published": true,
+          "summary": "The 2011 program rebuilt screen for screen: search 869 verses by plant, common name, keyword or verse number, hear each recitation, and open every plant's classification, names, distribution, synonyms and pictures.",
+          "facts": [
+            "869 verses",
+            "5 Sanskrit works",
+            "Verse recordings",
+            "747 plant names",
+            "3,754 pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/vrikshayurveda/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "Vrikshayurveda_1.0.0_Setup.exe",
+              "size": "155 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "Vrikshayurveda.exe",
+              "size": "164 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "Vrikshayurveda_1.0.0_universal.dmg",
+              "size": "309 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "Vrikshayurveda_1.0.0_amd64.deb",
+              "size": "154 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "Vrikshayurveda_1.0.0_offline.zip",
+              "size": "156 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-10-29",
+              "text": "First release: the 2011 program rebuilt for Windows, Mac, Ubuntu and the web, with the original database, pictures and verse recordings."
+            }
+          ]
+        }
+      ],
+      "category": "Plants"
+    },
+    {
+      "name": "Sasya Sahyadri",
+      "icon": "apps/sasya-sahyadri.png",
+      "origin": "Sasya Sahyadri: A Database on Plants of Western Ghats, Prof. K.N. Ganeshaiah and Dr. R. Uma Shaanker, University of Agricultural Sciences, GKVK, Bangalore (2003–2004).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "sasya-sahyadri-2",
+          "key": "v2",
+          "label": "Version 2 – Scientific names updated (2026)",
+          "versionName": "Version 2 – Scientific names updated",
+          "version": "2.0.0",
+          "released": "2026-11-01",
+          "published": true,
+          "summary": "Exactly like Version 1, with the scientific names brought up to date: the 2003–04 name is kept and the current accepted name is shown in brackets.",
+          "facts": [
+            "Same screens as Version 1",
+            "3,675 names updated",
+            "New name in brackets",
+            "10,353 plant names",
+            "1,818 plants with pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-sahyadri-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaSahyadri2_2.0.0_Setup.exe",
+              "size": "95 MB",
+              "note": "Installs beside Version 1. Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaSahyadri2.exe",
+              "size": "109 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaSahyadri2_2.0.0_universal.dmg",
+              "size": "190 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaSahyadri2_2.0.0_amd64.deb",
+              "size": "94 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaSahyadri2_2.0.0_offline.zip",
+              "size": "94 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-11-01",
+              "text": "Version 1 with updated scientific names: the current accepted name (GBIF Backbone / Catalogue of Life) is shown in brackets after the 2003–04 name. 3,675 names updated; 792 doubtful names left unchanged for a taxonomist to check."
+            }
+          ]
+        },
+        {
+          "id": "sasya-sahyadri",
+          "key": "v1",
+          "label": "Version 1 – Original (2003–04 screens)",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.1",
+          "released": "2026-11-01",
+          "published": true,
+          "summary": "The 2003–04 database of the plants of the Western Ghats rebuilt screen for screen: search by family, genus or species, by common name or by place; see each plant's classification, distribution maps, pictures, synonyms, common names and the floras that record it.",
+          "facts": [
+            "10,353 plant names",
+            "246 families",
+            "2,439 genera",
+            "1,818 plants with pictures",
+            "148 floras"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-sahyadri/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaSahyadri_1.0.1_Setup.exe",
+              "size": "95 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaSahyadri.exe",
+              "size": "108 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaSahyadri_1.0.1_universal.dmg",
+              "size": "189 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaSahyadri_1.0.1_amd64.deb",
+              "size": "94 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaSahyadri_1.0.1_offline.zip",
+              "size": "94 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.1",
+              "date": "2026-11-01",
+              "text": "Fixes: no longer deletes other apps' offline copies; Windows app stays open when minimised; land-use Political/Habitat switch; conservation-value map; synonym definitions; legend order; map printing; Dadra & Nagar Haveli on the maps; Exit."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-11-01",
+              "text": "The original program rebuilt for Windows, Mac, Ubuntu and the web: same screens, same data. Works offline."
+            }
+          ]
+        }
+      ],
+      "category": "Plants"
+    },
+    {
+      "name": "Sasya Bharathi",
+      "icon": "apps/sasya-bharathi.png",
+      "origin": "Distribution, taxonomy and diversity of plants of entire India, University of Agricultural Sciences, Bangalore, 2004-05.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Plants",
+      "editions": [
+        {
+          "id": "sasya-bharathi-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.2",
+          "released": "2026-11-12",
+          "published": true,
+          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (13,375 of 30,959 changed), current families, IUCN Red List status now, and GenBank / BOLD DNA records for every species.",
+          "facts": [
+            "Catalogue of Life names",
+            "49 families renamed",
+            "IUCN status now",
+            "GenBank COI barcodes",
+            "BOLD links",
+            "Same screens as 2005"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-bharathi-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaBharathi2_2.0.2_Setup.exe",
+              "size": "6 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaBharathi2.exe",
+              "size": "23 MB",
+              "note": "Runs straight from a folder or pen drive. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaBharathi2_2.0.2_universal.dmg",
+              "size": "12 MB",
+              "note": "Intel and Apple-silicon Macs. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaBharathi2_2.0.2_amd64.deb",
+              "size": "6 MB",
+              "note": "Ubuntu 22.04 or newer. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaBharathi2_2.0.2_offline.zip",
+              "size": "182 MB",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.2",
+              "date": "2026-11-12",
+              "text": "Web version reads the shared plant records and pictures directly (faster)."
+            },
+            {
+              "version": "2.0.1",
+              "date": "2026-11-12",
+              "text": "Lists work on phones and tablets too; clicks between districts select the state; every feature tested before release."
+            },
+            {
+              "version": "2.0.0",
+              "date": "2026-11-12",
+              "text": "Current names and families in brackets, IUCN Red List status and DNA records added."
+            }
+          ]
+        },
+        {
+          "id": "sasya-bharathi",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.3",
+          "released": "2026-11-12",
+          "published": true,
+          "summary": "The 2004-05 program rebuilt screen for screen: plant richness of India by state, biotic zone and 625 sq km grid, thematic taluk maps, pictures, and a digitized inventory of every family, genus and species (hierarchy, state map, distribution records, synonyms, common names, floras).",
+          "facts": [
+            "316 families, 4,246 genera",
+            "27,058 species",
+            "2.57 million distribution records",
+            "259 floras",
+            "4,132 pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-bharathi/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaBharathi_1.0.3_Setup.exe",
+              "size": "5 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaBharathi.exe",
+              "size": "19 MB",
+              "note": "Runs straight from a folder or pen drive. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaBharathi_1.0.3_universal.dmg",
+              "size": "11 MB",
+              "note": "Intel and Apple-silicon Macs. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaBharathi_1.0.3_amd64.deb",
+              "size": "5 MB",
+              "note": "Ubuntu 22.04 or newer. Plant records and pictures are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaBharathi_1.0.3_offline.zip",
+              "size": "182 MB",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.3",
+              "date": "2026-11-12",
+              "text": "The web page fits phone screens (it showed black on phones)."
+            },
+            {
+              "version": "1.0.2",
+              "date": "2026-11-12",
+              "text": "Lists work on phones and tablets too; clicks between districts select the state; every feature tested before release."
+            },
+            {
+              "version": "1.0.1",
+              "date": "2026-11-12",
+              "text": "The pictures are now on the web version and in the offline zip."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-11-11",
+              "text": "Faithful rebuild from the original program, its screens and its database. Small installer; plant records and pictures come from the IBIN site when first opened."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sasya Sampada",
+      "icon": "apps/sasya-sampada.png",
+      "origin": "Digitized Inventory of Plant Resources of India (Medicinal & Economically Important Plants), planned as a program of its own and later merged into Jeeva Sampada (2012).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Plants",
+      "editions": [
+        {
+          "id": "sasya-sampada",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-11-12",
+          "published": true,
+          "summary": "The plant resources database of Jeeva Sampada as a program of its own: 1,956 medicinal and economically important plants with classification, common names, floras, distribution maps, the original plant web pages and pictures, accessions, uses and actions, pests and patents.",
+          "facts": [
+            "Original screens",
+            "1,956 plants",
+            "11 major categories",
+            "2,600 plant web pages",
+            "969 pictures",
+            "26,900 patents"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-sampada/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaSampada_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaSampada.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaSampada_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaSampada_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaSampada_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-11-12",
+              "text": "Sasya Sampada as a separate program, built from the same rebuild as the one inside Jeeva Sampada."
+            }
+          ]
+        },
+        {
+          "id": "sasya-sampada-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-11-14",
+          "published": true,
+          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (462 of 1,955 changed), current families, IUCN Red List status now, synonyms now, common names now and plant DNA barcodes (rbcL, matK, ITS, trnH-psbA, BOLD). Distribution, accessions, uses, pests, patents, web pages and pictures stay as in 2012.",
+          "facts": [
+            "Catalogue of Life names",
+            "IUCN status now",
+            "Synonyms now",
+            "Common names now",
+            "Plant DNA barcodes",
+            "Same screens as 2012"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sasya-sampada-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SasyaSampada2_2.0.0_Setup.exe",
+              "size": "5.2 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SasyaSampada2.exe",
+              "size": "29 MB",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SasyaSampada2_2.0.0_universal.dmg",
+              "size": "10 MB",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SasyaSampada2_2.0.0_amd64.deb",
+              "size": "5.1 MB",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SasyaSampada2_2.0.0_offline.zip",
+              "size": "249 MB",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-11-14",
+              "text": "Current names and families in brackets, IUCN Red List status, synonyms, common names and DNA barcodes added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jeeva Sampada",
+      "icon": "apps/jeeva-sampada.png",
+      "origin": "Jeeva Sampada (2012): biodiversity databases of India under one roof, pooled by the DBT assembling project from databases made by scientists at centres across the country.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "editions": [
+        {
+          "id": "jeeva-sampada",
+          "key": "v1",
+          "label": "Version 1 – Original (2026 rebuild)",
+          "versionName": "Version 1",
+          "version": "1.11.1",
+          "released": "2026-11-12",
+          "published": true,
+          "summary": "The original Jeeva Sampada program rebuilt screen for screen from the originals: the main screen with its menus and scrolling line, Links, and all eleven databases in their original format – Birds (Pakshi Sampada), Domestic Animals, Freshwater Fin fishes & Shell fishes, Amphibia, Reptilia & Mammals, Insects, Crop Pests, Natural Enemies & Pollinators, Laboratory Animals, Silk Worms, Plant Resources (Sasya Sampada), Marine Bio-Resources and Microbial Resources – with their windows, searches, documents, pictures, species pages and films.",
+          "facts": [
+            "Original screens",
+            "All 11 databases",
+            "1,956 plants",
+            "37,700 microbial strains",
+            "4,350 marine species",
+            "1,303 birds",
+            "1,849 fishes, crabs, molluscs and prawns",
+            "783 amphibians, reptiles and mammals",
+            "131 domestic breeds",
+            "526 predators and parasitoids",
+            "173 laboratory animal strains",
+            "108 silkworm breeds",
+            "15 films"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/jeeva-sampada/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "JeevaSampada_1.11.1_Setup.exe",
+              "size": "903 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "JeevaSampada.exe",
+              "size": "1.3 GB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App (Apple silicon)",
+              "file": "JeevaSampada_1.11.1_apple-silicon.dmg",
+              "size": "952 MB",
+              "note": "Macs with M1 or newer chips."
+            },
+            {
+              "os": "mac",
+              "kind": "App (Intel)",
+              "file": "JeevaSampada_1.11.1_intel.dmg",
+              "size": "944 MB",
+              "note": "Macs with Intel processors."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "JeevaSampada_1.11.1_amd64.deb",
+              "size": "944 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "JeevaSampada_1.11.1_offline.zip",
+              "size": "1.0 GB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.11.1",
+              "date": "2026-11-12",
+              "text": "Fits phone screens; Sasya Sampada category list double-click fixed. Sasya Sampada is also available as a program of its own."
+            },
+            {
+              "version": "1.11.0",
+              "date": "2026-11-08",
+              "text": "Added Microbial Resources: all eleven databases of Jeeva Sampada are now in the app. The Mac download is now two files, one for Apple-silicon Macs and one for Intel Macs."
+            },
+            {
+              "version": "1.10.0",
+              "date": "2026-11-08",
+              "text": "Added the complete Plant Resources database (Sasya Sampada) in the original format."
+            },
+            {
+              "version": "1.9.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Silk Worms (with its twelve films) and Marine Bio-Resources databases in the original format."
+            },
+            {
+              "version": "1.7.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Laboratory Animals database in the original format, with its film."
+            },
+            {
+              "version": "1.6.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Crop Pests, Natural Enemies & Pollinators database in the original format (both original copies merged)."
+            },
+            {
+              "version": "1.5.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Insects database (predators and parasitoids) in the original format."
+            },
+            {
+              "version": "1.4.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Amphibia, Reptilia & Mammals database in the original format, with the Snake Park Movie."
+            },
+            {
+              "version": "1.3.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Freshwater Fin fishes & Shell fishes database in the original format: finfishes, crabs, molluscs and prawns with all their windows, searches, pictures and species pages."
+            },
+            {
+              "version": "1.2.0",
+              "date": "2026-11-07",
+              "text": "Added the complete Domestic Animals database in the original format: breeds, morphology, distribution, synonyms, livestock farms, performance forms, remarks, photographs, searches, reports and documents."
+            },
+            {
+              "version": "1.1.0",
+              "date": "2026-11-07",
+              "text": "Rebuilt in the original format, screen for screen from the original programs: main screen, Links, and the complete Birds database (Pakshi Sampada)."
+            },
+            {
+              "version": "1.0.0",
+              "date": "2026-11-06",
+              "text": "First release: the pooled database (by place and by name), medicinal plants with patents, and the page for the separate databases, which follow in updates."
+            }
+          ]
+        }
+      ],
+      "category": "Bioresource databases"
+    },
+    {
+      "name": "Pathanga Bharathi",
+      "icon": "apps/pathanga-bharathi.png",
+      "origin": "Butterflies of India: distribution, taxonomy and diversity, with their host plants.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Butterflies",
+      "editions": [
+        {
+          "id": "pathanga-bharathi",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-11-16",
+          "published": true,
+          "summary": "The original program rebuilt screen for screen: click a state or biotic zone on the map of India to list its butterfly families, genera and species; search by common name, state and district, scientific name, or butterfly and host plant; open the Digitized Inventory of any family, genus or species with its taxonomy, state maps, pictures, distribution data, synonyms, common names and flora list.",
+          "facts": [
+            "2,043 butterfly species",
+            "437 genera",
+            "29 states",
+            "20 biotic zones",
+            "Host plants"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/pathanga-bharathi/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PathangaBharathi_1.0.0_Setup.exe",
+              "size": "29 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PathangaBharathi.exe",
+              "size": "35 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PathangaBharathi_1.0.0_universal.dmg",
+              "size": "57 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PathangaBharathi_1.0.0_amd64.deb",
+              "size": "29 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PathangaBharathi_1.0.0_offline.zip",
+              "size": "27 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-11-16",
+              "text": "Faithful rebuild of Pathanga Bharathi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sahyadri Pathanga",
+      "icon": "apps/sahyadri-pathanga.png",
+      "origin": "Butterflies of Western Ghats: distribution maps, host plants and images of butterflies. DBT, Govt of India; M. Soubadra Devy and K.N. Ganeshaiah, ATREE (Ashoka Trust for Research in Ecology and the Environment).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Butterflies",
+      "editions": [
+        {
+          "id": "sahyadri-pathanga",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-11-16",
+          "published": true,
+          "summary": "The original program rebuilt screen for screen: click a state or the whole Western Ghats on the map to list its butterflies; open the vegetation, gridwise (click a 100 sq km grid) and thematic maps; list the butterflies that have pictures; search by common name, state, district and taluk, scientific name, or butterfly and host plant; open the Digitized Inventory of any family, genus or species with its taxonomy, maps, pictures, distribution data, synonyms, common names and sources.",
+          "facts": [
+            "305 butterfly species",
+            "160 genera",
+            "5 families",
+            "11 habitat types",
+            "Host plants"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/sahyadri-pathanga/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SahyadriPathanga_1.0.0_Setup.exe",
+              "size": "5.9 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SahyadriPathanga.exe",
+              "size": "14 MB",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SahyadriPathanga_1.0.0_universal.dmg",
+              "size": "11 MB",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SahyadriPathanga_1.0.0_amd64.deb",
+              "size": "5.6 MB",
+              "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SahyadriPathanga_1.0.0_offline.zip",
+              "size": "32 MB",
+              "note": "Any computer. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-11-16",
+              "text": "Faithful rebuild of Sahyadri Pathanga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crop Pests, Natural Enemies & Pollinators",
+      "icon": "apps/crop-pests.png",
+      "origin": "Digitized Inventory of Crop Pests, Natural Enemies & Pollinators (2009): four databases of the insects of Indian crops.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Bioresource databases",
+      "editions": [
+        {
+          "id": "crop-pests",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-24",
+          "published": true,
+          "summary": "The original inventory as a program of its own: crop pests, vectors, natural enemies and pollinators with classification, common names, distribution maps, diagnosis, hosts and diseases, references, pictures and web pages; name, common-name and ten kinds of search, and links between pests, hosts and their enemies.",
+          "facts": [
+            "Original screens",
+            "4,634 crop pests",
+            "94 vectors",
+            "3,408 natural enemies",
+            "539 pollinators"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/crop-pests/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "CropPests_1.0.0_Setup.exe",
+              "size": "3.7 MB",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "CropPests.exe",
+              "size": "12 MB",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "CropPests_1.0.0_universal.dmg",
+              "size": "9.4 MB",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "CropPests_1.0.0_amd64.deb",
+              "size": "3.3 MB",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "CropPests_1.0.0_offline.zip",
+              "size": "83 MB",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-24",
+              "text": "First release, built from the same rebuild as the one inside Jeeva Sampada. 1,103 picture and document names corrected so that they open on the web."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "upcoming": [],
+  "categories": [
+    "Mapping and GIS",
+    "Birds",
+    "Butterflies",
+    "Plants",
+    "Bioresource databases"
+  ]
+}
