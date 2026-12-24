@@ -82,6 +82,7 @@ const ok = (name, cond, extra) => { if (process.env.V) console.log((cond?"PASS "
     await go('#/changes'); ok('"What\'s changed" page opens with the lists', (await text('#app')).length > 3000);
     await go('#/about'); ok('About page opens', /Ganeshaiah/.test(await text('#app')));
     ok('no page errors', !errors.length, errors.slice(0, 2).join(' | '));
+    if (LIVE) await require('./retry-busy.js')(bad);
     ok('no failed downloads', !bad.length, bad.slice(0, 3).join(' | '));
   } catch (e) { results.push('CRASH ' + e.message.split('\n')[0]); failed++; }
   console.log(results.join('\n')); console.log(failed ? `\n${failed} FAILED` : `\nALL PASSED (${results.length} checks)`);

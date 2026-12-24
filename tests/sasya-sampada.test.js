@@ -97,6 +97,7 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
   await menu('exit'); await p.waitForTimeout(500); ok('Exit closes the program', await p.evaluate(() => /Sasya Sampada is closed/.test(document.body.textContent)));
   if (!LIVE && !OPEN_FILE && SMALL) ok('pictures and web pages came from Jeeva Sampada\'s web copy', remote.some(r => r.startsWith('Images/')) && remote.some(r => r.startsWith('NEWhtml/')), remote.length + ' files');
   ok('no script errors', errors.length === 0, errors.slice(0, 5).join(' | '));
+  if (LIVE) await require('./retry-busy.js')(bad);
   ok('no failed downloads', bad.length === 0, bad.slice(0, 5).join(' | '));
   console.log(`${APP} ${MODE}${OPEN_FILE ? ' OFFLINE ZIP' : SMALL ? ' small-installer' : LIVE ? ' LIVE web page' : ''}\n` + results.join('\n') + `\n${failed ? failed + ' FAILED' : 'ALL PASSED'} (${results.filter(r => /^(PASS|FAIL)/.test(r)).length} checks)`);
   await b.close(); srv.close(); process.exit(failed ? 1 : 0);

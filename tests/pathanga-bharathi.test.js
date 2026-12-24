@@ -139,6 +139,7 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
   await p.evaluate(() => go('open')); await tap(1324, 741); await p.waitForTimeout(400); ok('Exit closes the program', await p.evaluate(() => getComputedStyle(document.getElementById('quit')).display === 'flex'));
   if (!LIVE && !OPEN_FILE && SMALL) ok('records and pictures came from the IBIN web copy', remoteHits.some(r => r.startsWith('data/d/')) && remoteHits.some(r => r.startsWith('img/photos/')), remoteHits.length + ' files');
   ok('no script errors', errors.length === 0, errors.slice(0, 5).join(' | '));
+  if (LIVE) await require('./retry-busy.js')(bad);
   ok('no failed downloads', bad.filter(x => !OPEN_FILE || !x.startsWith('0 ')).length === 0, bad.slice(0, 5).join(' | '));
   ok('no unexpected messages', dialogs.length === 0, dialogs.join(' | '));
   console.log(`${APP} ${MODE}${OPEN_FILE ? ' OFFLINE ZIP ' + OPEN_FILE : SMALL ? ' small-installer' : LIVE ? ' LIVE web page' : ''}\n` + results.join('\n') + `\n${failed ? failed + ' FAILED' : 'ALL PASSED'} (${results.length} checks)`);

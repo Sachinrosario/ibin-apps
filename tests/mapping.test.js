@@ -106,6 +106,7 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
   await tap('#gExit'); ok('Exit says thank you', await p.evaluate(() => document.getElementById('msg').style.display === 'block' && /Thank you/.test(document.getElementById('msgT').textContent)));
 
   ok('no script errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+  if (LIVE) await require('./retry-busy.js')(bad);
   ok('no missing files', bad.length === 0, bad.slice(0, 4).join(' | '));
   console.log(`${APP} – ${MODE}${LIVE ? ' – live' : OPEN_FILE ? ' – offline zip' : ''}`); results.forEach(r => console.log(r));
   console.log(failed ? `${failed} FAILED` : `all ${results.length} checks passed`);

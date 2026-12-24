@@ -109,6 +109,7 @@ const ok = (name, cond, extra) => { results.push(`${cond ? 'PASS' : 'FAIL'}  ${n
   ok('About page team picture loads', await p.evaluate(() => new Promise(res => { const i = document.querySelector('img[src*="team1"]'); if (i.complete) return res(i.naturalWidth > 0); i.onload = () => res(true); i.onerror = () => res(false); setTimeout(() => res(false), 8000); })));
   for (const [a, h] of [['Search', '#/'], ['Map', '#/map'], ["What's changed", '#/changes'], ['About', '#/about']]) { await p.locator('#nav a', { hasText: a }).click(); await p.waitForTimeout(250); ok('menu: ' + a, (await p.evaluate(() => location.hash)).replace(/^#\/?/, '') === h.replace(/^#\/?/, '')); }
   ok('no script errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+  if (LIVE) await require('./retry-busy.js')(bad);
   ok('no failed downloads', bad.length === 0, bad.slice(0, 3).join(' | '));
   console.log(`${APP} ${MODE}${LIVE ? ' LIVE' : ''}`); console.log(results.join('\n')); console.log(failed ? failed + ' FAILED' : `ALL PASSED (${results.length} checks)`);
   await b.close(); srv.close(); process.exit(failed ? 1 : 0);

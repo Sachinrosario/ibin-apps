@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-24",
   "owner": "Sachinrosario",
   "releasesRepo": "ibin-apps",
   "apps": [
@@ -346,7 +346,7 @@
           "versionName": "Version 2 – Updated",
           "version": "2.0.0",
           "released": "2026-11-16",
-          "published": false,
+          "published": true,
           "summary": "Search first, on phones too: find plants by scientific name, family, local name in any language, synonym or habit. Current names (Catalogue of Life, 2015 names kept in brackets), IUCN Red List status, current synonyms and common names, DNA-barcode counts, one page per plant, a draggable map, species-count maps, and GIS export of grids as GeoJSON, KML or CSV.",
           "facts": [
             "3,668 plants",
@@ -364,35 +364,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "EasternGhatsMapping2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "52 MB",
               "note": "Installs beside Version 1. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "EasternGhatsMapping2.exe",
-              "size": "",
+              "size": "81 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "EasternGhatsMapping2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "110 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "EasternGhatsMapping2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "52 MB",
               "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "EasternGhatsMapping2_2.0.0_offline.zip",
-              "size": "",
+              "size": "52 MB",
               "note": "Any computer. Extract, then double-click Open Kit.html."
             }
           ],
@@ -411,7 +411,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-11-14",
-          "published": false,
+          "published": true,
           "summary": "The 2015 program rebuilt screen for screen, without MapInfo: search the plants of the Eastern Ghats by genus, species, habit or common name, or select map grids to list the species recorded there; ten thematic maps including disturbance and threat indices; see each species' taxonomy, distribution map, picture, flier, distribution data, synonyms and common names.",
           "facts": [
             "3,668 species",
@@ -427,35 +427,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "EasternGhatsMapping_1.0.0_Setup.exe",
-              "size": "",
+              "size": "56 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "EasternGhatsMapping.exe",
-              "size": "",
+              "size": "81 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "EasternGhatsMapping_1.0.0_universal.dmg",
-              "size": "",
+              "size": "114 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "EasternGhatsMapping_1.0.0_amd64.deb",
-              "size": "",
+              "size": "54 MB",
               "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "EasternGhatsMapping_1.0.0_offline.zip",
-              "size": "",
+              "size": "55 MB",
               "note": "Any computer. Extract, then double-click Open Kit.html."
             }
           ],
@@ -1808,7 +1808,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-11-14",
-          "published": false,
+          "published": true,
           "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (462 of 1,955 changed), current families, IUCN Red List status now, synonyms now, common names now and plant DNA barcodes (rbcL, matK, ITS, trnH-psbA, BOLD). Distribution, accessions, uses, pests, patents, web pages and pictures stay as in 2012.",
           "facts": [
             "Catalogue of Life names",
@@ -1825,35 +1825,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "SasyaSampada2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "5.2 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "SasyaSampada2.exe",
-              "size": "",
+              "size": "29 MB",
               "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "SasyaSampada2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "10 MB",
               "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "SasyaSampada2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "5.1 MB",
               "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "SasyaSampada2_2.0.0_offline.zip",
-              "size": "",
+              "size": "249 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
