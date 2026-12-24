@@ -43,7 +43,7 @@ def must(url):      # a 404 is an answer (nothing there); anything else that kee
 def auto(n):       # "X y subsp. y" is X y itself
     w = (n or '').split(); return ' '.join(w[:2]) if len(w) == 4 and w[1] == w[3] else n
 def gbif2(n):
-    return must('https://api.gbif.org/v2/species/match?' + urllib.parse.urlencode({'scientificName': n, 'kingdom': KING, 'checklistKey': XR})) or {}
+    return must('https://api.gbif.org/v2/species/match?' + urllib.parse.urlencode({'scientificName': n, **({} if KING == 'Any' else {'kingdom': KING}), 'checklistKey': XR})) or {}
 def col(n):
     """The name exactly as written, first in the Catalogue of Life itself. An accepted entry wins; otherwise all entries must lead to one
     accepted species (a name given to several species is reported, not guessed). Unknown spellings go to GBIF's matcher over the same catalogue."""
@@ -55,7 +55,7 @@ def col(n):
         ok = u.get('status') in ('accepted', 'provisionally accepted'); acc = u if ok else (u.get('accepted') or {})
         if not acc.get('id'): continue
         cl = classification(acc['id'])
-        if cl.get('kingdom') not in (KING, None): continue
+        if KING != 'Any' and cl.get('kingdom') not in (KING, None): continue      # Any: sea plants, algae and plankton of several kingdoms
         an = acc.get('name') or {}
         U.append({'ok': ok, 'id': u.get('id'), 'status': 'accepted' if ok else u.get('status'), 'name': nm.get('scientificName'), 'author': nm.get('authorship') or '', 'aid': acc['id'], 'acc': auto(an.get('scientificName')), 'aau': an.get('authorship') or '', 'cl': cl})
     best = [u for u in U if u['ok']] or U
@@ -76,7 +76,7 @@ def gbif_iucn(n, alt=None):
     for a in g.get('additionalStatus') or []:
         if a.get('datasetAlias') == 'IUCN' and (g.get('usage') or {}).get('rank') in ('SPECIES', 'SUBSPECIES'): r.update(iucn=a.get('status'), iucn_code=a.get('statusCode'), iucn_taxon=n)
     for q in [n] + ([alt] if alt and alt != n else []):      # the older GBIF number, used for common names and BOLD records
-        j = must('https://api.gbif.org/v1/species/match?' + urllib.parse.urlencode({'name': q, 'kingdom': KING, 'strict': 'false'})) or {}
+        j = must('https://api.gbif.org/v1/species/match?' + urllib.parse.urlencode({'name': q, **({} if KING == 'Any' else {'kingdom': KING}), 'strict': 'false'})) or {}
         if j.get('usageKey') and j.get('rank') in ('SPECIES', 'SUBSPECIES'):
             k = j.get('acceptedUsageKey') or j['usageKey']; r.update(gbif_key=k, gbif_name=j.get('species') or j.get('canonicalName'))
             if not r.get('iucn'):
