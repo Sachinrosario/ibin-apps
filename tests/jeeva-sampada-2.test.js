@@ -8,7 +8,7 @@ const file = f => fs.existsSync(f) && !fs.statSync(f).isDirectory();
 const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u.endsWith('/')) u += 'index.html'; const f = u.startsWith('/app/sasya/') ? R + 'sasya-sampada-2/web/' + u.slice(11) : R + APP + '/web/' + u.slice(5);
   if (!file(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': M[path.extname(f).toLowerCase()] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(0);
 const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c ? 'PASS' : 'FAIL'}  ${n}${x !== undefined && x !== '' ? '  (' + String(x).slice(0, 400) + ')' : ''}`); if (!c) failed++; };
-const onDisk = u => { const m = decodeURIComponent(u.split('?')[0].split('#')[0]).match(/\/ibin-apps\/([^/]+)\/(.*)$/); return m && file(R + m[1] + '/web/' + m[2]); };
+const onDisk = u => { const d = decodeURIComponent(u.split('?')[0].split('#')[0]), m = d.match(/\/ibin-apps\/([^/]+)\/(.*)$/) || (d.match(/localhost:\d+\/app\/(.*)$/) ? [0, APP, d.match(/localhost:\d+\/app\/(.*)$/)[1]] : null); return m && file(R + m[1] + '/web/' + m[2]); };   // Version 1's copy, or this copy when it holds the files (offline zip)
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext(MODE === 'phone' ? { ...devices['iPhone 13 landscape'], isMobile: true, hasTouch: true } : { viewport: { width: 1366, height: 768 } });
   await ctx.addInitScript(() => { window.OPENED = []; window.open = u => { window.OPENED.push(String(u)); return null; }; });
@@ -57,7 +57,7 @@ insects:`for(const g of ['pred','para']){showToolbar(g);for(const r of ID[G[g].t
 marine:`for(const r of MD.species_master.r){cur=r[0];['Salient Features','Major Publications','Image','References','List of Indian Experts'].forEach(k=>files(cur,k).forEach(f=>window.open(f)));if(HTML.has(cur)){const f=file('icons/'+HTML.get(cur)[2]+'/'+HTML.get(cur)[1]);if(f)window.open(f)}}`,
 labanimal:`LD.ref.r.forEach(r=>{cur=r[0];ACT.html()});LD.images.r.forEach(x=>window.open('Images/'+encodeURIComponent(IMGS[strip(x[1]).toLowerCase()]||strip(x[1]))))`};
       for (const [d, js] of Object.entries(E)) { await go(d + '/index.html'); const o = await p.evaluate(js => { OPENED.length = 0; (0, eval)(js); return OPENED.map(u => new URL(u, location.href).href); }, js); const u = [...new Set(o)], miss = u.filter(x => !onDisk(x)); ok(`${d}: every page, document and picture of every species exists`, u.length > 100 && !miss.length, u.length + ' files; missing ' + miss.length + ' ' + miss.slice(0, 3).join(' ')); } }
-    const uo = [...new Set(allOpened)]; if (!LIVE) { const miss = uo.filter(u => /ibin-apps/.test(u) && !onDisk(u)); ok('every web page and document the buttons opened exists', uo.length > 5 && !miss.length, uo.length + ' ' + miss.slice(0, 4).join(' ')); }
+    const uo = [...new Set(allOpened)]; if (!LIVE) { const miss = uo.filter(u => /ibin-apps|\/app\//.test(u) && !onDisk(u)); ok('every web page and document the buttons opened exists', uo.length > 5 && !miss.length, uo.length + ' ' + miss.slice(0, 4).join(' ')); }
   } catch (e) { ok('the test ran to the end', false, e.message); }
   if (LIVE) await require('./retry-busy.js')(bad);
   ok('no file is missing', !bad.length, [...new Set(bad)].slice(0, 5).join(' ')); ok('no script errors', !errors.length, [...new Set(errors)].slice(0, 4).join(' | '));
