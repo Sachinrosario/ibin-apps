@@ -1,0 +1,6 @@
+{
+  "version": "2.0.0",
+  "title": "Pathanga Bharathi – Version 2 – Updated names (2.0.0)",
+  "fileBase": "PathangaBharathi2",
+  "test": "tests/pathanga-bharathi.test.js"
+}
