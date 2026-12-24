@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "owner": "Sachinrosario",
   "releasesRepo": "ibin-apps",
   "apps": [
@@ -1586,16 +1586,16 @@
           "key": "v2",
           "label": "Version 2 – Updated names",
           "versionName": "Version 2 – Updated names",
-          "version": "2.0.2",
-          "released": "2026-11-12",
+          "version": "2.1.0",
+          "released": "2026-12-25",
           "published": true,
-          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (13,375 of 30,959 changed), current families, IUCN Red List status now, and GenBank / BOLD DNA records for every species.",
+          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (13,375 of 30,959 changed), current families, IUCN Red List status now, synonyms and common names in use today, and GenBank (rbcL, matK, ITS, trnH-psbA) / BOLD DNA barcode records.",
           "facts": [
             "Catalogue of Life names",
             "49 families renamed",
             "IUCN status now",
-            "GenBank COI barcodes",
-            "BOLD links",
+            "Synonyms and common names now",
+            "Plant DNA barcodes and BOLD",
             "Same screens as 2005"
           ],
           "web": "https://sachinrosario.github.io/ibin-apps/sasya-bharathi-2/",
@@ -1604,40 +1604,45 @@
             {
               "os": "windows",
               "kind": "Installer",
-              "file": "SasyaBharathi2_2.0.2_Setup.exe",
-              "size": "6 MB",
+              "file": "SasyaBharathi2_2.1.0_Setup.exe",
+              "size": "7.1 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password. Plant records and pictures are fetched online."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "SasyaBharathi2.exe",
-              "size": "23 MB",
+              "size": "32 MB",
               "note": "Runs straight from a folder or pen drive. Plant records and pictures are fetched online."
             },
             {
               "os": "mac",
               "kind": "App",
-              "file": "SasyaBharathi2_2.0.2_universal.dmg",
-              "size": "12 MB",
+              "file": "SasyaBharathi2_2.1.0_universal.dmg",
+              "size": "16 MB",
               "note": "Intel and Apple-silicon Macs. Plant records and pictures are fetched online."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
-              "file": "SasyaBharathi2_2.0.2_amd64.deb",
-              "size": "6 MB",
+              "file": "SasyaBharathi2_2.1.0_amd64.deb",
+              "size": "7.8 MB",
               "note": "Ubuntu 22.04 or newer. Plant records and pictures are fetched online."
             },
             {
               "os": "any",
               "kind": "Offline folder",
-              "file": "SasyaBharathi2_2.0.2_offline.zip",
-              "size": "182 MB",
+              "file": "SasyaBharathi2_2.1.0_offline.zip",
+              "size": "176 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
           "changes": [
+            {
+              "version": "2.1.0",
+              "date": "2026-12-25",
+              "text": "Synonyms and common names in use today added to their tabs; plant DNA barcodes (rbcL, matK, ITS, trnH-psbA) and BOLD records rechecked."
+            },
             {
               "version": "2.0.2",
               "date": "2026-11-12",
@@ -1886,7 +1891,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The original program rebuilt screen for screen. Choose a genus and a name of the coffee family (Rubiaceae) and see which of 20 floras of India accept it, treat it as a synonym or give it as a basionym; move between valid names, synonyms and basionyms with the history tree; open the publication, herbarium pictures, scanned flora pages and the distribution table. Names can be corrected and saved, as in the original.",
           "facts": [
             "464 names",
@@ -1902,35 +1907,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "CyberTaxonomy_1.0.0_Setup.exe",
-              "size": "",
+              "size": "4.1 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "CyberTaxonomy.exe",
-              "size": "",
+              "size": "8.2 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "CyberTaxonomy_1.0.0_universal.dmg",
-              "size": "",
+              "size": "7.5 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "CyberTaxonomy_1.0.0_amd64.deb",
-              "size": "",
+              "size": "3.8 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "CyberTaxonomy_1.0.0_offline.zip",
-              "size": "",
+              "size": "2.1 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
@@ -2235,7 +2240,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The Version 1 screens and flow, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. The Taxonomic Hierarchy screen adds the family now, the IUCN Red List status and the DNA records in GenBank (COI, 16S, EF-1a, wingless) and BOLD; the Synonym and Common Names screens add the names in use now, and host plants carry their current names. 13 entries whose species name could not be traced today are left as the original program has them.",
           "facts": [
             "305 butterfly species",
@@ -2251,35 +2256,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "SahyadriPathanga2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "5.9 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "SahyadriPathanga2.exe",
-              "size": "",
+              "size": "14 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "SahyadriPathanga2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "11 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "SahyadriPathanga2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "5.7 MB",
               "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "SahyadriPathanga2_2.0.0_offline.zip",
-              "size": "",
+              "size": "32 MB",
               "note": "Any computer. Extract, then double-click Open Kit.html."
             }
           ],
