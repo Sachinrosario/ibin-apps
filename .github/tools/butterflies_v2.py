@@ -21,6 +21,7 @@ LAB = {'LEAST_CONCERN': 'Least Concern (LC)', 'NEAR_THREATENED': 'Near Threatene
        'NOT_EVALUATED': 'Not Evaluated (NE)', 'DATA_DEFICIENT': 'Data Deficient (DD)', 'EXTINCT': 'Extinct (EX)', 'EXTINCT_IN_THE_WILD': 'Extinct in the Wild (EW)'}
 species = lambda n: len((n or '').split()) >= 2
 def current(x, k):      # (current name or '' when unchanged, author, status, known at species level?)
+    if x.get('col_match') == 'ambiguous': return '', '', 'the name of several species', False
     if x.get('col_match') in ('higherrank', 'none', 'error') and not species(x.get('accepted') or x.get('col_name')): return '', '', 'not found (only the genus)', False
     a = norm(x.get('accepted') or (x.get('col_name') if x.get('col_status') == 'accepted' else '') or '')
     if not species(a): return '', '', x.get('col_status') or 'not found', False
@@ -80,7 +81,7 @@ function nowCard(D) {
   if (D.kind === 'F') { const f = NOWF.get(String(D.key).toLowerCase()); return `<b>Family in the program:</b> ${esc(String(D.key).toUpperCase())}<br><b>Family now (Catalogue of Life 2026):</b> ${f ? esc(f) : 'unchanged'}`; }
   if (D.kind === 'G') return `<b>Genus:</b> <i>${esc(D.key)}</i> &middot; the current names of its species are shown in brackets in the lists.`;
   const u = NOWN.get(+D.key), nm = D.row[2] + ' ' + D.row[3], x = D.ex; if (!u) return '';
-  let h = `<b>Name in the program:</b> <i>${esc(nm)}</i><br><b>Catalogue of Life (2026):</b> ` + (u[5] ? `<i>${esc(u[0] || nm)}</i> ${esc(u[1])} [${esc(u[0] ? (u[2] === 'accepted' ? 'accepted' : u[2] + ' of the name above') : u[2])}]` : 'this spelling is not known there at species level');
+  let h = `<b>Name in the program:</b> <i>${esc(nm)}</i><br><b>Catalogue of Life (2026):</b> ` + (u[5] ? `<i>${esc(u[0] || nm)}</i> ${esc(u[1])} [${esc(u[0] ? (u[2] === 'accepted' ? 'accepted' : 'the program\'s name is a ' + u[2]) : u[2])}]` : (/several/.test(u[2]) ? 'this name has been given to several species, so the author is needed to say which one is meant' : 'this spelling is not known there at species level'));
   if (u[3]) h += `<br><b>Family now:</b> ${esc(u[3])}`;
   h += `<br><b>IUCN Red List now:</b> ${esc(u[4] || 'not assessed / not found')}`;
   if (x) { const g = t => 'https://www.ncbi.nlm.nih.gov/nuccore/?term=' + encodeURIComponent('"' + x.nn + '"[Organism]' + (t ? ' AND ' + t : ''));
@@ -117,12 +118,15 @@ else:
     R("img.src = REMOTE + d + encodeURIComponent(file)", "img.src = REMOTE + (dir || 'img/photos/') + encodeURIComponent(file)")
     R("// ---------- list boxes and the four-list panel ----------", COMMON + "\n// ---------- list boxes and the four-list panel ----------")
     R("""style="top:${i * RH}px">${esc(items[i])}</div>`;""", """style="top:${i * RH}px">${esc(LABEL(items[i]))}</div>`;""")
-    R("loadJs('data/maps.js')]).then(initData)", "loadJs('data/maps.js'), loadJs('data/updates.js')]).then(() => { initData(); initUpdates(); })")
+    R("loadJs('data/maps.js')]).then(initData)", "loadJs('data/maps.js')]).then(() => loadJs('data/updates.js')).then(() => { initData(); initUpdates(); })")
     R("D.hp = SB.hp[key] || []; }", "D.hp = SB.hp[key] || []; await loadExtra(D); }")
     R("in ${esc(CTX)}`;", "${NOWC.has(D.name.toLowerCase()) || NOWF.has(D.name.toLowerCase()) ? ' (' + esc(NOWC.get(D.name.toLowerCase()) || NOWF.get(D.name.toLowerCase())) + ')' : ''} in ${esc(CTX)}`;")
     R("}, esc(v)), 358, 240 + 31 * i, 233, 24)); });\n}", "}, esc(v)), 358, 240 + 31 * i, 233, 24)); });\n  B.append(v2box(120, 470, 784, 150, nowCard(D)));\n}")
     R("bar(B, list.length ? list[i][2] : D.name, 2);", "bar(B, LABEL(list.length ? list[i][2] : D.name), 2);")
     R("  t.innerHTML = h;\n}\nfunction tabCm", "  t.innerHTML = h;\n  B.append(v2box(18, 386, 530, 300, synNow(D)));\n}\nfunction tabCm")
     R("No common names</td></tr>');\n}", "No common names</td></tr>');\n  if (D.kind === 'S') B.append(v2box(10, 10, 326, 670, cmNow(D)));\n}")
+R("</style>", "/* Version 2: names with the current name in brackets are longer, so the lists can also be moved sideways */\n.lb{overflow-x:auto!important}.lb .row{right:auto;min-width:100%;box-sizing:border-box;overflow:visible}\n</style>", s.count("</style>")) if s.count("</style>") == 1 else None
+if s.count("Version 2: names with the current name") == 0:
+    i = s.index("</style>"); s = s[:i] + "/* Version 2: names with the current name in brackets are longer, so the lists can also be moved sideways */\n.lb{overflow-x:auto!important}.lb .row{right:auto;min-width:100%;box-sizing:border-box;overflow:visible}\n" + s[i:]
 R("a.map(x => `<option>${esc(x)}</option>`)", "a.map(x => `<option value=\"${esc(x)}\">${esc(LABEL(x))}</option>`)")
 open(B + '/index.html', 'w', encoding='utf-8').write(s)
