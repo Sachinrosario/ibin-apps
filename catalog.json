@@ -1962,7 +1962,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The Version 1 screens of all eleven databases, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. Open a species and press Names today for its current name, family, IUCN Red List status, synonyms, common names, and DNA records in GenBank and BOLD. Plant Resources opens Sasya Sampada Version 2. Pictures, films and web pages are fetched online, so the installers are small. Domestic breeds, silkworm breeds and the 37,700 microbial strains are shown as in Version 1.",
           "facts": [
             "Same original screens",
@@ -1979,35 +1979,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "JeevaSampada2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "16 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "JeevaSampada2.exe",
-              "size": "",
+              "size": "61 MB",
               "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "JeevaSampada2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "33 MB",
               "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "JeevaSampada2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "16 MB",
               "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "JeevaSampada2_2.0.0_offline.zip",
-              "size": "",
+              "size": "1068 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
