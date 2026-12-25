@@ -22,7 +22,7 @@ const D = JSON.parse(fs.readFileSync(path.join(WEB, 'data.js'), 'utf8').replace(
   const pdfOk = () => p.waitForFunction(() => { const c = document.querySelector('#pdfbody canvas.pg'); return c && c.width > 100; }, null, { timeout: 45000 }).then(() => true, () => false);
   try {
     await p.goto(LIVE ? `https://sachinrosario.github.io/ibin-apps/${APP}/?t=${Date.now()}` : `http://localhost:${srv.address().port}/`); await p.waitForFunction(() => typeof READY !== 'undefined', null, { timeout: 60000 });
-    ok('credit lines and version', /Ganeshaiah.*Updated in 2026 by Dr\. Sachin A\. Rosario.*Version 1/.test(await txt('#credit'))); ok('the page fits the screen', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    const V2 = /-2$/.test(APP); ok('credit lines and version', new RegExp('Ganeshaiah.*Updated in 2026 by Dr\\. Sachin A\\. Rosario.*Version ' + (V2 ? 2 : 1)).test(await txt('#credit'))); ok('the page fits the screen', await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     ok('opening window: title, logos and banner', /Indigenous Technical Knowledge of NE India/.test(await txt('#frmsplash')) && await p.evaluate(() => [...document.querySelectorAll('#frmsplash img')].filter(i => i.naturalWidth > 0).length) >= 5);
     // the four PDFs of the opening window
     for (const [b, n] of [['Command5', 'About Us'], ['Command2', 'Credits'], ['Command4', 'Introduction'], ['Command3', 'Data Profile']]) { await tap('#frmsplash_' + b); ok(n + ' opens its PDF', await pdfOk()); await tap('#pdfback'); }
@@ -110,6 +110,16 @@ const D = JSON.parse(fs.readFileSync(path.join(WEB, 'data.js'), 'utf8').replace(
     ok('every plant, every consumption / therapeutic button: the right rows', good === n, `${good}/${n} ${bads.slice(0, 3).join(', ')}`); ok('every plant: taxonomy, distribution, uses, economics, additional information, references', txg === tx, `${txg}/${tx}`);
     const ecoSp = Object.keys(D.pla).find(k => D.pla[k].eco && D.pla[k].eco[0].length); if (ecoSp) { await p.evaluate(sp => { product = sp; search = 'wildp'; panel('picwild'); }, ecoSp); await tap('#MDIForm1_Command18'); ok('Economics shows its text (empty in the original)', (await val('#frmeco_Text1')).trim().length > 0); }
     const pe = Object.entries(D.psrc).find(([, v]) => v[1]); await p.evaluate(id => { search = 'wildp'; showSource([id]); }, pe[0]); await tap('#frmsource_List1 .row'); ok('a plant reference opens its PDF', await pdfOk()); await tap('#pdfback');
+    if (V2) { // the names of 2026
+      const NOW = JSON.parse(fs.readFileSync(path.join(WEB, 'now', 'names.js'), 'utf8').replace(/^window\.NOW2026=/, '').replace(/;\s*$/, ''));
+      const ch = Object.keys(D.ins).find(k => k.split(' ').length === 2 && NOW[k] && NOW[k][0] && NOW[k][2] !== 'possible' && Object.values(D.il.edi).flat().includes(k));
+      await menu('mnuinsects', 'mnua'); const g = Object.keys(D.il.edi).find(g => D.il.edi[g].includes(ch)); await combo('frmscientificnames1_cbogenus', g); await combo('frmscientificnames1_cbospecies', ch);
+      await p.waitForTimeout(300); ok('a changed name: the name of 2026 in brackets in the box', (await txt('#frmscientificnames1 .nowtag')) === '(' + NOW[ch][0] + ')', ch + ' -> ' + NOW[ch][0]);
+      await tap('#frmscientificnames1_Command2'); await p.waitForTimeout(300); ok('and in the status line', await p.evaluate(() => document.getElementById('status').dataset.now || '') === NOW[ch][0]);
+      await tap('#nowbtn'); ok('Names today: the card', /Catalogue of Life \(2026\)/.test(await txt('#nowcard'))); await p.waitForFunction(() => !/Loading/.test(document.querySelector('#nowcard').textContent), null, { timeout: 15000 }).catch(() => {});
+      ok('Names today: IUCN, synonyms or DNA', /IUCN|Synonyms|DNA|GenBank/.test(await txt('#nowcard'))); await tap('#nowcard .x');
+      ok('every name of the program was looked up', Object.keys(NOW).length >= 290, Object.keys(NOW).length);
+    }
     // windows: close button, menu switching closes the old windows
     await p.evaluate(() => panel('picwild')); await tap('#MDIForm1_Command22'); await tap('#frmdist_close'); ok('the close button of a window', !(await cnt('#frmdist')));
     await tap('#MDIForm1_Command22'); await menu('mnuhealth'); ok('a menu closes the open windows and panels', !(await cnt('#frmdist')) && !(await vis('#picwild')) && await vis('#frmscientificnames'));

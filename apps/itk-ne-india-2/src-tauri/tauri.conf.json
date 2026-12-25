@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ITK of North East India 2",
+  "mainBinaryName": "itk-ne-india-2",
+  "version": "2.0.0",
+  "identifier": "in.ibinapps.itknortheastindia2",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "ITK of North East India 2",
+        "width": 1100,
+        "height": 840,
+        "minWidth": 380,
+        "minHeight": 560,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "IBIN Apps",
+    "copyright": "ITK of North East India 2 (c) K.N. Ganeshaiah, University of Agricultural Sciences, Bangalore. Rebuild 2026.",
+    "category": "Education",
+    "shortDescription": "ITK of North East India with the names of 2026",
+    "longDescription": "Version 2: ITK of North East India with its insects and plants under their names of 2026 (Catalogue of Life) in brackets, and a Names today card with IUCN status, synonyms, common names and DNA records.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

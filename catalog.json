@@ -3051,6 +3051,70 @@
       "category": "Bioresource databases",
       "editions": [
         {
+          "id": "itk-ne-india-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (19 of 301 changed), current families, IUCN Red List status, synonyms, common names and DNA barcodes for its insects and plants. Foods, uses and references stay as in the original.",
+          "facts": [
+            "Catalogue of Life names",
+            "IUCN status now",
+            "Synonyms now",
+            "Common names now",
+            "DNA barcodes",
+            "Same screens as the original"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/itk-ne-india-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "ITKNorthEastIndia2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Reference PDFs are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "ITKNorthEastIndia2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Reference PDFs are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "ITKNorthEastIndia2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Reference PDFs are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "ITKNorthEastIndia2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Reference PDFs are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "ITKNorthEastIndia2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Current names in brackets and the Names today card (IUCN status, synonyms, common names, DNA records) on the Version 1 screens."
+            }
+          ]
+        },
+        {
           "id": "itk-ne-india",
           "key": "v1",
           "label": "Version 1 – Original",

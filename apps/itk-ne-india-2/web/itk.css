@@ -1,0 +1,40 @@
+/* ITK of North East India: windows of the original program (Windows 2000 look) */
+#mdi{position:absolute;left:0;top:0;width:1024px;height:746px;background:#d4d0c8;z-index:1}
+#menubar{position:absolute;left:0;top:18px;width:1024px;height:20px;background:#d4d0c8;font:11px/20px Tahoma,"MS Sans Serif",Arial,sans-serif;white-space:nowrap}
+.mi{display:inline-block;padding:0 9px;height:20px;cursor:default}
+.mi.on,.mopt.on,.mopt:hover{background:#0a246a;color:#fff}
+.menu{position:absolute;z-index:9300;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:1px 1px 0 #000;padding:2px;font:11px/20px Tahoma,"MS Sans Serif",Arial,sans-serif;min-width:150px}
+.mopt{position:relative;height:20px;padding:0 24px 0 20px;white-space:nowrap;cursor:default}
+.mopt.sub:after{content:"";position:absolute;right:8px;top:6px;border:4px solid transparent;border-left-color:currentColor;border-right:0}
+#client{position:absolute;left:0;top:38px;width:1024px;height:683px;overflow:hidden;background:#d4d0c8}
+#area{position:absolute;top:0;bottom:0;right:0;overflow:hidden}
+#mosaic{position:absolute;left:0;top:0;width:1024px;height:576px}
+.panel{position:absolute;left:0;top:0;width:95px;height:683px;background:#e0e0e0;border-right:1px solid #808080;display:none}
+#statusbar{position:absolute;left:0;top:721px;width:1024px;height:25px;background:#fff;border-top:1px solid #808080;overflow:hidden}
+#status{position:absolute;left:0;top:2px;width:1353px;height:22px;text-align:center;color:#804000;font:bold 16px/22px "MS Sans Serif",Tahoma,Arial,sans-serif;white-space:nowrap}
+.child,.dlg{position:absolute;background:#d4d0c8;border:1px solid;border-color:#d4d0c8 #404040 #404040 #d4d0c8;box-shadow:inset 1px 1px 0 #fff,inset -1px -1px 0 #808080}
+.child>.cap,.dlg>.cap{left:3px;top:3px;width:auto;right:3px}
+.cbs{position:absolute;right:5px;top:5px;height:14px;display:flex;gap:2px}
+.cbs div{width:16px;height:14px;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;font:bold 10px/11px Marlett,Arial;text-align:center;color:#000;cursor:default}
+.body{position:absolute;left:3px;top:22px;right:3px;bottom:3px;overflow:hidden}
+.btn.dis{color:#808080;text-shadow:1px 1px 0 #fff;pointer-events:none}
+.tb{position:absolute;margin:0;resize:none;background:#fff;color:#000;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #404040;padding:1px 3px;outline:0;border-radius:0;overflow:auto;white-space:pre-wrap;-webkit-user-select:text;user-select:text;cursor:text}
+.tb.one{overflow:hidden;white-space:pre}
+.frame{position:absolute;border:2px groove #fff;border-color:#808080 #fff #fff #808080}
+.lst .row{cursor:default}
+.grid table{border-collapse:collapse;table-layout:fixed;background:#fff}
+.grid td{border:1px solid #c0c0c0;padding:1px 3px;vertical-align:top;white-space:pre-wrap;word-wrap:break-word;overflow:hidden;cursor:default}
+.grid tr.hd td{background:#d4d0c8;border-color:#808080;font-weight:bold;white-space:nowrap}
+.grid td.alt{background:#dfd0cc}
+.grid td.ref{color:#0000c0;text-decoration:underline}
+.grid tr.sel td{background:#0a246a;color:#fff}
+.vcombo{position:absolute}
+.vcombo input{position:absolute;left:0;top:0;width:100%;height:100%;margin:0;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #404040;background:#fff;padding:0 20px 0 4px;border-radius:0;outline:0;color:inherit;font:inherit}
+.vcombo i{position:absolute;right:2px;top:2px;bottom:2px;width:16px;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px 0 #808080}
+.vcombo i:after{content:"";position:absolute;left:3px;top:50%;margin-top:-2px;border:4px solid transparent;border-top-color:#000;border-bottom:0}
+#cdrop{position:absolute;background:#fff;border:1px solid #000;z-index:9200;overflow:auto}
+#cdrop .opt{height:auto;padding:0 4px}
+#pdfbody{position:absolute;left:0;top:44px;right:0;bottom:0;overflow:auto;background:#808080;-webkit-overflow-scrolling:touch}
+#pdfbody canvas{display:block;margin:8px auto;background:#fff;box-shadow:0 0 4px #000}
+#pdfinfo{position:absolute;left:240px;top:12px;font:bold 13px/18px Arial,sans-serif;white-space:nowrap}
+#credit{z-index:2}

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITK of North East India 2</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+<link rel="stylesheet" href="itk.css">
+</head>
+<body>
+<script>window.JS2 = {"inputs": ["frmscientificnames_cbogenus_in", "frmscientificnames1_cbospecies_in", "frmclassification_Text7"]};</script>
+<script src="now/now.js"></script>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script src="forms.js"></script>
+<script>
+// ITK of North East India (Indigenous Technical Knowledge) – every window is drawn from the original program's form files (forms.js);
+// what each button does follows the original program's code. Data: data.js, built from Food.mdb, Edible.mdb and Edible1.mdb.
+const VERSION = '2.0.0', APP = 'ITK of North East India', WEB = 'https://sachinrosario.github.io/ibin-apps/itk-ne-india/';
+const {stage, el, box, esc} = CL, D = ITK, FM = FORMS; FM.pdfview = {cap: '', kids: [], clientWidth: 907, clientHeight: 575};
+const FONT = {'MS Sans Serif': '"MS Sans Serif",Tahoma,Arial,sans-serif', 'Tahoma': 'Tahoma,Verdana,Arial,sans-serif', 'Times New Roman': '"Times New Roman",Times,"Liberation Serif",serif', 'Comic Sans MS': '"Comic Sans MS","Comic Neue","Chalkboard SE",cursive', 'Arial': 'Arial,Helvetica,sans-serif'};
+const fcss = f => f ? `font:${f[3] ? 'italic ' : ''}${f[2] >= 600 ? 'bold' : 'normal'} ${(f[1] * 4 / 3).toFixed(2)}px/1.2 ${FONT[f[0]] || FONT.Arial};` : 'font:11px/1.2 "MS Sans Serif",Tahoma,Arial,sans-serif;';
+const capt = s => (s || '').replace(/&&/g, '\0').replace(/&/g, '').replace(/\0/g, '&');
+const num = a => [...new Set(a)].sort((x, y) => (+x || 0) - (+y || 0));
+const lc = s => s.toLowerCase(), byName = (a, b) => lc(a) < lc(b) ? -1 : lc(a) > lc(b) ? 1 : 0;
+let Z = 10, search = '', product = '', MDI = null, area = null, credit = null;
+
+// ---------------------------------------------------------------- drawing a window from its form file
+function ctl(c, parent, map, form, cw) {
+  const L = c.left ?? 0, T = c.top ?? 0, W = c.width ?? 0, H = c.height ?? 0; let e;
+  switch (c.t) {
+    case 'CommandButton': e = el('div', box(cw && L + W > cw ? Math.max(0, cw - W - 4) : L, T, W, H) + fcss(c.font) + (c.bg ? `background:${c.bg};` : ''), parent, 'btn'); e.textContent = capt(c.cap); break;
+    case 'Label': e = el('div', box(L, T, W, H) + fcss(c.font) + `color:${c.fg || '#000'};text-align:${['left', 'right', 'center'][c.alignment || 0]};white-space:pre-wrap;overflow:hidden;` + (c.borderstyle ? 'border:1px solid #000;' : ''), parent, 'abs'); e.textContent = capt(c.cap); break;
+    case 'TextBox': e = el('textarea', box(L, T, cw ? Math.min(W, cw - L - 4) : W, H) + fcss(c.font) + (c.fg ? `color:${c.fg};` : ''), parent, 'tb' + (c.multiline ? '' : ' one')); e.readOnly = true; e.spellcheck = false; e.value = c.text || ''; if (!c.multiline) e.wrap = 'off'; break;
+    case 'ListBox': e = el('div', box(L, T, cw ? Math.min(W, cw - L - 4) : W, H) + fcss(c.font), parent, 'sunk lst'); break;
+    case 'MSHFlexGrid': e = el('div', box(L, T, W, H) + fcss(c.font), parent, 'sunk lst grid'); break;
+    case 'ComboBox': e = vcombo(parent, L, T, W, H, c); break;
+    case 'Frame': e = el('div', box(L, T, W, H) + fcss(c.font), parent, 'frame'); if (c.cap) { const g = el('div', `position:absolute;left:6px;top:-9px;padding:0 2px;background:#d4d0c8`, e); g.textContent = capt(c.cap); } break;
+    case 'PictureBox': case 'Image': e = el('div', box(L, T, W, H) + (c.bg && c.t === 'PictureBox' ? `background:${c.bg};` : ''), parent, 'abs'); if (c.pic) { const i = el('img', 'display:block', e); i.src = PICS[form + '_' + c.n]; i.draggable = false; } break;
+    case 'Line': { const x1 = c.x1, y1 = c.y1, dx = c.x2 - x1, dy = c.y2 - y1; e = el('div', `position:absolute;left:${x1}px;top:${y1}px;width:${Math.hypot(dx, dy) || 1}px;height:1px;background:${c.bc || '#000'};transform-origin:0 0;transform:rotate(${Math.atan2(dy, dx)}rad)`, parent); break; }
+    default: return;
+  }
+  e.id = form + '_' + c.n; if (c.t === 'ComboBox') e.querySelector('input').id = e.id + '_in'; map[c.n] = e; if (c.visible === 0) e.style.display = 'none'; if (c.enabled === 0) e.classList.add('dis'); if (c.tip) e.title = c.tip;
+  if (c.t === 'Frame') c.kids.forEach(k => ctl(k, e, map, form));
+}
+const PICS = {MDIForm1_MDIForm1: 'ui/mosaic.webp', frmsplash_frmsplash: 'ui/banner.webp', frmsplash_Picture5: 'ui/dbt.webp', frmsplash_Picture3: 'ui/ibin.webp', frmsplash_Picture2: 'ui/uas.webp'};
+const OPEN = {};
+// an MDI child window (or, with top, a window on the desktop); w and h are its outer size, as Me.Move gives it
+function form(name, o = {}) {
+  unload(name); const L = FM[name], W = o.w ?? L.clientWidth + 6, H = o.h ?? L.clientHeight + 25;
+  const win = el('div', box(o.x ?? 0, o.y ?? 0, W, H) + `z-index:${++Z}`, o.parent || area, 'child'); win.id = name;
+  const c = el('div', '', win, 'cap'); el('img', '', c).src = 'ui/form16.png'; c.append(o.cap ?? L.cap ?? ''); win.capEl = c;
+  const cb = el('div', '', win, 'cbs'); if (!L.borderstyle) { el('div', '', cb).textContent = '_'; el('div', '', cb).textContent = '□'; }
+  const x = el('div', '', cb); x.textContent = '×'; x.id = name + '_close'; x.addEventListener('click', e => { e.stopPropagation(); (o.onclose || (() => unload(name)))(); });
+  const b = el('div', L.bg ? `background:${L.bg}` : '', win, 'body'); const m = {win, body: b, setCap(t) { c.lastChild.textContent = t; }};
+  if (L.pic) { const i = el('img', 'position:absolute;left:0;top:0', b); i.src = PICS[name + '_' + name]; i.draggable = false; }
+  L.kids.forEach(k => ctl(k, b, m, name, W - 6));
+  win.addEventListener('pointerdown', () => { win.style.zIndex = ++Z; }, true);
+  OPEN[name] = m; return m;
+}
+function unload(name) { const m = OPEN[name]; if (m) { m.win.remove(); delete OPEN[name]; } closeDrop(); }
+const hide = name => { if (OPEN[name]) OPEN[name].win.style.display = 'none'; };
+const on = (m, n, fn) => m[n].addEventListener('click', e => { e.stopPropagation(); closeDrop(); fn(e); });
+const lines = a => a.length ? '\n' + a.join('\n') : '';
+function rows(e, list, fn) { e.innerHTML = list.map((t, i) => `<div class="row" data-i="${i}">${esc(t)}</div>`).join(''); e.onclick = ev => { const r = ev.target.closest('.row'); if (!r) return; e.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); r.classList.add('sel'); fn && fn(+r.dataset.i, list[+r.dataset.i]); }; }
+// a flex grid: cols = [[heading, width], ...]; each row = [source id, values...]; a click on a row (or on its "Click to View") shows its reference
+function grid(e, cols, data, refCol) {
+  const head = cols.some(c => c[0]);
+  let h = '<table style="width:' + cols.reduce((s, c) => s + c[1], 0) + 'px"><colgroup>' + cols.map(c => `<col style="width:${c[1]}px">`).join('') + '</colgroup>';
+  if (head) h += '<tr class="hd">' + cols.map(c => `<td>${esc(c[0])}</td>`).join('') + '</tr>';
+  data.forEach((r, i) => { h += `<tr data-i="${i}">` + cols.map((c, k) => k === refCol ? '<td class="ref">Click to View</td>' : `<td${k % 2 === 0 && k ? ' class="alt"' : ''}>${esc(r[c[2]] ?? '')}</td>`).join('') + '</tr>'; });
+  e.innerHTML = h + '</table>';
+  e.onclick = ev => { const t = ev.target.closest('tr[data-i]'); if (!t) return; if (refCol != null && !ev.target.classList.contains('ref')) return; e.querySelectorAll('tr.sel').forEach(x => x.classList.remove('sel')); t.classList.add('sel'); showSource([data[+t.dataset.i][0]]); };
+}
+
+// ---------------------------------------------------------------- combo box (style 0: names can be typed)
+let dropOf = null; function closeDrop() { document.getElementById('cdrop')?.remove(); dropOf = null; }
+document.addEventListener('pointerdown', e => { if (dropOf && !e.target.closest('#cdrop') && !dropOf.e.contains(e.target)) closeDrop(); if (!e.target.closest('.menu,#menubar')) closeMenu(); });
+function vcombo(p, x, y, w, h, c) {
+  const e = el('div', box(x, y, w, h) + fcss(c.font) + `color:${c.fg || '#000'}`, p, 'vcombo'), i = el('input', '', e); el('i', '', e); i.autocomplete = 'off'; i.spellcheck = false; e.items = []; e.onpick = () => {};
+  Object.defineProperty(e, 'text', {get: () => i.value, set: v => { i.value = v; }});
+  const sh = () => getComputedStyle(e).fontSize;
+  function open(f) { closeDrop(); const q = f ? lc(i.value.trim()) : '', l = q ? e.items.filter(n => lc(n).startsWith(q)) : e.items; if (!l.length) return; dropOf = {e};
+    const r = e.getBoundingClientRect(), s = stage.getBoundingClientRect(), k = s.width / 1024, rh = matchMedia('(pointer:coarse)').matches ? 30 : 22, d = el('div', box((r.left - s.left) / k, (r.bottom - s.top) / k, w, Math.min(l.length, 8) * rh + 2) + `font-size:${sh()};font-family:${getComputedStyle(e).fontFamily};line-height:${rh}px`, stage); d.id = 'cdrop';
+    d.innerHTML = l.map(n => `<div class="opt${n === i.value ? ' sel' : ''}">${esc(n)}</div>`).join(''); const on = d.querySelector('.sel'); if (on) d.scrollTop = on.offsetTop;
+    d.addEventListener('click', ev => { const t = ev.target.closest('.opt'); if (!t) return; closeDrop(); i.value = t.textContent; e.onpick(i.value); }); }
+  // on touch screens a tap anywhere on the box opens the list (phones send a tap near the arrow to the text field)
+  e.addEventListener('click', ev => { if (ev.target === i && !matchMedia('(pointer:coarse)').matches) return; dropOf && dropOf.e === e ? (ev.target !== i && closeDrop()) : open(false); });
+  i.addEventListener('input', () => open(true)); i.addEventListener('focus', () => i.select());
+  i.addEventListener('keydown', ev => { if (ev.key === 'Enter') { const f = document.querySelectorAll('#cdrop .opt'); closeDrop(); if (f.length === 1) { i.value = f[0].textContent; e.onpick(i.value); } else { const m = e.items.find(n => lc(n) === lc(i.value.trim())); if (m) { i.value = m; e.onpick(m); } } } else if (ev.key === 'Escape') closeDrop(); });
+  i.addEventListener('blur', () => setTimeout(() => { if (dropOf) return; const m = e.items.find(n => lc(n) === lc(i.value.trim())); if (m && m !== i.value) { i.value = m; e.onpick(m); } }, 150));
+  return e;
+}
+// a message box
+function msg(t, title = APP) { const s = el('div', 'z-index:9400', stage, 'shade'), w = Math.min(520, Math.max(220, t.length * 7 + 60)), n = Math.ceil(t.length * 7 / (w - 40)), h = 92 + n * 17, m = el('div', box(512 - w / 2, 384 - h / 2, w, h), stage, 'msg'); m.id = 'msg';
+  const c = el('div', 'padding-left:4px', m, 'cap'); c.textContent = title; const tx = el('div', box(16, 34, w - 32, n * 17) + 'font:13px/17px Tahoma,Arial,sans-serif;text-align:center', m, 'abs'); tx.textContent = t; tx.id = 'msgtext';
+  const b = el('div', box(w / 2 - 38, h - 38, 76, 25), m, 'btn'); b.textContent = 'OK'; b.id = 'msgok'; b.style.font = '12px Tahoma,Arial,sans-serif'; b.addEventListener('click', () => { s.remove(); m.remove(); }); }
+function quit() { try { window.close(); } catch (e) {} setTimeout(() => { document.body.innerHTML = `<div style="position:fixed;inset:0;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:20px Arial"><div>${esc(APP)} is closed.</div><button style="font:16px Arial;padding:8px 18px" onclick="location.reload()">Open again</button></div>`; }, 300); }
+
+// ---------------------------------------------------------------- the opening window
+function splash() {
+  MDI?.remove(); MDI = null; Object.keys(OPEN).forEach(unload); stage.style.background = '#3a6ea5';
+  const m = form('frmsplash', {parent: stage, x: 55, y: 70, cap: '', onclose: quit});
+  on(m, 'Command5', () => pdf('source/About Us.pdf', 'About Us')); on(m, 'Command2', () => pdf('source/Credits.pdf', 'Credits'));
+  on(m, 'Command4', () => pdf('source/INTRODUCTION.pdf', 'Introduction')); on(m, 'Command3', () => pdf('source/Data.pdf', 'Data Profile'));
+  on(m, 'Command6', quit); on(m, 'Command1', () => { unload('frmsplash'); main(); });
+  credit.style.display = '';
+}
+
+// ---------------------------------------------------------------- the main window: menus, side panels, status bar
+const FOODS = Object.keys(D.food).sort(byName);
+const PANELS = ['picedi2', 'picthe1', 'picedi', 'pictra', 'picedi1', 'picwild', 'Picthe'];
+let P = {};
+function main() {
+  const L = FM.MDIForm1; MDI = el('div', '', stage); MDI.id = 'mdi';
+  const c = el('div', 'left:0;top:0;width:1024px', MDI, 'cap'); el('img', '', c).src = 'ui/icon16.png'; c.append(L.cap);
+  const cb = el('div', 'top:2px;right:2px', MDI, 'cbs'); el('div', '', cb).textContent = '_'; el('div', '', cb).textContent = '❐'; const x = el('div', '', cb); x.textContent = '×'; x.id = 'mdiclose'; x.addEventListener('click', splash);
+  const mb = el('div', '', MDI); mb.id = 'menubar';
+  L.menus.filter(t => t.vis).forEach(t => { const it = el('span', '', mb, 'mi'); it.textContent = capt(t.cap).trim(); it.id = 'm_' + t.n;
+    it.addEventListener('click', e => { e.stopPropagation(); const was = it.classList.contains('on'); closeMenu(); if (!t.kids.length) return MENU[t.n](); if (!was) { it.classList.add('on'); menu(t.kids, it.offsetLeft, 38, 0); } }); });
+  const cl = el('div', '', MDI); cl.id = 'client';
+  P = {}; L.kids.filter(k => PANELS.includes(k.n)).forEach(k => { const p = el('div', '', cl, 'panel'); p.id = k.n; const m = {}; k.kids.forEach(b => ctl(b, p, m, 'MDIForm1')); P[k.n] = {e: p, m}; });
+  area = el('div', '', cl); area.id = 'area'; el('img', '', area).src = 'ui/mosaic.webp'; area.firstChild.id = 'mosaic'; area.firstChild.draggable = false;
+  const sb = el('div', '', MDI); sb.id = 'statusbar'; el('div', '', sb).id = 'status';
+  wirePanels(); panel(null); status('');
+}
+let curMenu = [];
+function closeMenu() { curMenu.forEach(m => m.remove()); curMenu = []; document.querySelectorAll('.mi.on').forEach(x => x.classList.remove('on')); }
+function menu(items, x, y, depth) {
+  curMenu.splice(depth).forEach(m => m.remove()); const m = el('div', `left:${x}px;top:${y}px;overflow:visible`, stage, 'menu lst'); curMenu[depth] = m;
+  items.filter(t => t.vis).forEach(t => { const o = el('div', '', m, 'mopt' + (t.kids.length ? ' sub' : '')); o.textContent = capt(t.cap).trim(); o.id = 'm_' + t.n;
+    const sub = () => { m.querySelectorAll('.mopt.on').forEach(q => q.classList.remove('on')); o.classList.add('on'); menu(t.kids, x + m.offsetWidth - 4, y + o.offsetTop, depth + 1); };
+    if (t.kids.length) { o.addEventListener('mouseenter', sub); o.addEventListener('click', e => { e.stopPropagation(); sub(); }); }
+    else { o.addEventListener('mouseenter', () => { curMenu.splice(depth + 1).forEach(q => q.remove()); m.querySelectorAll('.mopt.on').forEach(q => q.classList.remove('on')); }); o.addEventListener('click', e => { e.stopPropagation(); closeMenu(); MENU[t.n](); }); } });
+}
+const status = t => { document.getElementById('status').textContent = t; };
+function panel(n) { PANELS.forEach(k => { P[k].e.style.display = k === n ? 'block' : 'none'; }); area.style.left = n ? '95px' : '0'; }
+const shown = () => PANELS.find(k => P[k].e.style.display === 'block');
+// the forms the original unloads before opening another ("Call un")
+const UN = ['frmadd', 'frmbeh', 'frmby', 'frmclassification', 'frmdetails', 'frmdist', 'frmeco', 'frmecoc', 'frmflower1', 'frmlife', 'frmmicro', 'frmnut', 'frmother', 'frmsource', 'frmstudy', 'frmscientificnames', 'frmscientificnames1', 'pdfview'];
+const un = () => UN.forEach(unload);
+const close1 = () => { panel(null); ['frmmoduledi', 'frmmoduledi1', 'frmmodulethe'].forEach(unload); };
+function sett(s) { search = s; panel(null); status(''); un(); close1(); names(); }
+const MENU = {mnuprod: () => sett('Product'), mnuplants: () => sett('Plant'), mnumeat: () => sett('Meat or Fish'), mnumilk: () => sett('Milk'), mnualcohol: () => sett('Alcoholic Beverages'), mnustarters: () => sett('Starter'),
+  mnuwild: () => sett('wildp'), mnuhealth: () => sett('healthp'), mnua: () => { search = 'EDI'; un(); close1(); insects(); }, mnus: () => { search = 'THE'; un(); close1(); insects(); }};
+const plants = () => search === 'wildp' || search === 'healthp', bugs = () => search === 'EDI' || search === 'THE';
+const SP = () => plants() ? D.pla[product] || {} : D.ins[product] || {};
+
+// ---------------------------------------------------------------- choosing a food product or a plant
+function names() {
+  const m = form('frmscientificnames', {onclose: () => { unload('frmscientificnames'); status(''); panel(null); }});
+  if (plants()) { m.Label1.textContent = 'Select Species'; m.Label3.textContent = search === 'healthp' ? 'Search by Species Name : Plants used in Traditional Healthcare' : 'Search by Species Name : Wild Edibles(Plants/Fungi)'; m.cbogenus.items = search === 'healthp' ? D.pl.health : D.pl.wild; }
+  else { m.Label3.textContent = 'Search by Product Name'; m.Label1.textContent = 'Select Product'; m.cbogenus.items = search === 'Product' ? FOODS : FOODS.filter(n => D.food[n].b === search); }
+  on(m, 'Command1', () => { unload('frmscientificnames'); status(''); panel(null); });
+  on(m, 'Command2', () => {
+    const t = m.cbogenus.text.trim(), hit = m.cbogenus.items.find(n => lc(n) === lc(t));
+    if (!t || !hit) return msg('Select from the list', 'Error');
+    m.cbogenus.text = hit; product = hit;
+    if (plants()) { status(product + (search === 'healthp' ? '(Plants used in Traditional Healthcare)' : '(Wild Edible Plants)')); hide('frmscientificnames'); module(); }
+    else { status(product + ' (' + search + ')'); panel('Picthe'); P.Picthe.m.Command82.classList.toggle('dis', D.food[product].b !== 'Alcoholic Beverages'); hide('frmscientificnames'); }
+  });
+}
+// choosing an insect: genus, then species
+function insects() {
+  const m = form('frmscientificnames1', {cap: search === 'EDI' ? 'Search by Scientific Names of EDIBLE INSECTS' : 'Search by Scientific Names of THERAPEUTIC INSECTS'}), G = D.il[search === 'EDI' ? 'edi' : 'the'];
+  m.Label3.style.display = 'none'; m.cbogenus.items = Object.keys(G);
+  m.cbogenus.onpick = g => { m.cbospecies.items = G[g] || []; m.cbospecies.text = ''; };
+  on(m, 'Command1', () => { status(''); unload('frmscientificnames1'); });
+  on(m, 'Command2', () => {
+    const t = m.cbospecies.text.trim(), hit = m.cbospecies.items.find(n => lc(n) === lc(t));
+    if (!t || !hit) return msg('Select Species from the list', 'DATABASE ON INSECTS OF INDIA');
+    m.cbospecies.text = hit; product = hit; status(product + (search === 'EDI' ? ' (EDIBLE INSECTS)' : ' (THERAPEUTIC INSECTS)')); hide('frmscientificnames1'); module();
+  });
+}
+const reshow = n => { const m = OPEN[n]; if (m) { m.win.style.display = ''; m.win.style.zIndex = ++Z; } else n === 'frmscientificnames' ? names() : insects(); };
+// "Choose Module": general information, or consumption / therapeutic details
+function module() {
+  if (plants()) {
+    const m = form('frmmoduledi'); m.Command1.textContent = search === 'healthp' ? 'Phytotherapeutic Details' : 'Consumption Details';
+    on(m, 'Command16', () => { unload('frmmoduledi'); panel('picwild'); });
+    on(m, 'Command1', () => { unload('frmmoduledi'); panel(search === 'healthp' ? 'pictra' : 'picedi1'); });
+    on(m, 'Command45', () => { unload('frmmoduledi'); panel(null); status(''); reshow('frmscientificnames'); });
+  } else {
+    const n = search === 'EDI' ? 'frmmoduledi1' : 'frmmodulethe', m = form(n);
+    on(m, 'Command16', () => { unload(n); panel('picedi'); });
+    on(m, 'Command1', () => { unload(n); panel(search === 'EDI' ? 'picedi2' : 'picthe1'); });
+    on(m, 'Command45', () => { unload(n); panel(null); reshow('frmscientificnames1'); });
+  }
+}
+const sname = () => product + (plants() ? (search === 'healthp' ? ' (Traditional Healthcare Plants)' : ' (Wild Edible Plants)') : search === 'EDI' ? ' (EDIBLE INSECTS)' : ' (THERAPEUTIC INSECTS)');
+function back() { un(); panel(null); status(sname()); module(); }
+
+// ---------------------------------------------------------------- the side panels
+const STD = {w: 917, h: 653}, BIG = {w: 911, h: 683};
+const nopics = () => msg('The original disc has no pictures for this species: its picture folders are empty.', APP);
+function wirePanels() {
+  const B = (p, n, fn) => on(P[p].m, n, () => { if (!product) return; un(); fn(); });
+  // traditionally processed food
+  B('Picthe', 'Command78', foodDesc);
+  [['Command74', 'cons', 'Major Consumers'], ['Command75', 'sub', 'Main Substrates'], ['Command83', 'oth', 'Other Ingredients']].forEach(([b, k, t]) => B('Picthe', b, () => foodTable(k, t)));
+  [['Command73', 'meth', 'Method of Preparation'], ['Command76', 'nat', 'Nature of Product'], ['Command85', 'mode', 'Mode/Pattern of Consumption'], ['Command82', 'start', 'Starter Used'], ['Command84', 'nutr', 'Nutritional Value'], ['Command1', 'med', 'Medicinal Value'], ['Command86', 'info', 'Additional Information']].forEach(([b, k, t]) => B('Picthe', b, () => foodList(k, t)));
+  B('Picthe', 'Command2', foodMicro); B('Picthe', 'Command3', () => showSource(D.food[product].r));
+  on(P.Picthe.m, 'Command6', () => { panel(null); un(); status(''); names(); });
+  // edible / therapeutic insects
+  B('picedi', 'Command33', taxonomy); B('picedi', 'Command32', nopics); B('picedi', 'Command31', dist); B('picedi', 'Command28', life); B('picedi', 'Command36', beh); B('picedi', 'Command37', other); B('picedi', 'Command35', () => showSource(SP().r || []));
+  on(P.picedi.m, 'Command24', back);
+  B('picedi2', 'Command54', study); B('picedi2', 'Command50', () => by('fby')); B('picedi2', 'Command49', () => by('fby3')); B('picedi2', 'Command56', () => by('fby4')); B('picedi2', 'Command55', () => by('fby5')); B('picedi2', 'Command52', nut); B('picedi2', 'Command53', ecoc); B('picedi2', 'Command51', () => by('fby6'));
+  on(P.picedi2.m, 'Command34', () => { search = 'EDI'; back(); });
+  B('picthe1', 'Command44', study); [['Command47', 'fthe2'], ['Command46', 'fthe3'], ['Command42', 'fthe4'], ['Command48', 'fthe5'], ['Command45', 'fthe6'], ['Command40', 'fthe7'], ['Command43', 'fthe8'], ['Command39', 'fby6']].forEach(([b, k]) => B('picthe1', b, () => by(k)));
+  B('picthe1', 'Command41', eco); on(P.picthe1.m, 'Command38', () => { search = 'THE'; back(); });
+  // wild edible plants and traditional healthcare plants
+  B('picwild', 'Command19', taxonomy); B('picwild', 'Command20', nopics); B('picwild', 'Command22', dist); B('picwild', 'Command14', other); B('picwild', 'Command18', eco); B('picwild', 'Command16', addInfo); B('picwild', 'Command17', () => showSource(SP().r || []));
+  on(P.picwild.m, 'Command7', back);
+  B('picedi1', 'Command9', study); B('picedi1', 'Command5', () => by('fby3')); B('picedi1', 'Command8', () => by('fby')); B('picedi1', 'Command12', () => by('fby1')); B('picedi1', 'Command13', () => by('fby4')); B('picedi1', 'Cmdaccession', () => by('fby5')); B('picedi1', 'Command10', nopics); B('picedi1', 'Command11', nut);
+  on(P.picedi1.m, 'Command4', back);
+  B('pictra', 'Command26', study); [['Command29', 'fthe2'], ['Command30', 'fthe5'], ['Command27', 'fthe6'], ['Command21', 'fthe7'], ['Command25', 'fthe8']].forEach(([b, k]) => B('pictra', b, () => by(k))); B('pictra', 'Command23', nopics);
+  on(P.pictra.m, 'Command15', back);
+}
+// the grid windows: grid fills the window, References and BACK sit near the bottom (as Form_Resize puts them)
+function gridWin(name, cap, size = STD) {
+  const m = form(name, {...size, cap}), W = size.w, H = size.h; m.MSHFlexGrid2.style.cssText += box(0, 0, W - 7, H - 30);
+  m.Command45.style.left = (name === 'frmecoc' ? W - 80 : W / 2) + 'px'; m.Command45.style.top = (name === 'frmecoc' ? H - 73 : H - 80) + 'px'; m.Command1.style.left = W / 4 + 'px'; m.Command1.style.top = H - 80 + 'px';
+  m.MSHFlexGrid2.style.paddingBottom = '60px'; m.Command45.style.zIndex = m.Command1.style.zIndex = 2; on(m, 'Command45', () => unload(name)); return m;
+}
+const refsOf = d => num(d.map(r => r[0]));
+const BYCAP = {fby: () => plants() ? 'Edible Parts' : 'Edible Stage', fby1: () => 'Taste/Flavour', fby3: () => 'Seasonal Availability', fby4: () => 'Mode of consumption', fby5: () => 'Processing for consumption', fby6: () => 'Additional Information          Click on data to view corresponding source.   Click on top right button to close window.',
+  fthe2: () => 'Seasonal Availability', fthe3: () => 'Stage of Insect Used', fthe4: () => 'Products Used', fthe5: () => 'Parts Used', fthe6: () => 'Diseases Treated', fthe7: () => 'Mode of Treatment', fthe8: () => 'Beneficiary Targets'};
+function by(k) {
+  const d = (SP()[k] || []).slice(); if (k !== 'fby6') d.sort((a, b) => byName(a[1], b[1]));
+  const m = gridWin('frmby', BYCAP[k]()); grid(m.MSHFlexGrid2, [['', 800, 1]], d); on(m, 'Command1', () => showSource(refsOf(d)));
+}
+function nut() { const d = SP().nut || [], m = gridWin('frmnut', 'Nutritional Analysis'); grid(m.MSHFlexGrid2, [['', 1, 0], ['References', 100], ['Nutrient Composition', 467, 1], ['Anti nutritional Factors', 333, 2]], d, 1); on(m, 'Command1', () => showSource(refsOf(d))); }
+function study() { const d = SP().place || [], m = gridWin('frmstudy', 'Study Area'); grid(m.MSHFlexGrid2, [['', 1, 0], ['References', 100], ['State', 100, 1], ['Place', 233, 2], ['District', 133, 3], ['Community', 233, 4], ['Latitude from', 117, 5], ['Latitude to', 100, 6], ['Longitude from', 117, 7], ['Longitude to', 100, 8]], d, 1); on(m, 'Command1', () => showSource(refsOf(d))); }
+function ecoc() { const d = SP().ecoc || [], m = gridWin('frmecoc', null, BIG); m.Command1.style.display = 'none'; m.Command45.style.display = 'none'; grid(m.MSHFlexGrid2, [['', 1, 0], ['Global Economy', 270, 1], ['Indian Economy', 243, 2], ['Local Economy', 300, 3]], d); }
+// text windows
+function eco() {
+  const s = SP(), m = form('frmeco', STD); let g = [[], [], []];
+  if (bugs()) (s.ecoc || []).forEach(r => r.slice(1).forEach((v, k) => v && g[k].push(v))); else g = s.eco || g;
+  m.Text1.value = lines(g[0]); m.Text2.value = lines(g[1]); m.Text3.value = lines(g[2]);
+  on(m, 'Command1', () => unload('frmeco')); on(m, 'Command45', () => showSource(bugs() ? refsOf(s.ecoc || []) : (s.S || {}).eco || []));
+}
+function taxonomy() {
+  const s = SP(), m = form('frmclassification', {cap: 'Taxonomy of ' + product + (search === 'wildp' ? ' (Wild Edible Plants)' : search === 'healthp' ? ' (Traditional Healthcare Plants)' : ' (EDIBLE/THERAPEUTIC INSECTS)')}), t = s.tax || [];
+  if (t.length) { m.Text7.value = product; [m.Text5, m.Text6, m.txtkingdom, m.txtphyllum, m.txtclass, m.txtorder, m.Text3, m.txtfamily, m.Text4].forEach((e, k) => { e.value = t[k] || ''; }); }
+  rows(m.List2, s.cn || []); rows(m.List1, s.syn || []); rows(m.List3, s.ln || []); if (plants()) m.txtgenus.value = s.habit || '';
+  on(m, 'Command45', () => showSource(s.r || []));
+}
+function dist() { const s = SP(), m = form('frmdist', BIG); m.Text1.value = lines(s.world || []); rows(m.List2, s.india || []); on(m, 'Command2', () => unload('frmdist')); }
+function life() { const s = SP(), m = form('frmlife', {w: 917, h: 646}); m.Text1.value = lines(s.nat || []); m.Text2.value = lines(s.lab || []); m.Text1.style.width = m.Text2.style.width = '897px';
+  on(m, 'Command4', nopics); on(m, 'Command1', nopics); on(m, 'Command45', () => showSource((s.S || {}).nat || [])); on(m, 'Command2', () => showSource((s.S || {}).lab || [])); }
+function beh() { const s = SP(), m = form('frmbeh', STD), S = s.S || {}; rows(m.List1, s.habitl || []); m.Text1.value = lines(s.ecol || []); m.Text2.value = lines(s.habitat || []);
+  on(m, 'Command1', () => unload('frmbeh')); on(m, 'Command45', () => showSource(S.beh2 || [])); on(m, 'Command2', () => showSource(S.beh3 || [])); on(m, 'Command3', () => showSource(S.beh4 || [])); }
+function other() { const s = SP(), m = form('frmother', STD); rows(m.List1, s.other || []); on(m, 'Command45', () => unload('frmother')); on(m, 'Command1', () => showSource((s.S || {}).other || [])); }
+function addInfo() { const s = SP(), m = form('frmadd', {...STD, cap: 'Additional Information'}); m.Label1.textContent = 'Additional Information'; m.Text1.value = (s.add || []).join('\n\n'); m.Text1.style.width = '897px';
+  on(m, 'Command1', () => unload('frmadd')); on(m, 'Command45', () => showSource((s.S || {}).add || [])); }
+// food windows
+function foodDesc() { const f = D.food[product], m = form('frmadd', STD); m.Text1.value = f.d || ''; m.Text1.style.width = '897px'; on(m, 'Command1', () => unload('frmadd')); on(m, 'Command45', () => showSource(f.r)); }
+function foodTable(k, t) { const d = D.food[product][k] || [], m = gridWin('frmdetails', t); m.Command1.style.display = 'none';
+  grid(m.MSHFlexGrid2, [['', 1, 0], ['References', 167], ...(k === 'cons' ? ['State', 'Place', 'District', 'Communities'] : ['English Name', 'Local Name', 'Scientific Name', 'Parts Used']).map((h, i) => [h, 180, i + 1])], d, 1); }
+function foodList(k, t) { const d = D.food[product][k] || [], m = gridWin('frmflower1', t); m.Command1.style.display = 'none'; grid(m.MSHFlexGrid2, [['', 1, 0], ['', 107], ['', 800, 1]], d, 1); }
+function foodMicro() { const d = D.food[product].mic || [], m = gridWin('frmmicro', 'Microflora/ Microbes Associated'); m.Command1.style.display = 'none'; grid(m.MSHFlexGrid2, [['', 1, 0], ['References', 167], ['Name', 333, 1], ['Group', 333, 2]], d, 1); }
+
+// ---------------------------------------------------------------- references, and the PDF of each
+const SRC = () => plants() ? [D.psrc, 'EDI'] : bugs() ? [D.isrc, 'EDI1'] : [D.fsrc, 'FOOD'];
+function showSource(ids) {
+  const [S, folder] = SRC(), list = num(ids).filter(i => S[i]).map(i => S[i][0]);
+  const m = form('frmsource', STD); m.List1.style.cssText += box(0, 0, 910, 628); m.Command1.style.left = '525px'; m.Command1.style.top = '555px'; m.Command1.style.zIndex = 2;
+  on(m, 'Command1', () => unload('frmsource'));
+  rows(m.List1, list, (i, t) => { const id = (/^(\d+)\./.exec(t) || [])[1]; if (!id) return; if (!S[id][1]) return msg('The PDF of this reference is not on the original disc.', 'References'); pdf(`source/${folder}/${id}.pdf`, t.slice(0, 120)); });
+}
+let pdfLib = null;
+function loadPdfLib() { return pdfLib || (pdfLib = new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'pdfjs/pdf.min.js'; s.onload = () => { pdfjsLib.GlobalWorkerOptions.workerSrc = 'pdfjs/pdf.worker.min.js'; ok(pdfjsLib); }; s.onerror = no; document.head.append(s); })); }
+// the local copy if this copy of the program has it, otherwise the one on the IBIN site
+async function locate(path) { try { const r = await fetch(path, {method: 'HEAD'}); if (r.ok) return path; } catch (e) {} return WEB + path.split('/').map(encodeURIComponent).join('/'); }
+async function pdf(path, title) {
+  const host = MDI ? area : stage, m = form('pdfview', {w: MDI ? 917 : 913, h: MDI ? 653 : 600, x: MDI ? 0 : 55, y: MDI ? 0 : 70, parent: host, cap: title, onclose: () => unload('pdfview')});
+  const bk = el('div', box(8, 6, 81, 33) + fcss(['Comic Sans MS', 15.75, 700]), m.body, 'btn'); bk.textContent = 'Back'; bk.id = 'pdfback'; bk.addEventListener('click', () => unload('pdfview'));
+  const zo = el('div', box(100, 6, 40, 33) + 'font:bold 20px Arial', m.body, 'btn'), zi = el('div', box(146, 6, 40, 33) + 'font:bold 20px Arial', m.body, 'btn'); zo.textContent = '−'; zi.textContent = '+'; zo.id = 'pdfout'; zi.id = 'pdfin';
+  const info = el('div', '', m.body); info.id = 'pdfinfo'; info.textContent = 'Opening…'; const body = el('div', '', m.body); body.id = 'pdfbody';
+  let url; try {
+    url = await locate(path); const lib = await loadPdfLib(), doc = await lib.getDocument({url, standardFontDataUrl: 'pdfjs/standard_fonts/'}).promise;
+    if (!OPEN.pdfview || OPEN.pdfview !== m) return; let zoom = 1; info.textContent = doc.numPages + (doc.numPages === 1 ? ' page' : ' pages');
+    const draw = async () => { body.textContent = ''; const w = body.clientWidth - 30;
+      for (let p = 1; p <= doc.numPages; p++) { if (OPEN.pdfview !== m) return; const pg = await doc.getPage(p), v0 = pg.getViewport({scale: 1}), sc = w / v0.width * zoom, v = pg.getViewport({scale: sc * Math.min(2, devicePixelRatio || 1)}), cv = el('canvas', `width:${v0.width * sc}px;height:${v0.height * sc}px`, body); cv.width = v.width; cv.height = v.height; cv.className = 'pg';
+        await pg.render({canvasContext: cv.getContext('2d'), viewport: v}).promise; } body.dataset.done = '1'; };
+    zo.addEventListener('click', () => { zoom = Math.max(.5, zoom / 1.25); draw(); }); zi.addEventListener('click', () => { zoom = Math.min(4, zoom * 1.25); draw(); });
+    await draw();
+  } catch (e) {
+    if (OPEN.pdfview !== m) return; info.textContent = 'This reference opens in a separate window.';
+    const a = el('a', 'display:block;margin:40px auto;width:300px;text-align:center;font:bold 16px Arial;color:#fff', body); a.href = url || path; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open the PDF'; a.id = 'pdflink';
+    try { window.open(url || path, '_blank'); } catch (x) {}
+  }
+}
+
+credit = el('div', '', stage); credit.id = 'credit'; credit.textContent = `Proprietary right holder - Dr. K.N. Ganeshaiah  ·  Updated in 2026 by Dr. Sachin A. Rosario  ·  Version 2 (${VERSION}) · names of 2026 in brackets`;
+splash();
+const READY = true;
+</script>
+</body></html>
