@@ -2024,8 +2024,8 @@
           "key": "v1",
           "label": "Version 1 – Original (2026 rebuild)",
           "versionName": "Version 1",
-          "version": "1.11.1",
-          "released": "2026-11-12",
+          "version": "1.11.2",
+          "released": "2026-12-25",
           "published": true,
           "summary": "The original Jeeva Sampada program rebuilt screen for screen from the originals: the main screen with its menus and scrolling line, Links, and all eleven databases in their original format – Birds (Pakshi Sampada), Domestic Animals, Freshwater Fin fishes & Shell fishes, Amphibia, Reptilia & Mammals, Insects, Crop Pests, Natural Enemies & Pollinators, Laboratory Animals, Silk Worms, Plant Resources (Sasya Sampada), Marine Bio-Resources and Microbial Resources – with their windows, searches, documents, pictures, species pages and films.",
           "facts": [
@@ -2049,7 +2049,7 @@
             {
               "os": "windows",
               "kind": "Installer",
-              "file": "JeevaSampada_1.11.1_Setup.exe",
+              "file": "JeevaSampada_1.11.2_Setup.exe",
               "size": "903 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
@@ -2057,39 +2057,44 @@
               "os": "windows",
               "kind": "No-install",
               "file": "JeevaSampada.exe",
-              "size": "1.3 GB",
+              "size": "1288 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App (Apple silicon)",
-              "file": "JeevaSampada_1.11.1_apple-silicon.dmg",
-              "size": "952 MB",
+              "file": "JeevaSampada_1.11.2_apple-silicon.dmg",
+              "size": "951 MB",
               "note": "Macs with M1 or newer chips."
             },
             {
               "os": "mac",
               "kind": "App (Intel)",
-              "file": "JeevaSampada_1.11.1_intel.dmg",
+              "file": "JeevaSampada_1.11.2_intel.dmg",
               "size": "944 MB",
               "note": "Macs with Intel processors."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
-              "file": "JeevaSampada_1.11.1_amd64.deb",
+              "file": "JeevaSampada_1.11.2_amd64.deb",
               "size": "944 MB",
               "note": "Ubuntu 22.04 or newer, Intel/AMD PCs."
             },
             {
               "os": "any",
               "kind": "Offline folder",
-              "file": "JeevaSampada_1.11.1_offline.zip",
-              "size": "1.0 GB",
+              "file": "JeevaSampada_1.11.2_offline.zip",
+              "size": "1066 MB",
               "note": "Any computer. Extract, then double-click Open Kit.html."
             }
           ],
           "changes": [
+            {
+              "version": "1.11.2",
+              "date": "2026-12-25",
+              "text": "The web pages and pictures of all 526 insects open again; 1,103 crop pest picture and document names and 48 bird, mollusc, mammal, snake and domestic animal pages and pictures corrected."
+            },
             {
               "version": "1.11.1",
               "date": "2026-11-12",
