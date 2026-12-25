@@ -5,7 +5,7 @@
 ### New in Version 2
 - A name that has changed shows its current name (Catalogue of Life, 2026) in brackets: in the search boxes, the taxonomy window, the lists and the status line. 19 of the 301 names have changed.
 - **Names today** (bottom right) opens a card for the names on the screen: current name and family, IUCN Red List status, synonyms, common names, and DNA records in GenBank and BOLD.
-- 75 names are given only to genus level (*Apis sp.* and the like) and one is the name of several species; the card says so.
+- 73 names are given only to genus level (*Apis sp.* and the like), 3 more are not found as written, and one is the name of several species; the card says so.
 
 Everything in the notes of Version 1 applies here too.
 
