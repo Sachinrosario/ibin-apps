@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[24]={"Ahei":[19584],"Ahey":[19584],"Aywel":[19584],"Buah":[4690],"Camiri":[47326],"Delima-laut":[10533],"Heriputi":[19518],"Madhabimalati":[52539],"Martahul":[10533],"Puah":[4690],"Ubibontal":[19518],"Urdu":[35445],"Ywel":[19584]};

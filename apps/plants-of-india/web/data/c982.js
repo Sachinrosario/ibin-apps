@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[982]={"Bou":[23882],"Bouanrible":[35661],"Canebe":[10207],"Carbe":[10207],"Cicoureio":[12985],"Cipoleta":[2167],"Creiso":[38017],"Erbo di panari":[44081],"Herbo de l'oli rouge":[29447],"Herbo de la Sa-jean":[29447],"Marroufe":[35661],"Marrubi":[35661],"Mentastre":[35661],"Moun blanc":[35661]};

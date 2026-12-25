@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[357]={"Artea":[2482],"Arteja":[2482],"Bonmegu":[5172],"Erba medgu":[5172],"Marva iscu":[2482],"Marvavestic":[2482],"Ricin":[47326],"Ricinu":[47326],"Viuleta":[57047],"Viuretta":[57047]};

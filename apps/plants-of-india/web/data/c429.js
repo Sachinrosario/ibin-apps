@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[429]={"Aramon":[43191],"Bad":[33859],"Bhakaim":[44659],"Chhappuh":[45381],"Chhomer":[42190],"Dubain":[37644],"Egoz":[31438],"Ezov":[10405],"Gad":[15147],"Ghephen":[57309],"Harashim":[32898],"Karkom":[15735],"Kurkum":[16388],"Qesah":[38571],"Shaged":[45378],"Shittim":[176],"Tenach":[23882],"Tomer":[42190]};

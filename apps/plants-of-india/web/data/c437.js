@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[437]={"Chalnundar":[30702],"Chiluchi":[30702],"Chulu":[45381],"himuNorh west province)":[37457],"Kelu":[11666],"Keoli":[11666],"Kilar":[11666],"Kilei":[11666],"Mehal":[46323],"Mol":[46323],"Shoti":[30702],"Sosan":[30702],"Teguna":[19584]};

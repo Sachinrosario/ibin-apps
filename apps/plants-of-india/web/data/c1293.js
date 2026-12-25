@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1293]={"Cakaro":[11365],"Cakonda":[11365],"Cireithi":[568],"Eratatka":[57166],"Gandhariara":[2624],"Gatonli":[7081],"Kabsi":[26311],"Keoro":[40317],"kundri":[13985],"potla":[55107],"Sekwa":[50785],"Twar":[7082]};

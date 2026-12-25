@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[38]={"Abanchini":[35171],"Aguhama":[39089],"Akysanyi":[36029],"Gonde":[45459],"Hitimbulum":[47881],"Jhejhelu":[47836],"Jillying":[47784],"Marri":[34601],"More-ai":[14444],"Nikhee":[47849],"Santupaya":[32439],"Semo":[46323],"Taru-beku":[13275],"To":[52171],"Yabin":[60345],"Yai":[60346],"Yokhung":[57911]};

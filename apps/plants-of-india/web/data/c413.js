@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[413]={"Chambraka":[10432],"Fuchkin":[32301],"Gawanishpat":[55249],"Gwaridrane":[41651],"Kafutkawa":[24742],"Piunphuli":[4021],"Purchink":[58086],"Shampastir":[51586],"Yakhtali":[32301]};

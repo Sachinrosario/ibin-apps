@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[122]={"Ais":[663],"Chapehu":[47277],"Chuli":[45381],"Garh.":[5258],"Gokpas":[2166],"Kalapurcha":[5303],"Kasser":[42190],"Kurkum":[15735],"Lipchi":[47277],"Paruhi":[34126],"Pating":[45381],"Rusta":[49082],"Safedpurcha":[5258],"simru":[32755],"Spot":[42834],"Tarwa":[28733],"Tesma":[30688],"Ussu":[15147],"Wasma":[30242]};

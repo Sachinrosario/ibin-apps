@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[118]={"Dakurkand":[19584],"Dukarkand":[19584],"Dukelkand":[19584],"Murkanda":[19578],"Nanamati":[19578],"Nandmati":[19578],"Nanmati":[19578],"Sherkand":[19584],"Sherkandi":[19584]};

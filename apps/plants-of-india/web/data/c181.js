@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[181]={"Afapuyan":[37644],"Afuyan":[37644],"Arquig":[40317],"Barong":[22989],"Bua":[4690],"Danigga":[11645],"Danupra":[11645],"Lapnis":[7959],"Niog":[14057],"Paddan":[40317],"Tata":[38604]};

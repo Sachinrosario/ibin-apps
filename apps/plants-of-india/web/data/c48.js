@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[48]={"Beti banh":[65271],"Bidhuli, Deobans, Jatia mokal, Mukial":[65268],"Diengla-kuru":[68932],"Dooboribon":[67898],"Dullooa, Dolu banh":[65272],"Hoguni-lot":[60412,61495],"Horu Gumani":[62580],"Jenk":[61694],"Kat-bhaluka":[60161],"Mameilet":[60166],"Tangabor":[64042],"Telai banh":[65269],"Thalijimura":[60137]};

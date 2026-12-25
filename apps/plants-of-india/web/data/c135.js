@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[135]={"Bambher":[38799],"Banpindalu":[46511],"Besenda":[38150],"Das":[19289],"Golkaddu":[32235],"Gundi":[37613],"Kamela":[35327],"Kana":[14554],"Korna":[14554],"Palao":[32081],"Pattra":[32081],"Ruinia":[35327]};

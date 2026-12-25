@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1098]={"Dieng-bai-synrang, Kh.":[11249],"Dieng-khoh, Khasi":[45945],"Dieng-lang-marei, Khasi":[2913],"Dieng-nadkor,Kahsi.":[57936],"Dieng-pasoh-pier":[32327],"Dieng-si-ing, Khasi.":[23523],"Dieng-tiew-ser, Khasi.":[26476],"Ja-lamari, Khasi.":[13449]};

@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[232]={"Amadalata":[19518],"Arusha":[9748],"Ballamdumur":[23956],"Bhasalu":[19518],"Bolkadam":[4064],"boteejam":[22989],"Briala":[6857],"Buddhanarikella":[45972],"Duliagurjan":[19944],"Harpulli, Beng.":[27291],"Kamkui":[8590],"Karambola":[10538],"Pagla alu":[19518],"Powasi":[7675],"Raht alu":[19518]};

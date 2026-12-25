@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[517]={"Foga":[11753],"Garbust":[33003],"kasi":[13296],"Lahaimru":[57624],"Lanti":[53701],"Mah":[41976],"Mashnapurchink":[58087],"Righat":[52910],"Rush":[18603],"Shampastir":[51586],"Shataki":[39279],"Tut":[37444],"Uthpar":[35382]};

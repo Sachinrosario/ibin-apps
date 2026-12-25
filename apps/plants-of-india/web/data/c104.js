@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[104]={"Ankul":[19584],"Cocorico":[13308],"Colombo":[31414],"Dawakajahr":[20093],"Iswan":[32755],"Kangu":[13611],"Lokheri":[19578],"Navananjichapala":[19146],"Persa":[19578],"Pirsi":[19578],"Popli":[39993],"Tindarisend":[23274],"Tirapa":[55224]};

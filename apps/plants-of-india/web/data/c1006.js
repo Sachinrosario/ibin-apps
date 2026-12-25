@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1006]={"Airi":[9351],"Ajan":[21126],"Balu":[50860],"Bhalao":[50340],"Dharmil":[47111],"Gwaldari":[26805],"Indrarain":[55149],"Kalibel":[56430],"Kanai":[26805],"Naira":[51161],"Suni":[11645]};

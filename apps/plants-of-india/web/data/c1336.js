@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1336]={"Bushka":[33003],"Buska":[33003],"Datura":[18045],"Gangu":[40004],"Ghozera":[51586],"Isphgul":[43133],"Leghunae":[18006],"Maraghuna":[13303],"Sangpara":[43133],"Sanzalai":[20984],"Shinshobae":[36385],"Shkampara":[43133],"Spanda":[41289],"Wulla":[48473],"Zoz":[2049]};

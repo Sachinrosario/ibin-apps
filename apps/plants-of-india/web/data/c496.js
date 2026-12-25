@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[496]={"amrer":[18116],"Ba-pattra":[9756],"Ban-sanjli":[15504],"Chainchar":[18116],"Chenjul":[18116],"Ganhula":[48626],"Mushkiara":[48626],"Nera":[46949],"Nichni":[46949],"Pattarman":[9756],"Phut":[34410],"Rattankat":[46949],"Richh kas":[48626],"Sandari":[18116],"Sur-sanjli":[15504]};

@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[849]={"Anda":[19578],"Andi":[19578],"Andikand":[19578],"Hadri":[53930],"Hag":[53930],"Kalakand":[19518],"Nagalkand":[19578],"Nagwelikand":[19578],"saddr":[53930],"Saddr":[53930],"sader":[53930],"Sader":[53930],"sadri":[53930],"Sadri":[53930],"sag":[53930],"Sag":[53930]};

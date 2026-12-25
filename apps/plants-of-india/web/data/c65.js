@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[65]={"Ama":[35445],"Bhirwa":[12700],"Bor":[58180],"Brumbrum":[27325],"Dakari":[27325],"Dhawa":[3935],"kahu":[53890],"Pharsa":[9199],"Phiphar":[25076],"Rukni":[54905],"Tilliah":[57512]};

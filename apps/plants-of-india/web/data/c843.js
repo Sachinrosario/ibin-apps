@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[843]={"Ake":[20093],"Akeake":[20093],"Akerantangi":[20093],"Floru-horu":[8422],"Kopata":[25562],"Koran":[8422],"Kowhiti-whiti":[38017],"Maanawa":[6648],"Mahuri":[2473],"Nani":[8419],"Poroporo":[51398],"Raupeti":[51398]};

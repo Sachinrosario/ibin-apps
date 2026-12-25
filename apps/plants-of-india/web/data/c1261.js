@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1261]={"Ba Kha":[36360],"cay giun":[46423],"Cay mu hu":[9856],"Cay sol":[26035],"Day dau zuong":[54562],"Day moi tron":[52340],"Day su van":[19518],"Dinh lich":[10432],"Dinh luc":[10432],"Hong bi":[13462],"Hot goi":[4190],"Hung gioi":[39000],"Lat khet":[11645],"Man tuoi":[56652],"Thuoc sot ret":[54560]};

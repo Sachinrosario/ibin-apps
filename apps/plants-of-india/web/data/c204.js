@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[204]={"Abubo":[19518,19584],"agar-agar halus":[69491],"Kabubo":[19584],"Kasuvo":[19584],"labi labi":[69481],"Lame aju":[19584],"laur-laur":[69467],"Ubi mangindano":[19584],"Ubi ondo":[19518],"Ubi putih":[19518]};

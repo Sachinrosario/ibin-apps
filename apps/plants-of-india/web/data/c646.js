@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[646]={"Askuta":[47283],"Chua":[47510],"Egna":[11670],"Lai":[8456],"Rai":[8456],"Sai":[4554],"Sbama":[31559],"Shuk":[4554],"Shur":[31562],"Sirna":[28733],"Tasru":[28733],"Tsarana":[28733],"Tsarap":[28733]};

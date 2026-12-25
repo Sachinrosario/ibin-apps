@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[423]={"Agoshi":[13308],"Duma":[32235],"Garafuni":[37243],"gautan":[36224],"gurjin daji":[13985],"Gwanda":[11089],"Gwanda masar":[11089],"Lalle":[32755],"Malami":[36224],"malami na mata":[36224],"rimani":[46078],"Soso":[34689],"Soson wnaka":[34684],"soson yama":[34684],"zomo":[36224]};

@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[928]={"Begamjangi":[42190],"Dandari":[42190],"Dashtlafashsabzo":[42190],"Fard":[42190],"Fofo":[42190],"Haraksabzo":[42190],"Hussainizard":[42190],"Joshandakalut":[42190],"Joshandasabzo":[42190],"Khurmaikalut":[42190],"Khurmakarmachi":[42190],"Kungo":[42190],"Mozawati":[42190],"Rabi":[42190],"Radag":[42190],"Zardan":[42190],"Zardpanjguri":[42190]};

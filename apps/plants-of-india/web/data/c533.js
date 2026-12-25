@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[533]={"Bagaruwa":[176],"Casaya":[26847],"Dadori":[57279],"Danzago":[10160],"Dirin da rani":[28485],"Dodoriya":[57279],"Guda":[2127],"Gudumarzomo":[25772],"Kwar koro":[4778],"Kwarko":[4778],"Shaja":[2127],"Tsatsararkura":[57279],"Tsuku":[7643],"Tsuwuku":[7643]};

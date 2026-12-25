@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[58]={"Bandare":[20093],"Bayike":[48517],"Bayise":[48517],"Bikki":[21081],"Bili":[46951],"Gajjira":[42190],"Huli":[22714],"Irippa":[8835],"Kalkilingi":[11645],"Kapputulasi":[39031],"Keynee":[34167],"Kruramavu":[35008],"Nagatte":[26274],"nerale":[22941],"neralu":[22941],"Pera":[45603],"Pu":[46951],"Rudraksha":[21110],"Tode":[36146]};

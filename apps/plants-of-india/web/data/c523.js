@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[523]={"Agra":[55713],"Agra, Ass.":[55713],"Baja-phuty,":[29317],"Bon-kopahi, Ass.":[84],"Bon-tituli, Ass.":[45956],"Chop-chopa, Ass.":[24993],"Jabha":[21550],"Karangiya":[28339],"Kotra":[32081],"Kotra, Ass.":[32081],"Larubanda, Ass.":[14415,45945],"Tengabor":[23967],"Thora":[20604]};

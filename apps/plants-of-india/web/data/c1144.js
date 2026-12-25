@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1144]={"Barane":[31385],"Bomboue":[37384],"Dane":[19518],"Diguilliniy fore":[50662],"Fortobamingui":[28485],"Gare meri yegue":[30242],"Guessefonte":[26326],"Khembe":[45892],"Kiri":[932],"Konde":[11670],"Nalingni":[16251,16256],"Santonbelli":[28589],"Sarahndiabila":[58063],"serere":[13303],"Soumari":[28471],"Sulegni":[28498],"Toumbingui":[53506]};

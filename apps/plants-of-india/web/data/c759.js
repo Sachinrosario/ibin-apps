@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[759]={"chichola":[1981],"Danti":[6767],"kabit":[23769],"Karai":[36879],"Kari":[36879],"Karsali":[38745],"kartola":[37251],"Keru-turai":[34684],"Marukha":[1830],"Pacharan":[10357],"Thuar":[23397],"wasan":[10601]};

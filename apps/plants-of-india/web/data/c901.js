@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[901]={"Aeshak":[47194],"Chippal":[58277],"Gandako":[41289],"Gurgaj":[20830],"Hanartirk":[20093],"Hashok":[48540],"Jarak":[34828],"Kator":[26812],"Khorbar":[54969],"Kirap":[10405],"Krap":[10405],"Mak":[56830],"Nilthak":[11363],"Shapako":[13697],"Shatrag":[32637],"Shawang":[13697],"Shinz":[2049],"Shurdo":[23661],"Tahkandi":[54969],"Tambo":[15765]};

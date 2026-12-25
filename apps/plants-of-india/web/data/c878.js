@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[878]={"Danich":[43112],"Gaith":[48473],"Garbast":[33003],"Hing":[23776],"hinghi":[23776],"Lana":[27234],"Lundra":[27234],"Mach":[42190],"Painphuli":[35732],"Pilgosh":[15482],"Turushpako":[48021]};

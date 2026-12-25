@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[607]={"Chashen":[11366],"Chawar":[11366],"Chil":[57624],"Chuntur":[11307],"Dandroneri":[14719],"Gogru":[51510],"Kachnal":[7103],"Lakri":[57624],"Majandri":[50672],"Naranj":[13320],"Pharwan":[26458],"Shrin":[1980,8109],"Tahli":[17898],"Tut":[37444]};

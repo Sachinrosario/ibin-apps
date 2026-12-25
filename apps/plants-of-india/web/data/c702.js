@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[702]={"Bala":[37644],"Chaval":[19584],"Chavalakilangu":[19584],"Chavalli":[19584],"Kalgenasu":[19518],"Koranigenasu":[19584],"Maravar":[18427],"Nutagenasu":[19584],"Thulikacchal":[19518],"Vennikilangu":[19518]};

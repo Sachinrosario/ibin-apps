@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[883]={"Akubaa":[23319],"Arairlair":[21008],"Bairdair":[35474],"Brairzinleng":[16434],"Eijan":[54358],"Enyainga":[11670],"Ezinliba":[11277],"Kedeberuba":[11366],"Kukwe":[14057],"Mairairhyiazo":[16434],"Nyamele wua ngwosu":[14552],"Taprika":[31385]};

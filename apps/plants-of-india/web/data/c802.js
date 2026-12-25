@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[802]={"Argongma shing":[48960],"Kair-seng":[37613],"Karsing":[491],"Khangi-shing":[57914],"Losu":[20083],"Rupan":[62624],"Triseng":[47095],"Yer":[57933],"Zia-shing":[30100]};

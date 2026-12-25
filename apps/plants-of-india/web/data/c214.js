@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[214]={"Barengeludi":[51796],"Borai":[58114],"Chegari":[12927],"Dautapan":[42791],"Dumusia gas":[18577],"Kumkoi":[38066],"Lesugula":[38334],"Sakuagas":[33250],"Shuruzbed":[11645],"Tawdegaw":[44708],"Tetol gola":[34693]};

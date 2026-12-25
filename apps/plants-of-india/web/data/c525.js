@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[525]={"Kalrei":[66],"Kelmang":[11666],"Khama":[21629],"Khanda":[21629],"Khanna":[21632],"Krok":[66],"Langshur":[31559],"Lewar":[31559],"Lim":[42728],"Pama":[31559],"Pun":[66],"Rhi":[42729],"Ri":[42729],"Shangti":[42729],"Shur":[31562],"Spun":[66],"Tailu":[31559],"Thelu":[31559],"Tian":[519],"Yamdal":[53729]};

@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[238]={"Kondagummadu":[19584],"Malakayapendalam":[19518],"Malaykayapendalam":[19518],"Mullupendalam":[19584],"Putidumpa":[19518],"Putisara":[19518],"Radrakshapendalam":[19518],"Tello patsaru":[17867]};

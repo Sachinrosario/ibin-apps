@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1190]={"Koroso":[50340],"M Kanju":[3053],"Mbigiri":[54969],"Mbuyu":[932],"Mchu":[6645],"Mipingo":[51601],"Mkomafi":[10533],"Mkunazi":[58180],"Mkungu":[53899],"Mkwadju":[53506],"Mrongo":[37429],"Msaponi":[7098],"Mtakawa":[28615],"Muhanoni":[32755],"muheni":[32755],"Mvinje":[11478],"Mwango":[11405],"Mwembe":[35445],"Mzunze":[37429],"Pilipili":[10439]};

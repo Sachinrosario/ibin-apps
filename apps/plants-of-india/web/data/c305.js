@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[305]={"Fidjel":[46624],"Homos":[12959],"Hubsindee":[38571],"Kechubuh":[18045],"Kiki":[47326],"Kurtim":[11180],"Manz":[37644],"Sant":[176],"Semsem":[50662],"Senabaharuy":[11363],"Senabelledy":[11363],"Senagebely":[11363],"Senahagazy":[11363],"Senamekkeh":[11363],"Senasaydi":[11363],"Sunt":[176],"Tylbeledy":[28485]};

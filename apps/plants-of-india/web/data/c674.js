@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[674]={"Alsi":[33859],"Buski":[33003],"Danawul shinbutae":[19289],"Gango":[40004],"Garwa":[51486],"Karezzi":[51398],"Kashin":[12985],"Khargeni":[39751],"Kurakh":[11821],"luniaso":[14839],"Machal":[51486],"Marmandai":[57139],"Mulai":[22549],"Shinah azghi":[18061],"Shinbuti":[19289],"Skroundki":[54969],"Sperabuti":[7420],"Tanwan":[2049],"Zahrbuti":[27234]};

@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[405]={"Banritha":[28465],"Benwa":[27851],"Bijesal":[45899],"Biralu":[46047],"Goj":[36895],"Gutel":[54919],"Imli":[53506],"Juti":[46096],"Kalabasinga":[43777],"Kanju":[28840],"Mairia":[8835],"Muria":[8835],"Phaldu":[38066],"Roli":[35327],"Sainjna":[37429]};

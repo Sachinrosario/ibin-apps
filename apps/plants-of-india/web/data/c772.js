@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[772]={"Cacacoatl":[54320],"chichicaquihuitl":[51510],"coquito de aceite":[69220],"Cuauhnacaztli":[11307],"Honxin":[11307],"Marihuana":[10207],"picietl":[38559],"Tlaplatl":[18061],"Tlathancuaye":[42819],"Tohonechichi":[51398]};

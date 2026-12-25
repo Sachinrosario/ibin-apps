@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[911]={"Amililara":[64785],"Begur":[19584],"Bodlarnari":[57178],"Debrelara":[46047],"Genth":[19518],"Genthi":[19518],"Gethi":[19518],"Jarilalara":[57199],"Kharwa":[23963],"Paedebiri":[40208],"Panilara":[57178]};

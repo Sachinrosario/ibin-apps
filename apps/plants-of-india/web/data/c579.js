@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[579]={"Buska":[33003],"Gharawangi":[45944],"Ghaz":[2049],"Grong":[45944],"Kahkuti":[58087],"Karwankushki":[45944],"Khurzbin":[22011],"Makhe":[2049],"Pursail":[15482],"Sahsa":[14839],"Saifulla":[52906],"Spina":[44659],"Spinazmai":[52906],"Tukhammalangai":[58087],"Zagherah":[51586],"Zmai":[52906]};

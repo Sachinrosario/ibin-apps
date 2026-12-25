@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1329]={"Aguso":[11478],"Apuyot":[35327],"Bitaoi":[9856],"Calupines":[6645],"Casirag":[20093],"Dosol":[31760],"Layal":[58063],"Linog":[49256],"Lisangay":[16388],"Ongot":[14057],"Pangas":[58063],"Saga":[38604],"Taiocton":[40037]};

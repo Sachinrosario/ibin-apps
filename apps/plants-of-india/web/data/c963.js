@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[963]={"Alucha":[45401],"Bushka":[33003],"Chinar":[43191],"Khakshir":[18603],"Khartut":[37444],"Nana":[36389],"Pada":[44659],"Shalil":[45448],"Sinjid":[20984],"Spanda":[41289],"Spedar":[44654],"Tutbur":[37444],"Tutkishmishmi":[37444]};

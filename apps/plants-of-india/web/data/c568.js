@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[568]={"akori":[1893],"Asono":[53930],"Bahra":[53894],"Kumbe":[11085],"Lohudru":[22941],"Mardi":[53890],"mardi":[53930],"munla":[3935],"panapoki":[22989],"Patalabeluri":[57634]};

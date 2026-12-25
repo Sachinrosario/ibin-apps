@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[622]={"Bres":[23679],"Deodar":[16339],"Gulakri":[36218],"Gulalekukri":[36218],"gulkukru":[36218],"Kail":[42728],"Kathu":[23679],"Rini":[57078],"Shargar":[46965],"Tos":[61,66]};

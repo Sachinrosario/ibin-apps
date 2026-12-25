@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[591]={"Dhora":[37985],"Gardaibutai":[2481],"Ghazira":[51586],"Girdaebutae":[2481],"Gung":[57139],"Halia":[33003],"Lani":[52906],"Leghunae":[18006],"Lunak":[44708],"Mazari":[37985],"Pish":[37985],"Sinzalae":[20984],"Spana":[44659],"Suraghzai":[40026],"Tandan":[2049],"Tatak":[14839],"titok":[14839],"Worra":[20093],"Zardalu":[45381],"Zarlagh":[26812]};

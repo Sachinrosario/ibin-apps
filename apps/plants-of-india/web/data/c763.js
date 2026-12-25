@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[763]={"Bhringeli":[21459],"Chotabhandara":[14292],"Churni":[58211],"Kuku":[35327],"Nanghada":[22670],"Niru":[21126],"Pahkar":[23977],"Phalgataitu":[52458],"Purputa":[46511],"Sipna":[53771],"Wardi":[19578]};

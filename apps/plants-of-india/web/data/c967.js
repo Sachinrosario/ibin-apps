@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[967]={"Bania":[16256],"bluszez":[27325],"Chebd":[48626],"Drzewo granatowe":[46078],"Dynia":[16256],"Dziewanna":[56467],"Jablon":[46320],"Jemiel":[57078],"Jemiola":[57078],"Karny":[11184],"koriandrze":[15147],"kushniz":[15147],"Marchew":[18070],"melon":[16217],"ogorek":[16236],"Pigwa":[16706],"Roza":[47480]};

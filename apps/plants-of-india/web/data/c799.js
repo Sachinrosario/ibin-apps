@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[799]={"Ainthiadhamin":[27851],"Anathikand":[19518],"Bagnai":[10422],"Bandoreh alu":[19584],"Bandri alu":[19584],"Chihunt":[9213],"Chilta":[19397],"Gamhar":[54919],"Kanaunji":[52434],"Karyani":[37496],"Khanewa":[19584],"Khaneya":[19584],"Khaniakand":[19584],"Kuj":[8590]};

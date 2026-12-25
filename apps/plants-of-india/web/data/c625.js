@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[625]={"Chitring":[37906],"Kelmung":[11666],"Ku":[11753],"Lanang":[57309],"Lim":[42728],"Mal.":[44654],"Pad":[7488],"Palu":[46320],"Patrang":[51161],"Pu":[1390],"Shah":[47114],"Shak":[7488],"Shash":[47114],"Span":[61],"Spankrak":[61]};

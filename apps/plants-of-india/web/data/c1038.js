@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1038]={"Ganti malle":[12927],"Karunaivallikkilangu":[19578],"Kattu vallikkilangu":[19584],"Kattuvallikkilangu":[19578],"Mailai":[48660],"Mali":[11645],"Mangi":[48660],"Nulikilangu":[19578],"Suli":[11645],"Vettilaivallikkilangu":[19578]};

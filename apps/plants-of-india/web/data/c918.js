@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[918]={"Bonurlati":[11307],"Bonurlauri":[11307],"Dakdawa":[39794],"Ghorkaram":[1830],"Ginsen":[39794],"Katail":[24455],"Khanewa":[19584],"Khaneya":[19584],"Khaniakand":[19584],"Sicat":[39794]};

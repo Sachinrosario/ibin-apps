@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[1177]={"Benjam":[50662],"Bilungking, Kadam":[69529,69530,69531],"Caloee":[7959],"Currung":[41547],"Dadah":[60445],"Ghoni":[7959],"Jarak":[47326],"Klooi":[7959],"Pussar":[5444],"Sirikayu":[3894]};

@@ -1,0 +1,1 @@
+(window.PC=window.PC||{})[381]={"Anithos":[41762],"Chamaiakti":[48626],"Dayki":[18070],"Eleioselinon":[4238],"Ipatorian":[1666],"kolokynthis":[13303],"kossos":[27325],"Kydonia":[16706],"kyminos":[16274],"Kypros":[32755],"malathron":[24591],"marathron":[24591],"milia":[46320],"myrsini":[37928],"roia":[46078],"Roidion":[46078]};
