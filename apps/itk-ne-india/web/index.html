@@ -124,7 +124,7 @@ function main() {
 let curMenu = [];
 function closeMenu() { curMenu.forEach(m => m.remove()); curMenu = []; document.querySelectorAll('.mi.on').forEach(x => x.classList.remove('on')); }
 function menu(items, x, y, depth) {
-  curMenu.splice(depth).forEach(m => m.remove()); const m = el('div', `left:${x}px;top:${y}px`, stage, 'menu'); curMenu[depth] = m;
+  curMenu.splice(depth).forEach(m => m.remove()); const m = el('div', `left:${x}px;top:${y}px;overflow:visible`, stage, 'menu lst'); curMenu[depth] = m;
   items.filter(t => t.vis).forEach(t => { const o = el('div', '', m, 'mopt' + (t.kids.length ? ' sub' : '')); o.textContent = capt(t.cap).trim(); o.id = 'm_' + t.n;
     const sub = () => { m.querySelectorAll('.mopt.on').forEach(q => q.classList.remove('on')); o.classList.add('on'); menu(t.kids, x + m.offsetWidth - 4, y + o.offsetTop, depth + 1); };
     if (t.kids.length) { o.addEventListener('mouseenter', sub); o.addEventListener('click', e => { e.stopPropagation(); sub(); }); }
