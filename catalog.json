@@ -3121,7 +3121,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The original ITK of North East India, rebuilt screen for screen: 107 traditionally processed foods, edible and therapeutic insects, and wild edible and healthcare plants of the North East, with the published references, which now open.",
           "facts": [
             "107 processed foods",
@@ -3136,35 +3136,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "ITKNorthEastIndia_1.0.0_Setup.exe",
-              "size": "",
+              "size": "3.1 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password. Reference PDFs are fetched online."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "ITKNorthEastIndia.exe",
-              "size": "",
+              "size": "8.6 MB",
               "note": "Runs straight from a folder or pen drive. Reference PDFs are fetched online."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "ITKNorthEastIndia_1.0.0_universal.dmg",
-              "size": "",
+              "size": "5.9 MB",
               "note": "Intel and Apple-silicon Macs. Reference PDFs are fetched online."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "ITKNorthEastIndia_1.0.0_amd64.deb",
-              "size": "",
+              "size": "2.9 MB",
               "note": "Ubuntu 22.04 or newer. Reference PDFs are fetched online."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "ITKNorthEastIndia_1.0.0_offline.zip",
-              "size": "",
+              "size": "34 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
