@@ -2847,7 +2847,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (470 of 1,389 changed), current families, IUCN status, synonyms, common names and DNA barcodes. The squares and the cluster results stay as in the original.",
           "facts": [
             "Catalogue of Life names",
@@ -2864,35 +2864,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "SpeciesCluster2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "2.4 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "SpeciesCluster2.exe",
-              "size": "",
+              "size": "7.8 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "SpeciesCluster2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "4.4 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "SpeciesCluster2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "2.2 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "SpeciesCluster2_2.0.0_offline.zip",
-              "size": "",
+              "size": "0.6 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
