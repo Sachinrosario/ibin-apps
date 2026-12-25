@@ -2642,7 +2642,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The Version 1 screens, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. Press Names today for the current family, IUCN Red List status, synonyms, common names and DNA records in GenBank and BOLD.",
           "facts": [
             "2,240 names looked up",
@@ -2658,35 +2658,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "PlantChromosome2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "3.9 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures are fetched online."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "PlantChromosome2.exe",
-              "size": "",
+              "size": "18 MB",
               "note": "Runs straight from a folder or pen drive. Pictures are fetched online."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "PlantChromosome2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "9.1 MB",
               "note": "Intel and Apple-silicon Macs. Pictures are fetched online."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "PlantChromosome2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "4.4 MB",
               "note": "Ubuntu 22.04 or newer. Pictures are fetched online."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "PlantChromosome2_2.0.0_offline.zip",
-              "size": "",
+              "size": "319 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
@@ -2777,7 +2777,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The original one-window program rebuilt. Choose what you saw (zone, month, habitat, size, colours, crest, bill, legs, tail, flight, voice) and press Search: the birds with the highest scores are listed, out of 470 birds and plumages.",
           "facts": [
             "470 birds and plumages",
@@ -2791,35 +2791,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "BirdSearch_1.0.0_Setup.exe",
-              "size": "",
+              "size": "2.1 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "BirdSearch.exe",
-              "size": "",
+              "size": "6.3 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "BirdSearch_1.0.0_universal.dmg",
-              "size": "",
+              "size": "3.7 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "BirdSearch_1.0.0_amd64.deb",
-              "size": "",
+              "size": "1.7 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "BirdSearch_1.0.0_offline.zip",
-              "size": "",
+              "size": "0.1 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
@@ -2847,7 +2847,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The original one-window program rebuilt. For all 1,389 plant species, or for one, it joins neighbouring map squares in which the species was found and gives the size of every cluster, their number, the total and the average, as a table that can be saved for Excel.",
           "facts": [
             "1,389 plant species",
@@ -2861,35 +2861,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "SpeciesCluster_1.0.0_Setup.exe",
-              "size": "",
+              "size": "2.3 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "SpeciesCluster.exe",
-              "size": "",
+              "size": "6.7 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "SpeciesCluster_1.0.0_universal.dmg",
-              "size": "",
+              "size": "3.9 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "SpeciesCluster_1.0.0_amd64.deb",
-              "size": "",
+              "size": "1.9 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "SpeciesCluster_1.0.0_offline.zip",
-              "size": "",
+              "size": "0.4 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
@@ -2917,7 +2917,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The original one-window program rebuilt. Give it an Excel sheet with the captions Species and Count and it calculates the Margalef, Menhinick, Berger-Parker, Simpson and Shannon indices, and the Avalanche Index, which also takes into account how closely the species are related.",
           "facts": [
             "7 indices",
@@ -2931,35 +2931,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "BiologicalDiversity_1.0.0_Setup.exe",
-              "size": "",
+              "size": "2.4 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "BiologicalDiversity.exe",
-              "size": "",
+              "size": "7.7 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "BiologicalDiversity_1.0.0_universal.dmg",
-              "size": "",
+              "size": "4.3 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "BiologicalDiversity_1.0.0_amd64.deb",
-              "size": "",
+              "size": "2.1 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "BiologicalDiversity_1.0.0_offline.zip",
-              "size": "",
+              "size": "0.5 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
