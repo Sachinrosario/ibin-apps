@@ -1,0 +1,3809 @@
+{
+"Acorus calamus": {
+"dna": "Acorus calamus",
+"syn": [
+[
+"Acorus elatus",
+"Salisb.",
+"homotypic"
+],
+[
+"Acorus undulatus",
+"Stokes",
+"homotypic"
+],
+[
+"Calamus aromaticus",
+"Garsault",
+"homotypic"
+],
+[
+"Acorus angustatus",
+"Raf.",
+"heterotypic"
+],
+[
+"Acorus angustifolius",
+"Schott",
+"heterotypic"
+],
+[
+"Acorus aromaticus",
+"Gilib.",
+"heterotypic"
+],
+[
+"Acorus belangeri",
+"Schott",
+"heterotypic"
+],
+[
+"Acorus calamus f. submersa",
+"Glück",
+"heterotypic"
+],
+[
+"Acorus calamus subsp. vulgaris",
+"(L.) Ehrh.",
+"heterotypic"
+],
+[
+"Acorus calamus var. angustifolius",
+"(Schott) Engl.",
+"heterotypic"
+],
+[
+"Acorus calamus var. belangeri",
+"(Schott) Engl.",
+"heterotypic"
+],
+[
+"Acorus calamus var. calamus",
+"",
+"heterotypic"
+],
+[
+"Acorus calamus var. europeus",
+"Raf.",
+"heterotypic"
+],
+[
+"Acorus calamus var. vulgaris",
+"L.",
+"heterotypic"
+],
+[
+"Acorus calamus-aromaticus",
+"Clairv.",
+"heterotypic"
+],
+[
+"Acorus casia",
+"Bertol.",
+"heterotypic"
+],
+[
+"Acorus commersonii",
+"Schott",
+"heterotypic"
+],
+[
+"Acorus europaeus",
+"Dumort.",
+"heterotypic"
+],
+[
+"Acorus flexuosus",
+"Raf.",
+"heterotypic"
+],
+[
+"Acorus floridanus",
+"Raf.",
+"heterotypic"
+],
+[
+"Acorus odoratus",
+"Lam.",
+"heterotypic"
+],
+[
+"Acorus terrestris",
+"Spreng.",
+"heterotypic"
+],
+[
+"Acorus verus",
+"Garsault",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Sweet-Flag",
+"Catalogue of Life"
+],
+[
+"English",
+"beewort",
+"Catalogue of Life"
+],
+[
+"English",
+"Calamus",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+],
+[
+"English",
+"Calamus Root",
+"Catalogue of Life"
+],
+[
+"English",
+"Calamus Sweet Flag",
+"Catalogue of Life"
+],
+[
+"English",
+"Calmus",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Sweet Flag",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Drug Sweetflag",
+"Catalogue of Life"
+],
+[
+"English",
+"Eurasian Sweet-Flag",
+"Catalogue of Life"
+],
+[
+"English",
+"Eurasian Sweetflag",
+"Catalogue of Life"
+],
+[
+"English",
+"European Sweet-flag",
+"Catalogue of Life"
+],
+[
+"English",
+"European sweetflag",
+"Catalogue of Life"
+],
+[
+"English",
+"flag-root",
+"Catalogue of Life"
+],
+[
+"English",
+"Flagroot",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"gladdon",
+"Catalogue of Life"
+],
+[
+"English",
+"Myrtle Flag",
+"Catalogue of Life"
+],
+[
+"English",
+"Myrtle Grass",
+"Catalogue of Life"
+],
+[
+"English",
+"Myrtle Sedge",
+"Catalogue of Life"
+],
+[
+"English",
+"Myrtle-flag",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"old world sweetflag",
+"Catalogue of Life"
+],
+[
+"English",
+"pine root",
+"Catalogue of Life"
+],
+[
+"English",
+"Rat Root",
+"Catalogue of Life"
+],
+[
+"English",
+"single-vein sweetflag",
+"Catalogue of Life"
+],
+[
+"English",
+"Single-veined Sweetflag",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet Calamus",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Sweet Calomel",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet Cane",
+"Catalogue of Life"
+],
+[
+"English",
+"sweet cinnamon",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet Colomel",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet Flag",
+"Catalogue of Life"
+],
+[
+"English",
+"sweet myrtle",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet Rush",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet Sedge",
+"Catalogue of Life"
+],
+[
+"English",
+"sweet segg",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet-Flag",
+"Catalogue of Life"
+],
+[
+"English",
+"Sweet-root",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Sweetflag",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Sweetroot",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Vegetable Calomel",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বচ",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"बच",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಬಜೆ",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"വയമ്പ്",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"बोझो",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"वामनी",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"වදකහ",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"வசம்பு",
+"Catalogue of Life"
+],
+[
+"Urdu",
+"داج قلموس",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 10922,
+"rbcL": 121,
+"matK": 50,
+"ITS": 228,
+"trnH-psbA": 154
+},
+"ncbi_name": "Acorus calamus",
+"bold": 169,
+"checked": "2026-12-25"
+},
+"Agaricus semotus": {
+"dna": "Agaricus semotus",
+"syn": [
+[
+"Fungus semotus",
+"(Fr.) Kuntze",
+"heterotypic"
+],
+[
+"Pratella semota",
+"(Fr.) Gillet",
+"heterotypic"
+],
+[
+"Psalliota semota",
+"(Fr.) Ricken",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Rosy Wood Mushroom",
+"TAXREF"
+]
+],
+"ncbi": {
+"all": 7,
+"rbcL": 0,
+"matK": 0,
+"ITS": 3,
+"trnH-psbA": 0
+},
+"ncbi_name": "Agaricus semotus",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Arisaema jacquemontii": {
+"dna": "Arisaema jacquemontii",
+"syn": [
+[
+"Arisaema cornutum",
+"Schott",
+"heterotypic"
+],
+[
+"Arisaema cylindraceum",
+"Wall. ex Engl.",
+"heterotypic"
+],
+[
+"Arisaema exile",
+"Schott",
+"heterotypic"
+],
+[
+"Arisaema wightii",
+"Schott",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Jacquemont's Cobra Lily",
+"Catalogue of Life"
+],
+[
+"English",
+"Jacquemont's Cobra-Lily",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 8,
+"rbcL": 1,
+"matK": 0,
+"ITS": 0,
+"trnH-psbA": 0
+},
+"ncbi_name": "Arisaema jacquemontii",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Azadirachta indica": {
+"dna": "Azadirachta indica",
+"syn": [
+[
+"Melia indica",
+"(A.Juss.) Brandis",
+"homotypic"
+],
+[
+"Antelaea azadirachta",
+"(L.) Adelb.",
+"heterotypic"
+],
+[
+"Antelaea canescens",
+"Cels ex Heynh.",
+"heterotypic"
+],
+[
+"Antelaea javanica",
+"Gaertn.",
+"heterotypic"
+],
+[
+"Azadirachta indica subsp. vartakii",
+"Kothari, Londhe & N.P.Singh",
+"heterotypic"
+],
+[
+"Azadirachta indica var. minor",
+"Valeton",
+"heterotypic"
+],
+[
+"Azadirachta indica var. siamensis",
+"Valeton",
+"heterotypic"
+],
+[
+"Melia azadirachta",
+"L.",
+"heterotypic"
+],
+[
+"Melia fraxinifolia",
+"Salisb.",
+"heterotypic"
+],
+[
+"Melia hasskarlii",
+"K.Koch",
+"heterotypic"
+],
+[
+"Melia parviflora",
+"Moon",
+"heterotypic"
+],
+[
+"Melia pinnata",
+"Stokes",
+"heterotypic"
+],
+[
+"Melia japonica",
+"Hassk.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian lilac",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"Indian-lilac",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Neem",
+"Saidabad Water Treatment Plant Project, Phase III"
+],
+[
+"English",
+"Neem Tree",
+"Catalogue of Life"
+],
+[
+"English",
+"nimtree",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Serowe-Palapye",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"নিম",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"Nimgach",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"Limdo",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"કડવો લીમડો",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"લીમડો",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Balnimb",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Neem",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Hindi",
+"nimba",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"नीम",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"Kahi-beyu",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಬೆವು",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"Aryaveppu",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Marathi",
+"Nimb",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"कडूनींब",
+"Catalogue of Life"
+],
+[
+"Odia",
+"ନିମ୍ବ",
+"Catalogue of Life"
+],
+[
+"Punjabi",
+"ਨਿੰਮ",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"निम्बः",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"කොහොඹ",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"Vepa, Veppu",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Tamil",
+"வேம்பு",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"వేప చెట్టు",
+"Catalogue of Life"
+],
+[
+"Urdu",
+"نیم",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1295,
+"rbcL": 58,
+"matK": 36,
+"ITS": 39,
+"trnH-psbA": 18
+},
+"ncbi_name": "Azadirachta indica",
+"bold": 37,
+"checked": "2026-12-25"
+},
+"Buddleja asiatica": {
+"dna": "Buddleja asiatica",
+"syn": [
+[
+"Buddleja acuminatissima",
+"Blume",
+"heterotypic"
+],
+[
+"Buddleja amentacea",
+"Kraenzl.",
+"heterotypic"
+],
+[
+"Buddleja arfakensis",
+"Kaneh. & Hatus.",
+"heterotypic"
+],
+[
+"Buddleja asiatica var. brevicuspe",
+"Koord.",
+"heterotypic"
+],
+[
+"Buddleja asiatica var. densiflora",
+"(Blume) Koord. & Valeton",
+"heterotypic"
+],
+[
+"Buddleja asiatica var. salicina",
+"(Lam.) Koord. & Valeton",
+"heterotypic"
+],
+[
+"Buddleja asiatica var. sundaica",
+"(Blume) Koord. & Valeton",
+"heterotypic"
+],
+[
+"Buddleja densiflora",
+"Blume",
+"heterotypic"
+],
+[
+"Buddleja discolor",
+"Roth",
+"heterotypic"
+],
+[
+"Buddleja neemda var. philippensis",
+"Cham. & Schltdl.",
+"heterotypic"
+],
+[
+"Buddleja salicina",
+"Lam.",
+"heterotypic"
+],
+[
+"Buddleja salicina var. salicina",
+"",
+"heterotypic"
+],
+[
+"Buddleja serrulata",
+"Roth",
+"heterotypic"
+],
+[
+"Buddleja subserrata",
+"Buch.-Ham. ex D.Don",
+"heterotypic"
+],
+[
+"Buddleja sundaica",
+"Blume",
+"heterotypic"
+],
+[
+"Vitex esquirolii",
+"H.Lév.",
+"heterotypic"
+],
+[
+"Buddleja neemda",
+"Buch.-Ham. ex Roxb.",
+"heterotypic"
+],
+[
+"Buddleja virgata",
+"Blanco",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asiatic butterfly-bush",
+"Catalogue of Life"
+],
+[
+"English",
+"Dog tail",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"dogtail",
+"The Integrated Taxonomic Information System"
+]
+],
+"ncbi": {
+"all": 49,
+"rbcL": 18,
+"matK": 15,
+"ITS": 14,
+"trnH-psbA": 1
+},
+"ncbi_name": "Buddleja asiatica",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Cassia fistula": {
+"dna": "Cassia fistula",
+"syn": [
+[
+"Bactyrilobium fistula",
+"(L.) Willd.",
+"homotypic"
+],
+[
+"Cathartocarpus fistula",
+"(L.) Pers.",
+"homotypic"
+],
+[
+"Cassia bonplandiana",
+"DC.",
+"heterotypic"
+],
+[
+"Cassia fistula var. ovata",
+"DC.",
+"heterotypic"
+],
+[
+"Cassia fistuloides",
+"Collad.",
+"heterotypic"
+],
+[
+"Cassia rhombifolia",
+"Roxb.",
+"heterotypic"
+],
+[
+"Cathartocarpus excelsus",
+"G.Don",
+"heterotypic"
+],
+[
+"Cathartocarpus fistuloides",
+"(Collad.) G.Don",
+"heterotypic"
+],
+[
+"Cathartocarpus rhombifolius",
+"(Roxb.) G.Don",
+"heterotypic"
+],
+[
+"Cassia excelsa",
+"Kunth",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Golden Rain",
+"Catalogue of Life"
+],
+[
+"English",
+"Golden Shower",
+"TAXREF"
+],
+[
+"English",
+"Golden Shower Tree",
+"Catalogue of Life"
+],
+[
+"English",
+"golden-rain",
+"World Register of Marine Species"
+],
+[
+"English",
+"Indian Laburnum",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian-laburnum",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Liquorice Plant",
+"Catalogue of Life"
+],
+[
+"English",
+"pudding pipe tree",
+"World Register of Marine Species"
+],
+[
+"English",
+"Purging Cassia",
+"Catalogue of Life"
+],
+[
+"English",
+"purging fistula",
+"World Register of Marine Species"
+],
+[
+"English",
+"Trommelstok",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"সোণাৰু",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"ગરમાળો",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Amaltas",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"अमलतास",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಕಕ್ಕೆ ಗಿಡ",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಕಹಿಬೆರೆ",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"കണിക്കൊന്ന",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"बहावा",
+"Catalogue of Life"
+],
+[
+"Odia",
+"ସୁନାର ପୋଡା",
+"Catalogue of Life"
+],
+[
+"Punjabi",
+"ਅਮਲਤਾਸ",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"अरग्वदवृक्षः",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"ඇහැළ",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கொன்றை",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"சரக்கொன்றை",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"రేళ్ల చెట్టు",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 136,
+"rbcL": 37,
+"matK": 28,
+"ITS": 39,
+"trnH-psbA": 19
+},
+"ncbi_name": "Cassia fistula",
+"bold": 26,
+"checked": "2026-12-25"
+},
+"Cinnamomum cassia": {
+"dna": "Cinnamomum cassia",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 94,
+"rbcL": 10,
+"matK": 9,
+"ITS": 25,
+"trnH-psbA": 13
+},
+"ncbi_name": "Cinnamomum cassia",
+"bold": null,
+"checked": "2026-12-25"
+},
+"Clerodendrum colebrookeanum": {
+"dna": "Clerodendrum colebrookeanum",
+"syn": [
+[
+"Clerodendrum colebrookeanum var. denticulatum",
+"C.B.Clarke",
+"heterotypic"
+],
+[
+"Clerodendrum colebrookeanum var. henryanum",
+"Moldenke",
+"heterotypic"
+],
+[
+"Clerodendrum glandulosum",
+"Colebr. ex Wall.",
+"heterotypic"
+],
+[
+"Clerodendrum ixoriflorum",
+"Hassk.",
+"heterotypic"
+],
+[
+"Clerodendrum microcalyx",
+"Ridl.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"East Indian glory bower",
+"Catalogue of Life"
+],
+[
+"English",
+"Eastern Glorybower",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"নেফাফু",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"rbcL": 4,
+"matK": 1,
+"ITS": 1,
+"trnH-psbA": 0
+},
+"ncbi_name": "Clerodendrum glandulosum",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Coptis teeta": {
+"dna": "Coptis teeta",
+"syn": [
+[
+"Coptis teeta subsp. lohitensis",
+"Pandit & Babu",
+"heterotypic"
+],
+[
+"Coptis teetoides",
+"C.Y.Cheng",
+"heterotypic"
+],
+[
+"Helleborus teeta",
+"Baill.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"goldthread",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Indian goldthread",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Yunnan goldthread",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 155,
+"rbcL": 24,
+"matK": 23,
+"ITS": 46,
+"trnH-psbA": 8
+},
+"ncbi_name": "Coptis teeta",
+"bold": 29,
+"checked": "2026-12-25"
+},
+"Dalbergia pinnata": {
+"dna": "Dalbergia pinnata",
+"syn": [
+[
+"Derris pinnata",
+"Lour.",
+"homotypic"
+],
+[
+"Amerimnon pinnatum",
+"(Lour.) Kuntze",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 40,
+"rbcL": 12,
+"matK": 9,
+"ITS": 16,
+"trnH-psbA": 5
+},
+"ncbi_name": "Dalbergia pinnata",
+"bold": 9,
+"checked": "2026-12-25"
+},
+"Drymaria cordata": {
+"dna": "Drymaria cordata",
+"syn": [],
+"cm": [
+[
+"English",
+"chickweed",
+"The Integrated Taxonomic Information System"
+],
+[
+"English",
+"drymaria",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"tropical chickweed",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"West Indian chickweed",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"West Indian chickweed, Heartleaf drymary, West Indian Drymary,Tropical chickweed, Chickweed",
+"TAXREF"
+],
+[
+"English",
+"White Snow",
+"Catalogue of Life"
+],
+[
+"English",
+"Whitesnow",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+]
+],
+"ncbi": {
+"all": 21,
+"rbcL": 9,
+"matK": 5,
+"ITS": 6,
+"trnH-psbA": 1
+},
+"ncbi_name": "Drymaria cordata",
+"bold": 6,
+"checked": "2026-12-25"
+},
+"Emblica officinalis": {
+"dna": "Emblica officinalis",
+"syn": [
+[
+"Cicca emblica",
+"(L.) Kurz",
+"heterotypic"
+],
+[
+"Cicca macrocarpa",
+"Kurz",
+"heterotypic"
+],
+[
+"Diasperus emblica",
+"(L.) Kuntze",
+"heterotypic"
+],
+[
+"Diasperus pomifer",
+"(Hook.fil.) Kuntze",
+"heterotypic"
+],
+[
+"Dichelactina nodicaulis",
+"Hance",
+"heterotypic"
+],
+[
+"Emblica arborea",
+"Raf.",
+"heterotypic"
+],
+[
+"Phyllanthus emblica",
+"L.",
+"heterotypic"
+],
+[
+"Phyllanthus glomeratus",
+"Roxb. ex Benth.",
+"heterotypic"
+],
+[
+"Phyllanthus mairei",
+"H.Lév.",
+"heterotypic"
+],
+[
+"Phyllanthus mimosifolius",
+"Salisb.",
+"heterotypic"
+],
+[
+"Phyllanthus pomifer",
+"Hook.fil.",
+"heterotypic"
+],
+[
+"Phyllanthus taxifolius",
+"D.Don",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Emblic",
+"TAXREF"
+],
+[
+"English",
+"emblic myrobalan",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Indian Gooseberry",
+"The IUCN Red List of Threatened Species"
+],
+[
+"English",
+"Indian-gooseberry",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"Sanskrit",
+"Amla",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Urdu",
+"Amla",
+"The IUCN Red List of Threatened Species"
+]
+],
+"ncbi": {
+"all": 186,
+"rbcL": 29,
+"matK": 22,
+"ITS": 53,
+"trnH-psbA": 4
+},
+"ncbi_name": "Emblica officinalis",
+"bold": 31,
+"checked": "2026-12-25"
+},
+"Flacourtia jangomas": {
+"dna": "Flacourtia jangomas",
+"syn": [
+[
+"Flacourtia jangomas",
+"(Lour.) Steud.",
+"homotypic"
+],
+[
+"Rumea jangomas",
+"(Lour.) Spreng.",
+"homotypic"
+],
+[
+"Stigmarota jangomas",
+"Lour.",
+"homotypic"
+],
+[
+"Xylosma borneensis",
+"Ridl.",
+"heterotypic"
+],
+[
+"Flacourtia cataphracta",
+"Roxb. ex Willd.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"greater krekup",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian Plum",
+"TAXREF"
+],
+[
+"English",
+"Indian-plum",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"runeala-plum",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+]
+],
+"ncbi": {
+"all": 39,
+"rbcL": 6,
+"matK": 3,
+"ITS": 2,
+"trnH-psbA": 1
+},
+"ncbi_name": "Flacourtia jangomas",
+"bold": 2,
+"checked": "2026-12-25"
+},
+"Garcinia sopsopia": {
+"dna": "Garcinia sopsopia",
+"syn": [
+[
+"Oxycarpus sopsopia",
+"Buch.-Ham.",
+"homotypic"
+],
+[
+"Garcinia bhumicowa",
+"Roxb. ex Wall.",
+"heterotypic"
+],
+[
+"Garcinia bobee-cowa",
+"Choisy",
+"heterotypic"
+],
+[
+"Garcinia mckeaniana",
+"Craib",
+"heterotypic"
+],
+[
+"Garcinia paniculata",
+"Roxb.",
+"heterotypic"
+],
+[
+"Garcinia paniculata",
+"(G.Don) Roxb.",
+"heterotypic"
+],
+[
+"Garcinia rhumicowa",
+"Choisy",
+"heterotypic"
+],
+[
+"Stalagmitis boobicowa",
+"G.Don",
+"heterotypic"
+],
+[
+"Stalagmitis paniculata",
+"G.Don",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Garcinia sopsopia",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Gonostegia triandra": {
+"dna": "Gonostegia triandra",
+"syn": [
+[
+"Hyrtanandra triandra",
+"(Blume) Miq.",
+"homotypic"
+],
+[
+"Pouzolzia triandra",
+"(Blume) Blume",
+"homotypic"
+],
+[
+"Urtica triandra",
+"Blume",
+"homotypic"
+],
+[
+"Driessenia sinensis",
+"H.Lév.",
+"heterotypic"
+],
+[
+"Gonostegia bennettiana",
+"(Wight) Pusalkar & Ingle",
+"heterotypic"
+],
+[
+"Gonostegia bennettiana var. acuta",
+"(Wight) Pusalkar & Ingle",
+"heterotypic"
+],
+[
+"Gonostegia bennettiana var. longifolia",
+"(Wight) Pusalkar & Ingle",
+"heterotypic"
+],
+[
+"Gonostegia bennettiana var. mysorensis",
+"(Wight) Pusalkar & Ingle",
+"heterotypic"
+],
+[
+"Gonostegia bennettiana var. tomentosa",
+"Wight",
+"heterotypic"
+],
+[
+"Gonostegia gardneri",
+"(Wight) Pusalkar & Ingle",
+"heterotypic"
+],
+[
+"Gonostegia hirta",
+"(Hassk.) Miq.",
+"heterotypic"
+],
+[
+"Gonostegia hirta var. tenggerensis",
+"Hochr.",
+"heterotypic"
+],
+[
+"Gonostegia integrifolia",
+"(Dalzell) Pusalkar & Ingle",
+"heterotypic"
+],
+[
+"Gonostegia integrifolia",
+"(Dalzell) Miq.",
+"heterotypic"
+],
+[
+"Gonostegia quinquenervis",
+"(Benn.) Miq.",
+"heterotypic"
+],
+[
+"Hyrtanandra hirta",
+"(Blume) Miq.",
+"heterotypic"
+],
+[
+"Hyrtanandra hirta var. bennettiana",
+"(Wight) Thwaites",
+"heterotypic"
+],
+[
+"Hyrtanandra hirta var. gardneriana",
+"(Wight) Thwaites",
+"heterotypic"
+],
+[
+"Hyrtanandra lythroides",
+"(F.Muell.) F.Muell.",
+"heterotypic"
+],
+[
+"Hyrtanandra pouzolzia",
+"F.Muell.",
+"heterotypic"
+],
+[
+"Memorialis dalzellii",
+"Wedd.",
+"heterotypic"
+],
+[
+"Memorialis hirta",
+"(Blume) Wedd.",
+"heterotypic"
+],
+[
+"Memorialis hispida",
+"Buch.-Ham. ex Wall.",
+"heterotypic"
+],
+[
+"Memorialis hispida var. bennettiana",
+"(Wight) Wedd.",
+"heterotypic"
+],
+[
+"Memorialis hispida var. gardneriana",
+"(Wight) Wedd.",
+"heterotypic"
+],
+[
+"Memorialis integrifolia",
+"(Dalzell) Wedd.",
+"heterotypic"
+],
+[
+"Memorialis integrifolia var. pubescens",
+"Griseb.",
+"heterotypic"
+],
+[
+"Memorialis lythroides",
+"F.Muell.",
+"heterotypic"
+],
+[
+"Memorialis mysorensis",
+"(Wight) Wedd.",
+"heterotypic"
+],
+[
+"Memorialis quinquenervis",
+"Buch.-Ham. ex Wall.",
+"heterotypic"
+],
+[
+"Phenax tomentosa",
+"Wight ex Wedd.",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. acuta",
+"Fischer",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. gardneriana",
+"(Wight) Hook.fil.",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. macrophylla",
+"Hook.fil.",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. mysorensis",
+"(Wight) Hook.fil.",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. ovalifolia",
+"(Wight) Hook.fil.",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. quadrialata",
+"(Wight) Hook.fil.",
+"heterotypic"
+],
+[
+"Pouzolzia bennettiana var. tomentosa",
+"(Wight) Hook.fil.",
+"heterotypic"
+],
+[
+"Pouzolzia gardneri",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia gardneriana",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia heterocarpa",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia hirta",
+"(Blume) Hassk.",
+"heterotypic"
+],
+[
+"Pouzolzia hirta var. lythroides",
+"(F.Muell.) Domin",
+"heterotypic"
+],
+[
+"Pouzolzia hirta var. quinquenervis",
+"(Benn.) Domin",
+"heterotypic"
+],
+[
+"Pouzolzia hispida",
+"Benn.",
+"heterotypic"
+],
+[
+"Pouzolzia huegeliana",
+"Blume",
+"heterotypic"
+],
+[
+"Pouzolzia huegeliana var. ovalifolia",
+"(Wight) M.R.Almeida",
+"heterotypic"
+],
+[
+"Pouzolzia integrifolia",
+"Dalzell",
+"heterotypic"
+],
+[
+"Pouzolzia lucida",
+"Hassk.",
+"heterotypic"
+],
+[
+"Pouzolzia lythroides",
+"F.Muell.",
+"heterotypic"
+],
+[
+"Pouzolzia mysorensis",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia obscura",
+"Blume",
+"heterotypic"
+],
+[
+"Pouzolzia ovalifolia",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia quadrialata",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia quinquenervis",
+"Benn.",
+"heterotypic"
+],
+[
+"Pouzolzia sponiifolia",
+"Schltdl. ex Blume",
+"heterotypic"
+],
+[
+"Pouzolzia tomentosa",
+"Wight",
+"heterotypic"
+],
+[
+"Pouzolzia wightii var. longifolia",
+"Hook.fil.",
+"heterotypic"
+],
+[
+"Urtica quinquenervis",
+"Wall.",
+"heterotypic"
+],
+[
+"Urtica hirta",
+"Blume",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 36,
+"rbcL": 14,
+"matK": 9,
+"ITS": 12,
+"trnH-psbA": 3
+},
+"ncbi_name": "Pouzolzia hirta",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Hymenodictyon orixense": {
+"dna": "Hymenodictyon orixense",
+"syn": [
+[
+"Cinchona orixensis",
+"Roxb.",
+"homotypic"
+],
+[
+"Benteca rheedei",
+"Roem. & Schult.",
+"heterotypic"
+],
+[
+"Cinchona excelsa",
+"Roxb.",
+"heterotypic"
+],
+[
+"Cinchona thyrsiflora",
+"Roxb.",
+"heterotypic"
+],
+[
+"Hymenodictyon excelsum",
+"(Roxb.) Wall.",
+"heterotypic"
+],
+[
+"Hymenodictyon excelsum var. canescens",
+"Pierre ex Pit.",
+"heterotypic"
+],
+[
+"Hymenodictyon excelsum var. subglabrum",
+"Pierre ex Pit.",
+"heterotypic"
+],
+[
+"Hymenodictyon excelsum var. velutinum",
+"Pierre ex Pit.",
+"heterotypic"
+],
+[
+"Hymenodictyon rheedei",
+"(Roem. & Schult.) M.R.Almeida & S.M.Almeida",
+"heterotypic"
+],
+[
+"Hymenodictyon thyrsiflorum",
+"Wall.",
+"heterotypic"
+],
+[
+"Hymenodictyon utile",
+"Wight",
+"heterotypic"
+],
+[
+"Exostema philippicum",
+"Schult.",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 11,
+"rbcL": 3,
+"matK": 0,
+"ITS": 1,
+"trnH-psbA": 0
+},
+"ncbi_name": "Hymenodictyon orixense",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Kaempferia rotunda": {
+"dna": "Kaempferia rotunda",
+"syn": [
+[
+"Kaempferia bhucampac",
+"Jones",
+"homotypic"
+],
+[
+"Kaempferia longa",
+"Jacq.",
+"heterotypic"
+],
+[
+"Kaempferia versicolor",
+"Salisb.",
+"heterotypic"
+],
+[
+"Zerumbet zeylanica",
+"Garsault",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Kaempferia",
+"TAXREF"
+],
+[
+"English",
+"resurrection-lily",
+"Catalogue of Life"
+],
+[
+"English",
+"tropical-crocus",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+]
+],
+"ncbi": {
+"all": 140,
+"rbcL": 15,
+"matK": 22,
+"ITS": 42,
+"trnH-psbA": 23
+},
+"ncbi_name": "Kaempferia rotunda",
+"bold": 23,
+"checked": "2026-12-25"
+},
+"Lepisanthes rubiginosa": {
+"dna": "Lepisanthes rubiginosa",
+"syn": [
+[
+"Erioglossum rubiginosum",
+"(Roxb.) Blume",
+"homotypic"
+],
+[
+"Moulinsia rubiginosa",
+"(Roxb.) G.Don",
+"homotypic"
+],
+[
+"Pancovia rubiginosa",
+"(Roxb.) Baill. ex F.Muell.",
+"homotypic"
+],
+[
+"Pancovia rubiginosa",
+"(Roxb.) Baill. ex Kurz",
+"homotypic"
+],
+[
+"Sapindus rubiginosus",
+"Roxb.",
+"homotypic"
+],
+[
+"Cupaniopsis godefroyi",
+"Guillaumin",
+"heterotypic"
+],
+[
+"Erioglossum cuneifolium",
+"Blume",
+"heterotypic"
+],
+[
+"Erioglossum edule",
+"Blume",
+"heterotypic"
+],
+[
+"Erioglossum edule var. album",
+"Blume",
+"heterotypic"
+],
+[
+"Erioglossum edule var. fraxinifolium",
+"(DC.) Blume",
+"heterotypic"
+],
+[
+"Erioglossum edule var. subcorymbosum",
+"Blume",
+"heterotypic"
+],
+[
+"Erioglossum rubiginosum",
+"Radlk.",
+"heterotypic"
+],
+[
+"Erioglossum rubiginosum var. villosum",
+"Gagnep.",
+"heterotypic"
+],
+[
+"Lepisanthes balansaeana",
+"Gagnep.",
+"heterotypic"
+],
+[
+"Lepisanthes hirta",
+"Ridl.",
+"heterotypic"
+],
+[
+"Moulinsia cupanioides",
+"Cambess.",
+"heterotypic"
+],
+[
+"Sapindus alternifolius",
+"Buch.-Ham. ex Wight & Arn.",
+"heterotypic"
+],
+[
+"Uitenia edulis",
+"Steud.",
+"heterotypic"
+],
+[
+"Uitenia stilaginea",
+"Noronha ex Miq.",
+"heterotypic"
+],
+[
+"Vitenia edulis",
+"(Blume) Steud.",
+"heterotypic"
+],
+[
+"Vitenia stilaginea",
+"Noronha ex Cambess.",
+"heterotypic"
+],
+[
+"Sapindus edulis",
+"Blume",
+"heterotypic"
+],
+[
+"Sapindus fraxinifolius",
+"DC.",
+"heterotypic"
+],
+[
+"Sapindus longifolius",
+"Buch.-Ham. ex Wight & Arn.",
+"heterotypic"
+],
+[
+"Sapindus pinnatus",
+"Roxb. ex Hiern",
+"heterotypic"
+]
+],
+"cm": [
+[
+"Bengali",
+"হরিণা",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"ఇషిరాసి",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"rbcL": 5,
+"matK": 5,
+"ITS": 4,
+"trnH-psbA": 1
+},
+"ncbi_name": "Lepisanthes rubiginosa",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Mimusops elengi": {
+"dna": "Mimusops elengi",
+"syn": [
+[
+"Kaukenia elengi",
+"(L.) Kuntze",
+"homotypic"
+],
+[
+"Imbricaria perroudii",
+"Montrouz.",
+"heterotypic"
+],
+[
+"Kaukenia javensis",
+"(Burck) Kuntze",
+"heterotypic"
+],
+[
+"Kaukenia timorensis",
+"(Burck) Kuntze",
+"heterotypic"
+],
+[
+"Mimusops elengi f. longepedunculata",
+"(Bruck) H.J.Lam",
+"heterotypic"
+],
+[
+"Mimusops elengi var. longepedunculata",
+"Bruck",
+"heterotypic"
+],
+[
+"Mimusops elengi var. parvifolia",
+"(R.Br.) H.J.Lam",
+"heterotypic"
+],
+[
+"Mimusops javensis",
+"Burck",
+"heterotypic"
+],
+[
+"Mimusops laevis",
+"Wall.",
+"heterotypic"
+],
+[
+"Mimusops latericia",
+"Elmer",
+"heterotypic"
+],
+[
+"Mimusops timorensis",
+"Burck",
+"heterotypic"
+],
+[
+"Manilkara parvifolia",
+"(R.Br.) Dubard",
+"heterotypic"
+],
+[
+"Mimusops erythroxylon",
+"Llanos ex Fern.-Vill.",
+"heterotypic"
+],
+[
+"Mimusops lucida",
+"Poir.",
+"heterotypic"
+],
+[
+"Mimusops parvifolia",
+"R.Br.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bulletwood",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian medlar",
+"Catalogue of Life"
+],
+[
+"English",
+"medlar",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Pagade tree's",
+"Catalogue of Life"
+],
+[
+"English",
+"Spanish Cherry",
+"Catalogue of Life"
+],
+[
+"English",
+"Spanish-cherry",
+"Catalogue of Life"
+],
+[
+"English",
+"Tanjongtree",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"Bakul",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"Barsoli",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Maulsari",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"Baaglu",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"Pagadi mara",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"Ranjal",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"Renje-mara",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"Bakulam",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Malayalam",
+"Elenji",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Malayalam",
+"Mukura",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Marathi",
+"Bacul",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"Wayoli",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"Lankaasaani",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"Maulasari",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"Vakul pushpa",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"Magadam",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"Magizhamboo",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"Mahila",
+"Catalogue of Life"
+],
+[
+"Urdu",
+"Kirakulia",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 42,
+"rbcL": 12,
+"matK": 6,
+"ITS": 8,
+"trnH-psbA": 4
+},
+"ncbi_name": "Mimusops elengi",
+"bold": 11,
+"checked": "2026-12-25"
+},
+"Mussaenda roxburghii": {
+"dna": "Mussaenda roxburghii",
+"syn": [
+[
+"Menestoria tocoyenae",
+"DC.",
+"heterotypic"
+],
+[
+"Ucriana wallichii",
+"D.Dietr.",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"rbcL": 3,
+"matK": 1,
+"ITS": 0,
+"trnH-psbA": 1
+},
+"ncbi_name": "Mussaenda roxburghii",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Nymphaea lotus": {
+"dna": "Nymphaea lotus",
+"syn": [
+[
+"Castalia lotus",
+"(L.) Tratt.",
+"homotypic"
+],
+[
+"Leuconymphaea lotus",
+"(L.) Kuntze",
+"homotypic"
+],
+[
+"Castalia edulis",
+"Salisb.",
+"heterotypic"
+],
+[
+"Castalia mystica",
+"Salisb.",
+"heterotypic"
+],
+[
+"Castalia sacra",
+"Salisb.",
+"heterotypic"
+],
+[
+"Castalia thermalis",
+"(DC.) Simonk.",
+"heterotypic"
+],
+[
+"Nymphaea acutidens",
+"Peter",
+"heterotypic"
+],
+[
+"Nymphaea aegyptiaca",
+"Opiz",
+"heterotypic"
+],
+[
+"Nymphaea boucheana",
+"Planch.",
+"heterotypic"
+],
+[
+"Nymphaea coteka",
+"Roxb. ex Salisb.",
+"heterotypic"
+],
+[
+"Nymphaea dentata",
+"Schumach. & Thonn.",
+"heterotypic"
+],
+[
+"Nymphaea edulis",
+"(Salisb.) DC.",
+"heterotypic"
+],
+[
+"Nymphaea esculenta",
+"Roxb.",
+"heterotypic"
+],
+[
+"Nymphaea fragrantissima",
+"Welw. ex Casp.",
+"heterotypic"
+],
+[
+"Nymphaea hypotricha",
+"Peter",
+"heterotypic"
+],
+[
+"Nymphaea leucantha",
+"Peter",
+"heterotypic"
+],
+[
+"Nymphaea liberiensis",
+"A.Chev.",
+"heterotypic"
+],
+[
+"Nymphaea lotus var. parviflora",
+"Peter",
+"heterotypic"
+],
+[
+"Nymphaea lotus var. rogeonii",
+"A.Chev.",
+"heterotypic"
+],
+[
+"Nymphaea lotus var. thermalis",
+"(DC.) Tuzson",
+"heterotypic"
+],
+[
+"Nymphaea ortgiesiana",
+"Planch.",
+"heterotypic"
+],
+[
+"Nymphaea reichardiana",
+"F.Hoffm.",
+"heterotypic"
+],
+[
+"Nymphaea thermalis",
+"DC.",
+"heterotypic"
+],
+[
+"Nymphaea zenkeri",
+"Gilg",
+"heterotypic"
+],
+[
+"Nymphaea sagittata",
+"Edgew.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Egyptian Lily",
+"Catalogue of Life"
+],
+[
+"English",
+"Egyptian lotus",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Egyptian Water Lily",
+"Catalogue of Life"
+],
+[
+"English",
+"Egyptian water-lily",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Egyptian white water-lily",
+"Catalogue of Life"
+],
+[
+"English",
+"Lotus Lily",
+"Catalogue of Life"
+],
+[
+"English",
+"Night Waterlily",
+"Catalogue of Life"
+],
+[
+"English",
+"Scared Lotus",
+"Catalogue of Life"
+],
+[
+"English",
+"tiger lotus",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Water Lily",
+"Catalogue of Life"
+],
+[
+"English",
+"White Egyptian Lotus",
+"TAXREF"
+],
+[
+"English",
+"White lotus",
+"Catalogue of Life"
+],
+[
+"English",
+"White water-lily",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 187,
+"rbcL": 7,
+"matK": 6,
+"ITS": 53,
+"trnH-psbA": 2
+},
+"ncbi_name": "Nymphaea lotus",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Pandanus odorifer": {
+"dna": "Pandanus odorifer",
+"syn": [
+[
+"Keura odorifera",
+"Forssk.",
+"homotypic"
+],
+[
+"Pandanus verus",
+"Rumph. ex Kurz",
+"homotypic"
+],
+[
+"Athrodactylis spinosa",
+"J.R.Forst. & G.Forst.",
+"heterotypic"
+],
+[
+"Hasskarlia leucacantha",
+"Walp.",
+"heterotypic"
+],
+[
+"Keura odora",
+"Thunb.",
+"heterotypic"
+],
+[
+"Marquartia leucacantha",
+"Hassk.",
+"heterotypic"
+],
+[
+"Pandanus adduensis",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus albibracteatus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus alloios",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus ambiglaucus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus blancoi",
+"Kunth",
+"heterotypic"
+],
+[
+"Pandanus boryi",
+"Gaudich.",
+"heterotypic"
+],
+[
+"Pandanus carnosus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus chelyon",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus fascicularis",
+"Lam.",
+"heterotypic"
+],
+[
+"Pandanus fosbergii",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus globosus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus hartmanii",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus hendersonii",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus hueensis",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus impar",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus inclinatus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus incrassatus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus integriapicis",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus intraconicus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus karikayo",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus leucanthus",
+"Hassk.",
+"heterotypic"
+],
+[
+"Pandanus linnaei",
+"Gaudich.",
+"heterotypic"
+],
+[
+"Pandanus linnaei f. philippinensis",
+"Martelli",
+"heterotypic"
+],
+[
+"Pandanus linnei",
+"Schaedtler",
+"heterotypic"
+],
+[
+"Pandanus loureiroi",
+"Gaudich.",
+"heterotypic"
+],
+[
+"Pandanus maldivecus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus obtusus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus f. vietnamensis",
+"(H.St.John) B.C.Stone",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus var. borneensis",
+"(Martelli) B.C.Stone",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus var. hueensis",
+"(H.St.John) B.C.Stone",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus var. loureiroi",
+"(Gaudich.) Martelli",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus var. sarawakensis",
+"(Martelli) B.C.Stone",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus var. sinensis",
+"(Warb.) Kaneh.",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus var. triceps",
+"B.C.Stone",
+"heterotypic"
+],
+[
+"Pandanus odorifer f. rubricoloratus",
+"(H.St.John) B.C.Stone",
+"heterotypic"
+],
+[
+"Pandanus phamhoangii",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus projectens",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus remotus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus reversispiralis",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus rheedei",
+"Gaudich.",
+"heterotypic"
+],
+[
+"Pandanus rubricoloratus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus samak",
+"Hassk.",
+"heterotypic"
+],
+[
+"Pandanus semiorbicularis",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus sinensis",
+"(Warb.) Martelli",
+"heterotypic"
+],
+[
+"Pandanus smitinandii",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus subcarnosus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus subcubicus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus subulatus",
+"H.St.John",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. borneensis",
+"Martelli",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. ferreus",
+"Y.Kimura",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. liukiuensis",
+"Warb.",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. loureiroi",
+"(Gaudich.) Martelli",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. samak",
+"(Hassk.) Warb.",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. sarawakensis",
+"Martelli",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. sinensis",
+"Warb.",
+"heterotypic"
+],
+[
+"Pandanus tectorius var. utinensis",
+"Masam.",
+"heterotypic"
+],
+[
+"Pandanus verus var. flaccidus",
+"Kurz",
+"heterotypic"
+],
+[
+"Pandanus verus var. littoralis",
+"Kurz",
+"heterotypic"
+],
+[
+"Pandanus vietnamensis",
+"H.St.John",
+"heterotypic"
+],
+[
+"Bromelia sylvestris",
+"Burm.f.",
+"heterotypic"
+],
+[
+"Pandanus odoratissimus",
+"L.f.",
+"heterotypic"
+],
+[
+"Pandanus odoratus",
+"Salisb.",
+"heterotypic"
+],
+[
+"Pandanus rumphii",
+"Gaudich.",
+"heterotypic"
+],
+[
+"Pandanus spiralis",
+"Blanco",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Screw-pine",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"কেতেকী ফুল",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"केतकी",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"केवड़ा",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಕೇದಗೆ",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"പാൻഡനസ് ഓഡറിഫർ",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"केवडा",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கைதை",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 17,
+"rbcL": 4,
+"matK": 5,
+"ITS": 0,
+"trnH-psbA": 1
+},
+"ncbi_name": "Pandanus odorifer",
+"bold": 2,
+"checked": "2026-12-25"
+},
+"Pinanga gracilis": {
+"dna": "Pinanga gracilis",
+"syn": [
+[
+"Nenga gracilis",
+"(Blume) Becc.",
+"homotypic"
+],
+[
+"Pinanga patula var. gracilis",
+"(Blume) Scheff.",
+"homotypic"
+],
+[
+"Seaforthia gracilis",
+"(Blume) Mart.",
+"homotypic"
+],
+[
+"Areca gracilis",
+"Roxb.",
+"homotypic"
+],
+[
+"Areca gracilis",
+"Buch.-Ham.",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Pinanga gracilis",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Prunus domestica": {
+"dna": "Prunus domestica",
+"syn": [],
+"cm": [
+[
+"English",
+"Bullace plum",
+"Catalogue of Life"
+],
+[
+"English",
+"common plum",
+"Catalogue of Life"
+],
+[
+"English",
+"Damson plum",
+"Catalogue of Life"
+],
+[
+"English",
+"European Plum",
+"TAXREF"
+],
+[
+"English",
+"Gage",
+"Catalogue of Life"
+],
+[
+"English",
+"Gardalu",
+"Catalogue of Life"
+],
+[
+"English",
+"Garden plum",
+"Catalogue of Life"
+],
+[
+"English",
+"Greengage",
+"Catalogue of Life"
+],
+[
+"English",
+"Plum",
+"Catalogue of Life"
+],
+[
+"English",
+"Prune plum",
+"Catalogue of Life"
+],
+[
+"English",
+"prunier",
+"The IUCN Red List of Threatened Species"
+],
+[
+"English",
+"Wild Plum",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Yellow plum",
+"Catalogue of Life"
+],
+[
+"English",
+"Zwispeln",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"আলু বোখারা",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"alubukhara",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"आलुबखडा",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 368,
+"rbcL": 32,
+"matK": 36,
+"ITS": 16,
+"trnH-psbA": 20
+},
+"ncbi_name": "Prunus domestica",
+"bold": 42,
+"checked": "2026-12-25"
+},
+"Rauvolfia serpentina": {
+"dna": "Rauvolfia serpentina",
+"syn": [
+[
+"Ophioxylon serpentinum",
+"L.",
+"homotypic"
+],
+[
+"Ophioxylon album",
+"Gaertn.",
+"heterotypic"
+],
+[
+"Ophioxylon obversum",
+"Miq.",
+"heterotypic"
+],
+[
+"Ophioxylon salutiferum",
+"Salisb.",
+"heterotypic"
+],
+[
+"Ophioxylon trifoliatum",
+"Gaertn.",
+"heterotypic"
+],
+[
+"Rauvolfia serpentina var. obversa",
+"(Miq.) Bakh.fil.",
+"heterotypic"
+],
+[
+"Rauvolfia trifoliata",
+"(Gaertn.) Baill.",
+"heterotypic"
+],
+[
+"Rauvolfia obversa",
+"(Miq.) Baill.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"ajmaline",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Indian Snakeroot",
+"Catalogue of Life"
+],
+[
+"English",
+"Java devil-pepper",
+"Catalogue of Life"
+],
+[
+"English",
+"rauwolfia",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"serpentine wood",
+"Catalogue of Life"
+],
+[
+"English",
+"serpentine-wood",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Snakeroot",
+"Catalogue of Life"
+],
+[
+"English",
+"snakewood",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"সৰ্পগন্ধা",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সর্পগন্ধা",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"સર્પગંધા",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Sarapagandha",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಸರ್ಪಗಂಧಾ",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"സർപ്പഗന്ധ",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"सर्पगंधा",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"सर्पगन्धा",
+"Catalogue of Life"
+],
+[
+"Odia",
+"ପାତାଳ ଗରୁଡ଼",
+"Catalogue of Life"
+],
+[
+"Punjabi",
+"ਸਰਪਗੰਧਾ",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"సర్పగంధ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 99675,
+"rbcL": 18,
+"matK": 15,
+"ITS": 26,
+"trnH-psbA": 8
+},
+"ncbi_name": "Rauvolfia serpentina",
+"bold": 29,
+"checked": "2026-12-25"
+},
+"Rubia cordifolia": {
+"dna": "Rubia cordifolia",
+"syn": [],
+"cm": [
+[
+"English",
+"Heart-leaf Indian madder",
+"Checklist of Vascular Plants in Korea"
+],
+[
+"English",
+"Indian madder",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"Hindi",
+"munjeet",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"munjistha",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 321,
+"rbcL": 72,
+"matK": 46,
+"ITS": 17,
+"trnH-psbA": 81
+},
+"ncbi_name": "Rubia cordifolia",
+"bold": 12,
+"checked": "2026-12-25"
+},
+"Schima wallichii": {
+"dna": "Schima wallichii",
+"syn": [
+[
+"Gordonia wallichii",
+"DC.",
+"homotypic"
+],
+[
+"Gordonia chilaunea",
+"Buch.-Ham. ex D.Don",
+"heterotypic"
+],
+[
+"Gordonia floribunda",
+"Wall.",
+"heterotypic"
+],
+[
+"Gordonia integrifolia",
+"Roxb.",
+"heterotypic"
+],
+[
+"Gordonia mollis",
+"Wall.",
+"heterotypic"
+],
+[
+"Gordonia oblata",
+"Roxb.",
+"heterotypic"
+],
+[
+"Schima antherisosa",
+"Korth.",
+"heterotypic"
+],
+[
+"Schima bancana",
+"Miq.",
+"heterotypic"
+],
+[
+"Schima brevipes",
+"Craib",
+"heterotypic"
+],
+[
+"Schima crenata",
+"Korth.",
+"heterotypic"
+],
+[
+"Schima hypochra",
+"Pierre",
+"heterotypic"
+],
+[
+"Schima hypoglauca",
+"Miq.",
+"heterotypic"
+],
+[
+"Schima lowii",
+"Pierre",
+"heterotypic"
+],
+[
+"Schima mollis",
+"Dyer",
+"heterotypic"
+],
+[
+"Schima monticola",
+"Kurz",
+"heterotypic"
+],
+[
+"Schima pulgarensis",
+"Elmer",
+"heterotypic"
+],
+[
+"Schima rigida",
+"Miq.",
+"heterotypic"
+],
+[
+"Schima sericea",
+"Airy Shaw",
+"heterotypic"
+],
+[
+"Schima sulcinervia",
+"Miq.",
+"heterotypic"
+],
+[
+"Schima wallichii subsp. crenata",
+"(Korth.) Bloemb.",
+"heterotypic"
+],
+[
+"Schima wallichii subsp. pulgarensis",
+"(Elmer) Bloemb.",
+"heterotypic"
+],
+[
+"Schima wallichii var. obtusata",
+"Choisy",
+"heterotypic"
+],
+[
+"Schima noronhae",
+"Merr. & Rolfe",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"needlewood",
+"Catalogue of Life"
+],
+[
+"English",
+"needlewood tree",
+"Catalogue of Life"
+],
+[
+"English",
+"schima",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"simartolu",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 59,
+"rbcL": 25,
+"matK": 17,
+"ITS": 22,
+"trnH-psbA": 7
+},
+"ncbi_name": "Schima wallichii",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Solanum spirale": {
+"dna": "Solanum spirale",
+"syn": [
+[
+"Solanum apoense",
+"Elmer",
+"heterotypic"
+],
+[
+"Solanum callium",
+"C.T.White ex R.J.F.Hend.",
+"heterotypic"
+],
+[
+"Solanum naratida",
+"Buch.-Ham. ex Wall.",
+"heterotypic"
+],
+[
+"Solanum spirale var. tetrasepalum",
+"H.Zhu",
+"heterotypic"
+],
+[
+"Solanum superficiens",
+"Adelb.",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 13,
+"rbcL": 3,
+"matK": 3,
+"ITS": 10,
+"trnH-psbA": 2
+},
+"ncbi_name": "Solanum spirale",
+"bold": 2,
+"checked": "2026-12-25"
+},
+"Swertia chirayita": {
+"dna": "Swertia chirayita",
+"syn": [
+[
+"Agathotes chirayita",
+"(Roxb.) D.Don ex G.Don",
+"heterotypic"
+],
+[
+"Ericoila chirayita",
+"(Roxb.) Bercht. & J.Presl",
+"heterotypic"
+],
+[
+"Eyrythalia floribunda",
+"G.Don",
+"heterotypic"
+],
+[
+"Gentiana chirayita",
+"Roxb. ex Fleming",
+"heterotypic"
+],
+[
+"Henricea pharmacearcha",
+"Lem.",
+"heterotypic"
+],
+[
+"Ophelia chirayita",
+"(Roxb.) Griseb.",
+"heterotypic"
+],
+[
+"Ophelia chirayita",
+"(Roxb.) D.Don ex G.Don",
+"heterotypic"
+],
+[
+"Swertia chirata",
+"Buch.-Ham. ex Wall.",
+"heterotypic"
+],
+[
+"Swertia chirayita",
+"(Roxb.) Buch.-Ham. ex Wall.",
+"heterotypic"
+],
+[
+"Swertia tongluensis",
+"Burkill",
+"heterotypic"
+],
+[
+"Gentiana floribunda",
+"D.Don",
+"heterotypic"
+]
+],
+"cm": [
+[
+"Hindi",
+"chirata",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 145,
+"rbcL": 22,
+"matK": 23,
+"ITS": 62,
+"trnH-psbA": 24
+},
+"ncbi_name": "Swertia chirayita",
+"bold": 26,
+"checked": "2026-12-25"
+},
+"Terminalia bellirica": {
+"dna": "Terminalia bellirica",
+"syn": [
+[
+"Buceras bellirica",
+"(Gaertn.) Lyons",
+"homotypic"
+],
+[
+"Myrobalanus bellirica",
+"Gaertn.",
+"homotypic"
+],
+[
+"Myrobalanus tania",
+"Buch.-Ham. ex Kostel.",
+"heterotypic"
+],
+[
+"Myrobalanus taria",
+"Buch.-Ham.",
+"heterotypic"
+],
+[
+"Terminalia attenuata",
+"Edgew.",
+"heterotypic"
+],
+[
+"Terminalia belirica",
+"(Gaertn.) Wall.",
+"heterotypic"
+],
+[
+"Terminalia bellirica var. laurinoides",
+"(Teijsm. & Binn.) C.B.Clarke",
+"heterotypic"
+],
+[
+"Terminalia biticaria",
+"Roxb.",
+"heterotypic"
+],
+[
+"Terminalia gella",
+"Dalzell",
+"heterotypic"
+],
+[
+"Terminalia laurinoides",
+"Teijsm. & Binn.",
+"heterotypic"
+],
+[
+"Terminalia myrobalana",
+"B.Heyne ex Roth",
+"heterotypic"
+],
+[
+"Terminalia taria",
+"Buch.-Ham.",
+"heterotypic"
+],
+[
+"Myrobalanus punctata",
+"(Roth) Kuntze",
+"heterotypic"
+],
+[
+"Terminalia eglandulosa",
+"Roxb. ex C.B.Clarke",
+"heterotypic"
+],
+[
+"Terminalia moluccana",
+"Roxb.",
+"heterotypic"
+],
+[
+"Terminalia punctata",
+"Roth",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bastard Myrobalan",
+"Catalogue of Life"
+],
+[
+"English",
+"Beach Almond",
+"Catalogue of Life"
+],
+[
+"English",
+"beach-almond",
+"Catalogue of Life"
+],
+[
+"English",
+"Bedda Nut Tree",
+"Catalogue of Life"
+],
+[
+"English",
+"Beleric Myrobalan",
+"Catalogue of Life"
+],
+[
+"English",
+"belleric",
+"Catalogue of Life"
+],
+[
+"English",
+"Belleric Myrabolan",
+"Catalogue of Life"
+],
+[
+"English",
+"belleric myrobalan",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Myrobalan",
+"TAXREF"
+],
+[
+"Assamese",
+"Bhoira",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"Baheda",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Bengali",
+"Bahera",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Gujarati",
+"Baheda",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Bahera",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Hindi",
+"bibhitaki",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Kalk",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"Tare Mara",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"Thanni",
+"The IUCN Red List of Threatened Species"
+],
+[
+"Marathi",
+"Kalidruma",
+"Catalogue of Life"
+],
+[
+"Odia",
+"Bahada",
+"Catalogue of Life"
+],
+[
+"Punjabi",
+"ਬਹੇੜਾ",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"Bahuvirya",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"Bibhitakah",
+"Catalogue of Life"
+],
+[
+"Sindhi",
+"ٻَهيڙو",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"Semmaram",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"Tadi",
+"Catalogue of Life"
+],
+[
+"Urdu",
+"Bahera",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 130,
+"rbcL": 35,
+"matK": 26,
+"ITS": 38,
+"trnH-psbA": 22
+},
+"ncbi_name": "Terminalia bellirica",
+"bold": 35,
+"checked": "2026-12-25"
+},
+"Volvariella volvacea": {
+"dna": "Volvariella volvacea",
+"syn": [
+[
+"Agaricus rhodomelas",
+"Lasch",
+"heterotypic"
+],
+[
+"Agaricus volvaceus",
+"Bull.",
+"heterotypic"
+],
+[
+"Agaricus volvaceus var. minor",
+"Bull.",
+"heterotypic"
+],
+[
+"Agaricus volvaceus var. rhodomelas",
+"(Lasch) Fr.",
+"heterotypic"
+],
+[
+"Amanita virgata",
+"(Pers.) Pers.",
+"heterotypic"
+],
+[
+"Vaginata virgata",
+"(Pers.) Gray",
+"heterotypic"
+],
+[
+"Volvaria rhodomelaena",
+"(Lasch) P. Kumm.",
+"heterotypic"
+],
+[
+"Volvaria virgata",
+"(Pers.) Quél.",
+"heterotypic"
+],
+[
+"Volvaria virgata var. fennica",
+"P. Karst.",
+"heterotypic"
+],
+[
+"Volvaria volvacea",
+"(Bull.) P. Kumm.",
+"heterotypic"
+],
+[
+"Volvaria volvacea var. edulis",
+"Overeem",
+"heterotypic"
+],
+[
+"Volvaria volvacea var. fennica",
+"(P. Karst.) Sacc.",
+"heterotypic"
+],
+[
+"Volvariella volvacea var. nigricans",
+"Kawam. ex Hongo",
+"heterotypic"
+],
+[
+"Volvariopsis volvacea",
+"(Bull.) Murrill",
+"heterotypic"
+],
+[
+"Agaricus virgatus",
+"Pers.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"paddy straw mushroom",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1683,
+"rbcL": 0,
+"matK": 0,
+"ITS": 147,
+"trnH-psbA": 0
+},
+"ncbi_name": "Volvariella volvacea",
+"bold": 18,
+"checked": "2026-12-25"
+}
+}
