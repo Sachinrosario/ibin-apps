@@ -14,6 +14,11 @@ const CL = (() => {
     stage.style.transform = `translate(${(W - 1024 * s) / 2}px, ${(H - 768 * s) / 2}px) scale(${s})`;
   }
   addEventListener('resize', fit); fit();
+  // older phone browsers move a tap to a neighbouring row of a scrolled list: the row that was really touched gets it
+  let down = null, passing = false;
+  document.addEventListener('pointerdown', e => { down = e.pointerType === 'touch' ? {t: document.elementFromPoint(e.clientX, e.clientY) || e.target, x: e.clientX, y: e.clientY} : null; }, true);
+  document.addEventListener('pointerup', e => { if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 12) down = null; }, true);
+  document.addEventListener('click', e => { const d = down; down = null; if (passing || !e.isTrusted || !d || d.t === e.target || !d.t.isConnected) return; const l = d.t.parentElement && d.t.closest('.lst,#drop'); if (!l || l === d.t || !l.contains(e.target)) return; e.stopImmediatePropagation(); e.preventDefault(); passing = true; d.t.dispatchEvent(new MouseEvent('click', {bubbles: true, cancelable: true, clientX: d.x, clientY: d.y})); passing = false; }, true);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   function el(tag, css, parent, cls) {
     const e = document.createElement(tag);

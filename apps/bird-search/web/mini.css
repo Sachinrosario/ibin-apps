@@ -1,7 +1,7 @@
 html,body{margin:0;height:100%;background:#000;overflow:hidden}
 #stage{position:absolute;left:0;top:0;width:1024px;height:768px;transform-origin:0 0;background:#3a6ea5;overflow:hidden;user-select:none;-webkit-user-select:none;font:11px/13px Arial,Helvetica,sans-serif;color:#000}
 #stage *{box-sizing:border-box}
-#win{position:absolute;background:#d4d0c8;transform-origin:0 0;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:0 0 0 2px #d4d0c8,0 0 0 3px #404040}
+#win{position:absolute;z-index:1;background:#d4d0c8;transform-origin:0 0;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:0 0 0 2px #d4d0c8,0 0 0 3px #404040}
 .abs{position:absolute}
 .cap{position:absolute;left:0;top:0;width:100%;height:18px;background:linear-gradient(90deg,#0a246a,#a6caf0);color:#fff;font:bold 11px/18px Tahoma,Verdana,Arial,sans-serif;padding-left:20px;white-space:nowrap;overflow:hidden}
 .cap img{position:absolute;left:3px;top:1px;width:16px;height:16px}
@@ -22,5 +22,5 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden}
 .opt{padding:0 4px;white-space:pre;height:14px;min-width:100%;width:max-content}
 .shade{position:absolute;inset:0;z-index:9400}
 .msg{position:absolute;z-index:9500;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:0 0 0 1px #d4d0c8,0 0 0 2px #404040}
-#credit{position:absolute;left:0;right:0;bottom:5px;color:#fff;text-align:center;font:bold 13px/17px Arial,Helvetica,sans-serif}
+#credit{position:absolute;pointer-events:none;left:0;right:0;bottom:5px;color:#fff;text-align:center;font:bold 13px/17px Arial,Helvetica,sans-serif}
 @media (pointer:coarse){.opt{height:26px;line-height:26px;font-size:13px}.row{line-height:17px!important}}
