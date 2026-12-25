@@ -1,0 +1,1197 @@
+{
+"Acrida exaltata": {
+"dna": "Acrida exaltata",
+"syn": [
+[
+"Truxalis exaltata",
+"Walker, 1859",
+"homotypic"
+],
+[
+"Acrida astigmata",
+"Prasad, 1956",
+"heterotypic"
+],
+[
+"Acrida curta",
+"Uvarov, 1936",
+"heterotypic"
+],
+[
+"Acrida lugubris",
+"Burr, 1902",
+"heterotypic"
+],
+[
+"Tryxalis brevicollis",
+"Bolívar, 1893",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 12,
+"COI": 10,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Acrida exaltata",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Antheraea assamensis": {
+"dna": "Antheraea assamensis",
+"syn": [
+[
+"Antheraea (Antheraeopsis) assama",
+"Westwood, 1848",
+"heterotypic"
+],
+[
+"Antheraea (Antheraeopsis) biedermanni",
+"Niepelt, 1932",
+"heterotypic"
+],
+[
+"Antheraea (Antheraeopsis) mezankooria",
+"Moore, 1862",
+"heterotypic"
+],
+[
+"Antheraea (Antheraeopsis) subvelata",
+"Bouvier, 1930",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Assam silkmoth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 71098,
+"COI": 41,
+"16S": 22,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Antheraea assamensis",
+"bold": 5,
+"checked": "2026-12-25"
+},
+"Apis florea": {
+"dna": "Apis florea",
+"syn": [
+[
+"Apis florea nasicana",
+"Cockerell, 1911",
+"heterotypic"
+],
+[
+"Apis florea rufiventris",
+"Friese, 1906",
+"heterotypic"
+],
+[
+"Apis lobata",
+"Smith, 1854",
+"heterotypic"
+],
+[
+"Apis nursei",
+"Cockerell, 1911",
+"heterotypic"
+],
+[
+"Apis semirufa",
+"Hoffmannsegg, 1818",
+"heterotypic"
+],
+[
+"Micrapis florea",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Apis floralis",
+"Fabricius, 1787",
+"heterotypic"
+],
+[
+"Apis testacea",
+"Bingham, 1898",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian dwarf honey bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Dwarf Honey Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Red Dwarf Honey Bee",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"දඬුවැල් මැස්සා",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 66917,
+"COI": 201,
+"16S": 28,
+"EF1a": 6,
+"wingless": 6
+},
+"ncbi_name": "Apis florea",
+"bold": 464,
+"checked": "2026-12-25"
+},
+"Bombyx mori": {
+"dna": "Bombyx mori",
+"syn": [
+[
+"Bombyx arracanensis",
+"Moore & Hutton, 1862",
+"heterotypic"
+],
+[
+"Bombyx croesiformis",
+"Moore & Hutton, 1862",
+"heterotypic"
+],
+[
+"Bombyx fortunatus",
+"Moore & Hutton, 1862",
+"heterotypic"
+],
+[
+"Bombyx meridionalis",
+"Wood-Mason, 1886",
+"heterotypic"
+],
+[
+"Bombyx sinensis",
+"Moore & Hutton, 1862",
+"heterotypic"
+],
+[
+"Bombyx textor",
+"Moore & Hutton, 1862",
+"heterotypic"
+],
+[
+"Bombyx brunnea",
+"Grünberg, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Domestic silk moth",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+],
+[
+"English",
+"Domestic Silkmorth",
+"Catalogue of Life"
+],
+[
+"English",
+"Domesticated Silkmoth",
+"Catalogue of Life"
+],
+[
+"English",
+"Don Hugo",
+"Catalogue of Life"
+],
+[
+"English",
+"silkworm",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"তুঁত রেশম",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1162422,
+"COI": 1423,
+"16S": 1201,
+"EF1a": 20,
+"wingless": 30
+},
+"ncbi_name": "Bombyx mori",
+"bold": 601,
+"checked": "2026-12-25"
+},
+"Chondracris rosea": {
+"dna": "Chondracris rosea",
+"syn": [
+[
+"Acrydium roseum",
+"De Geer, 1773",
+"homotypic"
+],
+[
+"Acridium flavicorne",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Acridium lutescens",
+"(Walker, 1870)",
+"heterotypic"
+],
+[
+"Acridium roseum",
+"(De Geer, 1773)",
+"heterotypic"
+],
+[
+"Chondacris roseum",
+"(De Geer, 1773)",
+"heterotypic"
+],
+[
+"Chondracris rosea brunneri",
+"Uvarov, 1924",
+"heterotypic"
+],
+[
+"Chondracris rosea rosea",
+"(De Geer, 1773)",
+"heterotypic"
+],
+[
+"Cyrtacanthacris flavicornis",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Cyrtacanthacris lutescens",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Cyrtacanthacris rosea",
+"(De Geer, 1773)",
+"heterotypic"
+],
+[
+"Gryllus (Locusta) flavicornis",
+"Fabricius, 1787",
+"heterotypic"
+],
+[
+"Gryllus (Locusta) roseus",
+"(De Geer, 1773)",
+"heterotypic"
+],
+[
+"Gryllus flavicornis",
+"Fabricius, 1787",
+"heterotypic"
+],
+[
+"Locusta (Rutidoderes) flavicornis",
+"(Fabricius, 1787)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Citrus Locust",
+"Catalogue of Life"
+],
+[
+"English",
+"Large Green Grasshopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 43,
+"COI": 26,
+"16S": 8,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Chondracris rosea",
+"bold": 27,
+"checked": "2026-12-25"
+},
+"Cyclochila virens": {
+"dna": "Cyclochila virens",
+"syn": [
+[
+"Cychlochila virens",
+"Distant, 1906",
+"heterotypic"
+],
+[
+"Cyclochida virens",
+"Distant, 1906",
+"heterotypic"
+],
+[
+"Cyclochila laticosta",
+"Ashton, 1912",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Northern Greengrocer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Cyclochila virens",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Diplacodes trivialis": {
+"dna": "Diplacodes trivialis",
+"syn": [
+[
+"Libellula trivialis",
+"Rambur, 1842",
+"homotypic"
+],
+[
+"Diplacodes remota",
+"Ris, 1911",
+"heterotypic"
+],
+[
+"Libellula braminea",
+"Fabricius, 1798",
+"heterotypic"
+],
+[
+"Libellula phalerata",
+"Uhler, 1858",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Ground Skimmer",
+"Catalogue of Life"
+],
+[
+"English",
+"Blue Percher",
+"Catalogue of Life"
+],
+[
+"English",
+"Blue Percher, Chalky Percher",
+"TAXREF"
+],
+[
+"English",
+"Chalky Percher",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"നാട്ടുനിലത്തൻ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 70,
+"COI": 50,
+"16S": 15,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Diplacodes trivialis",
+"bold": 68,
+"checked": "2026-12-25"
+},
+"Dytiscus marginalis": {
+"dna": "Dytiscus marginalis",
+"syn": [],
+"cm": [
+[
+"English",
+"Great Diving Beetle",
+"TAXREF"
+],
+[
+"English",
+"Great Water Beetle",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"Вӹдкыва",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 53,
+"COI": 43,
+"16S": 5,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Dytiscus marginalis",
+"bold": 49,
+"checked": "2026-12-25"
+},
+"Eupreponotus inflatus": {
+"dna": "Eupreponotus inflatus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Eupreponotus inflatus",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Gryllus campestris": {
+"dna": "Gryllus campestris",
+"syn": [
+[
+"Gryllus (Acheta) campestris",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Acheta campestris",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Acheta hybrida",
+"Rambur, 1838",
+"heterotypic"
+],
+[
+"Gryllus caudata",
+"Krauss, 1886",
+"heterotypic"
+],
+[
+"Gryllus cephalotes",
+"Ramme, 1921",
+"heterotypic"
+],
+[
+"Liogryllus campestris",
+"(Linnaeus, 1758)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Field Cricket",
+"Orthoptera Species File"
+],
+[
+"English",
+"field-cricket",
+"Belgian Species List"
+]
+],
+"ncbi": {
+"all": 39,
+"COI": 8,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Gryllus campestris",
+"bold": 38,
+"checked": "2026-12-25"
+},
+"Homotrigona canifrons": {
+"dna": "Homotrigona canifrons",
+"syn": [
+[
+"Lophotrigona canifrons",
+"(Smith, 1857)",
+"heterotypic"
+],
+[
+"Trigona busara",
+"Cockerell, 1918",
+"heterotypic"
+],
+[
+"Trigona canifrons",
+"Smith, 1857",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Woolly Stingless Bee",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 12,
+"COI": 5,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Homotrigona canifrons",
+"bold": 2,
+"checked": "2026-12-25"
+},
+"Lepidiota stigma": {
+"dna": "Lepidiota stigma",
+"syn": [
+[
+"Melolontha stigma",
+"Fabricius, 1801",
+"homotypic"
+],
+[
+"Melolontha alba",
+"Olivier, 1789",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Sugarcane White Grub",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Lepidiota stigma",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Mantis religiosa": {
+"dna": "Mantis religiosa",
+"syn": [
+[
+"Gryllus (Mantis) religiosus",
+"Linnaeus, 1758",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"European Mantid",
+"Catalogue of Life"
+],
+[
+"English",
+"European Mantis",
+"Catalogue of Life"
+],
+[
+"English",
+"European Praying Mantis",
+"Catalogue of Life"
+],
+[
+"English",
+"Praying Mantis",
+"TAXREF"
+],
+[
+"English",
+"Preying Mantis",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"പച്ചത്തൊഴുംപ്രാണി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 805,
+"COI": 226,
+"16S": 10,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Mantis religiosa",
+"bold": 283,
+"checked": "2026-12-25"
+},
+"Melanoplus bivittatus": {
+"dna": "Melanoplus bivittatus",
+"syn": [
+[
+"Acridium (Caloptenus) bivittatus",
+"(Say, 1825)",
+"heterotypic"
+],
+[
+"Acridium (Caloptenus) femoratum",
+"(Burmeister, 1838)",
+"heterotypic"
+],
+[
+"Acridium (Opsomala) bivittatus",
+"(Say, 1825)",
+"heterotypic"
+],
+[
+"Acridium flavovittatum",
+"(Harris, 1841)",
+"heterotypic"
+],
+[
+"Acridium milberti",
+"Serville, 1838",
+"heterotypic"
+],
+[
+"Acrydium flavo-vittatum",
+"Harris, 1841",
+"heterotypic"
+],
+[
+"Acrydium flavovittatum",
+"Harris, 1841",
+"heterotypic"
+],
+[
+"Caloptenus (Melanoplus) femoratus",
+"Burmeister, 1838",
+"heterotypic"
+],
+[
+"Caloptenus bivittatus",
+"(Say, 1825)",
+"heterotypic"
+],
+[
+"Caloptenus femoratus",
+"Burmeister, 1838",
+"heterotypic"
+],
+[
+"Heteracris rejecta",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Heteracris vitticeps",
+"(Walker, 1870)",
+"heterotypic"
+],
+[
+"Heteracris vittipes",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Melanoplus bivittatus bivittatus",
+"(Say, 1825)",
+"heterotypic"
+],
+[
+"Melanoplus bivittatus femoratus",
+"(Burmeister, 1838)",
+"heterotypic"
+],
+[
+"Pezotettix bivittatus",
+"(Say, 1825)",
+"heterotypic"
+],
+[
+"Pezotettix edax",
+"Saussure, 1861",
+"heterotypic"
+],
+[
+"Podisma edax",
+"(Saussure, 1861)",
+"heterotypic"
+],
+[
+"Schistocerca milberti",
+"(Serville, 1838)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Two-striped Grasshopper",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Twostriped Grasshopper",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Yellow-striped Locust",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 62,
+"COI": 44,
+"16S": 2,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Melanoplus bivittatus",
+"bold": 9,
+"checked": "2026-12-25"
+},
+"Neotibicen pruinosus": {
+"dna": "Neotibicen pruinosus",
+"syn": [],
+"cm": [
+[
+"English",
+"Scissor Grinder",
+"Catalogue of Life"
+],
+[
+"English",
+"Scissor Grinder Cicada",
+"Catalogue of Life"
+],
+[
+"English",
+"Silver-bellied Cicada",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"COI": 1,
+"16S": 0,
+"EF1a": 4,
+"wingless": 0
+},
+"ncbi_name": "Neotibicen pruinosus",
+"bold": 7,
+"checked": "2026-12-25"
+},
+"Notobitus meleagris": {
+"dna": "Notobitus meleagris",
+"syn": [
+[
+"Cimex meleagris",
+"Fabricius, 1787",
+"homotypic"
+],
+[
+"Lygaeus meleagris",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Lygaeus serrilumbis",
+"Lichtenstein, 1796",
+"heterotypic"
+],
+[
+"Nematopus meleagris",
+"",
+"heterotypic"
+],
+[
+"Notobitus meleagris",
+"",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 15,
+"COI": 5,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Notobitus meleagris",
+"bold": 5,
+"checked": "2026-12-25"
+},
+"Oecophylla smaragdina": {
+"dna": "Oecophylla smaragdina",
+"syn": [
+[
+"Formica smaragdina",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Formica macra",
+"Guérin-Méneville, 1831",
+"heterotypic"
+],
+[
+"Formica virescens",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Formica viridis",
+"Kirby, 1819",
+"heterotypic"
+],
+[
+"Formica zonata",
+"Guérin-Méneville, 1838",
+"heterotypic"
+],
+[
+"Oecophylla kolhapurensis",
+"Kurane et al., 2015",
+"heterotypic"
+],
+[
+"Oecophylla macra",
+"(Guérin-Méneville, 1831)",
+"heterotypic"
+],
+[
+"Oecophylla virescens",
+"(Fabricius, 1775)",
+"heterotypic"
+],
+[
+"Oecophylla viridis",
+"(Kirby, 1819)",
+"heterotypic"
+],
+[
+"Oecophylla zonata",
+"(Guérin-Méneville, 1838)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Weaver Ant",
+"Catalogue of Life"
+],
+[
+"English",
+"Green Tree Ant",
+"Catalogue of Life"
+],
+[
+"English",
+"Green Weaver Ant",
+"Catalogue of Life"
+],
+[
+"English",
+"Kerengga Ant",
+"Catalogue of Life"
+],
+[
+"English",
+"Orange Weaver Ant",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"ઘિમેલ",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"લાલ મંકોડો",
+"Catalogue of Life"
+],
+[
+"Kannada",
+"ಕೆಂಜಿಗ",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"දිඹියා",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 511,
+"COI": 190,
+"16S": 2,
+"EF1a": 4,
+"wingless": 6
+},
+"ncbi_name": "Oecophylla smaragdina",
+"bold": 467,
+"checked": "2026-12-25"
+},
+"Oxya hyla": {
+"dna": "Oxya hyla",
+"syn": [
+[
+"Acridium hyla",
+"(Serville, 1831)",
+"heterotypic"
+],
+[
+"Heteracris viridivitta",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Oxya acuminata",
+"Willemse, 1925",
+"heterotypic"
+],
+[
+"Oxya ebneri",
+"Willemse, 1925",
+"heterotypic"
+],
+[
+"Oxya hyla hyla",
+"Serville, 1831",
+"heterotypic"
+],
+[
+"Oxya hyla minor",
+"Sjöstedt, 1910",
+"heterotypic"
+],
+[
+"Oxya serratula",
+"Krauss, 1890",
+"heterotypic"
+],
+[
+"Oxya serrulata",
+"Krauss, 1890",
+"heterotypic"
+],
+[
+"Oxya serrulata var. minor",
+"Sjöstedt, 1910",
+"heterotypic"
+],
+[
+"Oxya multidentata",
+"Willemse, 1925",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Spine-kneed Grasshopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Woodland Spine-kneed Grasshopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 84,
+"COI": 22,
+"16S": 7,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Oxya hyla",
+"bold": 91,
+"checked": "2026-12-25"
+},
+"Phlaeoba infumata": {
+"dna": "Phlaeoba infumata",
+"syn": [],
+"cm": [
+[
+"English",
+"Silent Slant-Faced Grasshopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 18,
+"COI": 12,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Phlaeoba infumata",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Provespa barthelemyi": {
+"dna": "Provespa barthelemyi",
+"syn": [],
+"cm": [
+[
+"English",
+"Barthelemy's Night Hornet",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 23,
+"COI": 7,
+"16S": 5,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Provespa barthelemyi",
+"bold": 9,
+"checked": "2026-12-25"
+},
+"Rhynchocoris humeralis": {
+"dna": "Rhynchocoris humeralis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 7,
+"COI": 5,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Rhynchocoris humeralis",
+"bold": 1,
+"checked": "2026-12-25"
+},
+"Schistocerca gregaria": {
+"dna": "Schistocerca gregaria",
+"syn": [
+[
+"Gryllus gregarius",
+"Forskål, 1775",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Desert Locust",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 92769,
+"COI": 86,
+"16S": 2878,
+"EF1a": 16,
+"wingless": 3
+},
+"ncbi_name": "Schistocerca gregaria",
+"bold": 2502,
+"checked": "2026-12-25"
+},
+"Tenodera sinensis": {
+"dna": "Tenodera sinensis",
+"syn": [],
+"cm": [
+[
+"English",
+"Chinese mantid",
+"Catalogue of Life"
+],
+[
+"English",
+"Chinese Mantis",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 180,
+"COI": 74,
+"16S": 42,
+"EF1a": 0,
+"wingless": 4
+},
+"ncbi_name": "Tenodera sinensis",
+"bold": 145,
+"checked": "2026-12-25"
+},
+"Vespa velutina": {
+"dna": "Vespa velutina",
+"syn": [
+[
+"Vespa auraria",
+"Smith, 1852",
+"heterotypic"
+],
+[
+"Vespa fruhstorferi",
+"Stadelmann, 1894",
+"heterotypic"
+],
+[
+"Vespa immaculata",
+"Morawitz, 1889",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Hornet",
+"Catalogue of Life"
+],
+[
+"English",
+"Asian Predatory Wasp",
+"Catalogue of Life"
+],
+[
+"English",
+"Yellow-legged Hornet",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 34263,
+"COI": 517,
+"16S": 261,
+"EF1a": 11,
+"wingless": 3
+},
+"ncbi_name": "Vespa velutina",
+"bold": 565,
+"checked": "2026-12-25"
+}
+}
