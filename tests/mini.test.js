@@ -39,6 +39,10 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
       ok('Version 2: every name of the program was looked up', Object.keys(NOW).length > 0, Object.keys(NOW).length);
       if (KIND === 'cluster') { const ch = Object.keys(NOW).find(k => k.split(' ').length === 2 && NOW[k][0] && NOW[k][2] !== 'possible'); await tap('#one'); await p.fill('#sp_in', ch); await tap('#drop .opt'); await p.waitForTimeout(300);
         ok('a changed name: its name of 2026 in brackets', (await p.textContent('#sp .nowtag')) === '(' + NOW[ch][0] + ')', ch + ' -> ' + NOW[ch][0]); await tap('#nowbtn'); await p.waitForTimeout(400); ok('Names today: the card', /Catalogue of Life/.test(await p.textContent('#nowcard'))); await tap('#nowcard .x'); }
+      if (KIND === 'biological-diversity') { const f = (n, t) => { const x = path.join(os.tmpdir(), n); fs.writeFileSync(x, t); return x; }, give = async x => { const [c] = await Promise.all([p.waitForEvent('filechooser'), tap('#select')]); await c.setFiles(x); await p.waitForTimeout(500); };
+        await give(f('v2.csv', 'Species,Count\nVachellia nilotica,5\nAbarema bigemina,10\nZabelia triflora,3\n')); await tap('#process'); const r = await rows('#list .row');
+        ok('Version 2: species under their names of 2026 are found', /Vachellia nilotica = Acacia arabica/.test(await p.textContent('#vialist')) && /Zabelia triflora = Abelia triflora/.test(await p.textContent('#vialist')) && !(await p.locator('#nolist').count()), r.slice(-1)[0]);
+        const A = await p.evaluate(() => { const r = indices([['Acacia arabica', 5], ['Abarema bigemina', 10], ['Abelia triflora', 3]]); return r.out[6]; }); ok('and they count in the Avalanche Index as their old names do', r[6] === A, r[6] + ' / ' + A); }
     }
     await tap('#close'); await p.waitForTimeout(500); ok('Close ends the program with a way back', /is closed/.test(await p.textContent('body')));
   } catch (e) { ok('the test ran to the end', false, e.message.slice(0, 400)); }
