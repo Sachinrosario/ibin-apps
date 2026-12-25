@@ -1,0 +1,1158 @@
+{
+"Acalolepta cervina": {
+"dna": "Acalolepta cervina",
+"syn": [
+[
+"Acalolepta (Acalolepta) cervina",
+"(Hope, 1831)",
+"heterotypic"
+],
+[
+"Acalolepta cervinus",
+"(Hope, 1831)",
+"heterotypic"
+],
+[
+"Cypriola cervina",
+"(Hope, 1831)",
+"heterotypic"
+],
+[
+"Dihammus cervinus",
+"(Hope, 1831)",
+"heterotypic"
+],
+[
+"Haplohammus cervinus",
+"(Hope, 1831)",
+"heterotypic"
+],
+[
+"Monochamus cervinus",
+"Hope, 1831",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Acalolepta cervina",
+"bold": 2,
+"checked": "2026-12-25"
+},
+"Anoplius atrox": {
+"dna": "Anoplius atrox",
+"syn": [
+[
+"Lophopompilus atrox",
+"(Dahlbom, 1843)",
+"heterotypic"
+],
+[
+"Psammochares atrox",
+"(Dahlbom, 1843)",
+"heterotypic"
+],
+[
+"Pompilus atrox",
+"Dahlbom, 1843",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Anoplius atrox",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Apis cerana": {
+"dna": "Apis cerana",
+"syn": [
+[
+"Apis ceran cathayca",
+"Zhang, 1989",
+"heterotypic"
+],
+[
+"Apis cerana abaensis",
+"Hepburn, Smith, Radloff & Otis, 2001",
+"heterotypic"
+],
+[
+"Apis cerana abansis",
+"Yang & Kuang, 1986",
+"heterotypic"
+],
+[
+"Apis cerana bijieca",
+"Zhuang, 1989",
+"heterotypic"
+],
+[
+"Apis cerana cathayca",
+"Zuang, 1989",
+"heterotypic"
+],
+[
+"Apis cerana hainana",
+"Yang & Kuang, 1986",
+"heterotypic"
+],
+[
+"Apis cerana hainanensis",
+"Hepburn, Smith, Radloff & Otis, 2001",
+"heterotypic"
+],
+[
+"Apis cerana heimifeng",
+"Engel, 1999",
+"heterotypic"
+],
+[
+"Apis cerana indica",
+"Fabricius, 1798",
+"heterotypic"
+],
+[
+"Apis cerana japonica",
+"Radoszkowski, 1887",
+"heterotypic"
+],
+[
+"Apis cerana javana",
+"Enderlein, 1906",
+"heterotypic"
+],
+[
+"Apis cerana johni",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis cerana kweiyanga",
+"Zhuang, 1989",
+"heterotypic"
+],
+[
+"Apis cerana nuluensis",
+"Tingek, Koeniger & Koeniger, 1996",
+"heterotypic"
+],
+[
+"Apis cerana pekinga",
+"Zhuang, 1989",
+"heterotypic"
+],
+[
+"Apis cerana shangkianga",
+"Zhuang, 1989",
+"heterotypic"
+],
+[
+"Apis cerana twolakeca",
+"Zhuang, 1989",
+"heterotypic"
+],
+[
+"Apis delesserti",
+"Buttel-Reepen, 1906",
+"heterotypic"
+],
+[
+"Apis delessertii",
+"Guérin-Méneville, 1844",
+"heterotypic"
+],
+[
+"Apis gronovii",
+"Le Guillou, 1841",
+"heterotypic"
+],
+[
+"Apis indica",
+"Fabricius, 1798",
+"heterotypic"
+],
+[
+"Apis indica javana",
+"Enderlein, 1906",
+"heterotypic"
+],
+[
+"Apis indica philippina",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis johni",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis lieftincki",
+"Maa, 1953",
+"heterotypic"
+],
+[
+"Apis mellifica japonica",
+"Radoszkowski, 1887",
+"heterotypic"
+],
+[
+"Apis nuluensis",
+"Tingek, Koeniger & Koeniger, 1996",
+"heterotypic"
+],
+[
+"Apis peroni",
+"Latreille, 1804",
+"heterotypic"
+],
+[
+"Apis perrottetii",
+"Guérin-Méneville, 1845",
+"heterotypic"
+],
+[
+"Apis samarensis",
+"Maa, 1953",
+"heterotypic"
+],
+[
+"Apis sinensis",
+"Smith, 1865",
+"heterotypic"
+],
+[
+"Apis socialis",
+"Latreille, 1804",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Honey Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Asiatic Honey Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Asiatic honey bee or Eastern honey bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Eastern Honey Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Honey Bee",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"মৌমাছি",
+"Catalogue of Life"
+],
+[
+"Punjabi",
+"ਸ਼ਹਿਦ ਦੀ ਮੱਖੀ",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"ආසියාතික මී මැස්සා",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 61368,
+"COI": 1891,
+"16S": 206,
+"EF1a": 58,
+"wingless": 9
+},
+"ncbi_name": "Apis cerana",
+"bold": 1824,
+"checked": "2026-12-25"
+},
+"Batocera roylii": {
+"dna": "Batocera roylii",
+"syn": [
+[
+"Lamia roylii",
+"Hope, 1833",
+"homotypic"
+],
+[
+"Batocera (Tyrannolamia) roylei",
+"",
+"heterotypic"
+],
+[
+"Batocera princeps",
+"Redtenbacher, 1848",
+"heterotypic"
+],
+[
+"Batocera roylei",
+"",
+"heterotypic"
+],
+[
+"Batocera roylei orientalis",
+"Kriesche, 1915",
+"heterotypic"
+],
+[
+"Batocera roylei porus",
+"(Parry, 1844)",
+"heterotypic"
+],
+[
+"Batocera roylei roylei",
+"",
+"heterotypic"
+],
+[
+"Batocera rubus var. coreana",
+"Kolbe, 1886",
+"heterotypic"
+],
+[
+"Lamia porus",
+"Parry, 1844",
+"heterotypic"
+],
+[
+"Megacriodes ebeninus",
+"Vollenhoven, 1871",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Batocera roylii",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Brassicogethes aeneus": {
+"dna": "Brassicogethes aeneus",
+"syn": [],
+"cm": [
+[
+"English",
+"Common Pollen Beetle",
+"TAXREF"
+]
+],
+"ncbi": {
+"all": 38352,
+"COI": 689,
+"16S": 5,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Brassicogethes aeneus",
+"bold": 389,
+"checked": "2026-12-25"
+},
+"Coridius chinensis": {
+"dna": "Coridius chinensis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 67,
+"COI": 26,
+"16S": 16,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Coridius chinensis",
+"bold": 15,
+"checked": "2026-12-25"
+},
+"Dalader acuticosta": {
+"dna": "Dalader acuticosta",
+"syn": [
+[
+"Dalader acuticostata",
+"Blanchard, 1844",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Dalader acuticosta",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Dundubia oopaga": {
+"dna": "Dundubia oopaga",
+"syn": [
+[
+"Cosmopsaltria oopaga",
+"Distant, 1881",
+"homotypic"
+],
+[
+"Cosmopsaltria andersoni",
+"Distant, 1883",
+"heterotypic"
+],
+[
+"Cosmopsaltria oopaqa",
+"(Distant, 1881)",
+"heterotypic"
+],
+[
+"Orientopsaltria andersoni",
+"(Distant, 1883)",
+"heterotypic"
+],
+[
+"Orientopsaltria oopaga",
+"(Distant, 1881)",
+"heterotypic"
+],
+[
+"Orientopsaltria oophaga",
+"(Distant, 1881)",
+"heterotypic"
+],
+[
+"Terpnosia andersoni",
+"(Distant, 1883)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Dundubia oopaga",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Ephemera danica": {
+"dna": "Ephemera danica",
+"syn": [],
+"cm": [
+[
+"English",
+"Black Drake",
+"Catalogue of Life"
+],
+[
+"English",
+"British Green Drake",
+"Catalogue of Life"
+],
+[
+"English",
+"European Green Drake",
+"Catalogue of Life"
+],
+[
+"English",
+"Green Drake",
+"TAXREF"
+],
+[
+"English",
+"Green Drake Mayfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Green Dun",
+"Catalogue of Life"
+],
+[
+"English",
+"Grey Drake",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4571,
+"COI": 23,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ephemera danica",
+"bold": 226,
+"checked": "2026-12-25"
+},
+"Gryllotalpa africana": {
+"dna": "Gryllotalpa africana",
+"syn": [],
+"cm": [
+[
+"English",
+"African Mole Cricket",
+"TAXREF"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Gryllotalpa africana",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Hierodula coarctata": {
+"dna": "Hierodula coarctata",
+"syn": [
+[
+"Hierodula coarctata",
+"",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 5,
+"COI": 4,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hierodula coarctata",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Ictinogomphus rapax": {
+"dna": "Ictinogomphus rapax",
+"syn": [
+[
+"Diastatomma rapax",
+"Rambur, 1842",
+"homotypic"
+],
+[
+"Ictinus praecox",
+"Hagen in Selys, 1854",
+"heterotypic"
+],
+[
+"Ictinus vorax",
+"Rambur, 1842",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Clubtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian Common Clubtail",
+"Catalogue of Life"
+],
+[
+"English",
+"Rapacious Flangetail",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"നാട്ടുകടുവ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 15,
+"COI": 5,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Ictinogomphus rapax",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Lucanus elaphus": {
+"dna": "Lucanus elaphus",
+"syn": [
+[
+"Lucanus elaphus carlengi",
+"Angell, 1916",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"American Stag Beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Elephant Stag Beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Elk Stag Beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Giant Stag Beetle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 17,
+"COI": 12,
+"16S": 1,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Lucanus elaphus",
+"bold": 12,
+"checked": "2026-12-25"
+},
+"Mecopoda niponensis": {
+"dna": "Mecopoda niponensis",
+"syn": [
+[
+"Mecopoda nipponensis",
+"Haan, 1843",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 115,
+"COI": 113,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Mecopoda niponensis",
+"bold": 134,
+"checked": "2026-12-25"
+},
+"Mictis tenebrosa": {
+"dna": "Mictis tenebrosa",
+"syn": [
+[
+"Cimex tenebrosus",
+"Fabricius, 1787",
+"homotypic"
+],
+[
+"Anisoscelis tenebrosus",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Cerbus tenebrosus",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Cerbus umbilicatus",
+"",
+"heterotypic"
+],
+[
+"Coreus tenebrosus",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Coreus umbilicatus",
+"Burmeister, 1834",
+"heterotypic"
+],
+[
+"Lygaeus tenebrosus",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Mictis fasciata",
+"",
+"heterotypic"
+],
+[
+"Mictis tenebrosa",
+"",
+"heterotypic"
+],
+[
+"Mictis umbilicata",
+"",
+"heterotypic"
+],
+[
+"Mictis umbilicatus",
+"",
+"heterotypic"
+],
+[
+"Myctis fasciatus",
+"Westwood, 1842",
+"heterotypic"
+],
+[
+"Myctis tenebrosus",
+"(Fabricius, 1787)",
+"heterotypic"
+],
+[
+"Mictis nigricornis",
+"Dallas, 1852",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 3,
+"COI": 3,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Mictis tenebrosa",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Neurothemis fulvia": {
+"dna": "Neurothemis fulvia",
+"syn": [
+[
+"Libellula fulvia",
+"Drury, 1773",
+"homotypic"
+],
+[
+"Libellula apicalis",
+"Guérin-Méneville in Lesson, 1830",
+"heterotypic"
+],
+[
+"Libellula sophronia",
+"Drury, 1773",
+"heterotypic"
+],
+[
+"Neurothemis sophronia sumatrana",
+"Krüger, 1903",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Fulvous Forest Skimmer",
+"Catalogue of Life"
+],
+[
+"English",
+"Russet Percher",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"തുരുമ്പൻതുമ്പി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 17,
+"COI": 10,
+"16S": 5,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Neurothemis fulvia",
+"bold": 11,
+"checked": "2026-12-25"
+},
+"Odontolabis gazella": {
+"dna": "Odontolabis gazella",
+"syn": [
+[
+"Lucanus gazella",
+"Fabricius, 1787",
+"homotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Odontolabis gazella",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Orthetrum sabina": {
+"dna": "Orthetrum sabina",
+"syn": [
+[
+"Libellula sabina",
+"Drury, 1773",
+"homotypic"
+],
+[
+"Lepthemis divisa",
+"Selys, 1878",
+"heterotypic"
+],
+[
+"Libellula ampullacea",
+"Schneider, 1845",
+"heterotypic"
+],
+[
+"Libellula gibba",
+"Fabricius, 1798",
+"heterotypic"
+],
+[
+"Libellula leptura",
+"Burmeister, 1839",
+"heterotypic"
+],
+[
+"Orthetrum viduatum",
+"Lieftinck, 1942",
+"heterotypic"
+],
+[
+"Orthetrum nigrescens",
+"Bartenev, 1929",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Green Marsh Hawk",
+"Catalogue of Life"
+],
+[
+"English",
+"Green Skimmer",
+"Catalogue of Life"
+],
+[
+"English",
+"Slender Skimmer",
+"Catalogue of Life"
+],
+[
+"English",
+"Variegated Green Skimmer",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"പച്ചവ്യാളി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 84,
+"COI": 53,
+"16S": 19,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Orthetrum sabina",
+"bold": 82,
+"checked": "2026-12-25"
+},
+"Parapolybia varia": {
+"dna": "Parapolybia varia",
+"syn": [
+[
+"Icaria annulipes",
+"Cameron, 1913",
+"heterotypic"
+],
+[
+"Icaria cameroni",
+"Dalla Torre, 1904",
+"heterotypic"
+],
+[
+"Icaria carinata",
+"Cameron, 1900",
+"heterotypic"
+],
+[
+"Icaria carinifera",
+"Schulz, 1906",
+"heterotypic"
+],
+[
+"Icaria fuscipennis",
+"Cameron, 1900",
+"heterotypic"
+],
+[
+"Icaria quadrimaculata",
+"Cameron, 1900",
+"heterotypic"
+],
+[
+"Icaria singapurensis",
+"Cameron, 1904",
+"heterotypic"
+],
+[
+"Icaria wroughtoni",
+"Cameron, 1900",
+"heterotypic"
+],
+[
+"Polybia artifex",
+"Smith, 1861",
+"heterotypic"
+],
+[
+"Polybia orientalis",
+"de Saussure, 1854",
+"heterotypic"
+],
+[
+"Stelopolybia disticha",
+"Buysson, 1913",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 17,
+"COI": 14,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Parapolybia varia",
+"bold": 15,
+"checked": "2026-12-25"
+},
+"Polistes stigma": {
+"dna": "Polistes stigma",
+"syn": [],
+"cm": [
+[
+"English",
+"Tropical Paper Wasp",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 17,
+"COI": 10,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Polistes stigma",
+"bold": 23,
+"checked": "2026-12-25"
+},
+"Pseudophyllus titan": {
+"dna": "Pseudophyllus titan",
+"syn": [
+[
+"Cleandrus rex",
+"Brunner von Wattenwyl, 1893",
+"heterotypic"
+],
+[
+"Cleandrus titan",
+"(White, 1846)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"giant false-leaf katydid",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 4,
+"COI": 2,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pseudophyllus titan",
+"bold": 3,
+"checked": "2026-12-25"
+},
+"Rhynchophorus phoenicis": {
+"dna": "Rhynchophorus phoenicis",
+"syn": [],
+"cm": [
+[
+"English",
+"African Palm Weevil",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 15,
+"COI": 5,
+"16S": 8,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Rhynchophorus phoenicis",
+"bold": 5,
+"checked": "2026-12-25"
+},
+"Tarbinskiellus orientalis": {
+"dna": "Tarbinskiellus orientalis",
+"syn": [
+[
+"Acheta orientalis",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Apterogryllus deplanatus",
+"Brunner von Wattenwyl, 1893",
+"heterotypic"
+],
+[
+"Brachytrupes orientalis",
+"(Fabricius, 1775)",
+"heterotypic"
+],
+[
+"Brachytrypes bisignatus",
+"Walker, 1869",
+"heterotypic"
+],
+[
+"Brachytrypes ferreus",
+"Walker, 1869",
+"heterotypic"
+],
+[
+"Brachytrypes fulvus",
+"Walker, 1869",
+"heterotypic"
+],
+[
+"Brachytrypes orientalis",
+"(Fabricius, 1775)",
+"heterotypic"
+],
+[
+"Brachytrypes portentosus var. orientalis",
+"(Fabricius, 1775)",
+"heterotypic"
+],
+[
+"Brachytrypes robustus",
+"Walker, 1869",
+"heterotypic"
+],
+[
+"Brachytrypes truculentus",
+"Walker, 1869",
+"heterotypic"
+],
+[
+"Brachytrypus orientalis",
+"(Fabricius, 1775)",
+"heterotypic"
+],
+[
+"Gryllus orientalis",
+"(Fabricius, 1775)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Tarbinskiellus orientalis",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Tessaratoma quadrata": {
+"dna": "Tessaratoma quadrata",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 0,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Tessaratoma quadrata",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Zonocerus variegatus": {
+"dna": "Zonocerus variegatus",
+"syn": [
+[
+"Gryllus (Locusta) variegatus",
+"Linnaeus, 1758",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"stinking grasshopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Variegated grasshopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 16,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Zonocerus variegatus",
+"bold": 2,
+"checked": "2026-12-25"
+}
+}
