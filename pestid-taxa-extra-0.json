@@ -1,0 +1,3217 @@
+{
+"Agrotis ipsilon": {
+"dna": "Agrotis ipsilon",
+"syn": [
+[
+"Agrotis ypsilon",
+"Hufnagel, 1766",
+"homotypic"
+],
+[
+"Noctua ypsilon",
+"(Hufnagel, 1766)",
+"homotypic"
+],
+[
+"Phalaena ipsilon",
+"Hufnagel, 1766",
+"homotypic"
+],
+[
+"Agrotis aneituma",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Agrotis aureolum",
+"Schaus, 1898",
+"heterotypic"
+],
+[
+"Agrotis bipars",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Agrotis frivola",
+"Wallengren, 1860",
+"heterotypic"
+],
+[
+"Agrotis inversa",
+"Lempke, 1939",
+"heterotypic"
+],
+[
+"Agrotis mosbacheri",
+"Koutsaftikis, 1973",
+"heterotypic"
+],
+[
+"Agrotis nigrostriata",
+"Cockayne, 1954",
+"heterotypic"
+],
+[
+"Agrotis pepoli",
+"Bertolini, 1874",
+"heterotypic"
+],
+[
+"Agrotis rufa",
+"Lempke, 1939",
+"heterotypic"
+],
+[
+"Agrotis telifera",
+"Harris, 1841",
+"heterotypic"
+],
+[
+"Bombyx spiniferus",
+"Haworth, 1803",
+"heterotypic"
+],
+[
+"Bombyx spinula",
+"Esper, 1786",
+"heterotypic"
+],
+[
+"Noctua suffusa",
+"[Denis & Schiffermüller], 1775",
+"heterotypic"
+],
+[
+"Phalaena idonea",
+"Cramer, 1780",
+"heterotypic"
+],
+[
+"Phalaena spinula",
+"Donovan, 1801",
+"heterotypic"
+],
+[
+"Rhyacia pernigrata",
+"Warren, 1912",
+"heterotypic"
+],
+[
+"Agrotis albescens",
+"Clark, 1904",
+"heterotypic"
+],
+[
+"Agrotis brunnea",
+"Lempke, 1962",
+"heterotypic"
+],
+[
+"Agrotis centrifasciata",
+"Lempke, 1962",
+"heterotypic"
+],
+[
+"Agrotis fusca",
+"Dannehl, 1925",
+"heterotypic"
+],
+[
+"Agrotis juncta",
+"Lucas, 1959",
+"heterotypic"
+],
+[
+"Agrotis obscurata",
+"Lempke, 1939",
+"heterotypic"
+],
+[
+"Agrotis obsoleta",
+"Lempke, 1962",
+"heterotypic"
+],
+[
+"Agrotis pallida",
+"Tutt, 1892",
+"heterotypic"
+],
+[
+"Agrotis spinifera",
+"Villers, 1789",
+"heterotypic"
+],
+[
+"Agrotis striata",
+"Lempke, 1939",
+"heterotypic"
+],
+[
+"Agrotis unicolor",
+"Lempke, 1962",
+"heterotypic"
+],
+[
+"Agrotis virgata",
+"Lempke, 1962",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Black Cutworm",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Corallita Vine",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Dark Sword-Grass",
+"Catalogue of Life"
+],
+[
+"English",
+"Greasy Cutworm",
+"Catalogue of Life"
+],
+[
+"English",
+"Ipsilon Dart",
+"Catalogue of Life"
+],
+[
+"English",
+"Ipsilon Dart Moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 615,
+"COI": 257,
+"16S": 5,
+"EF1a": 2,
+"wingless": 1
+},
+"ncbi_name": "Agrotis ipsilon",
+"bold": 443,
+"checked": "2026-12-25"
+},
+"Atherigona orientalis": {
+"dna": "Atherigona orientalis",
+"syn": [
+[
+"Acritochaeta magnipalpis",
+"Stein, 1906",
+"heterotypic"
+],
+[
+"Acritochaeta pulvinata",
+"Grimshaw, 1901",
+"heterotypic"
+],
+[
+"Atherigona excisa var. flavipalpis",
+"Malloch, 1928",
+"heterotypic"
+],
+[
+"Atherigona trilineata",
+"Stein, 1900",
+"heterotypic"
+],
+[
+"Bithoracochaeta sociabilis",
+"Blanchard, 1937",
+"heterotypic"
+],
+[
+"Coenosia excisa",
+"Thomson, 1869",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Pepper fruit fly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 74,
+"COI": 58,
+"16S": 9,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Atherigona orientalis",
+"bold": 490,
+"checked": "2026-12-25"
+},
+"Atherigona oryzae": {
+"dna": "Atherigona oryzae",
+"syn": [
+[
+"Atherigona samoaensis",
+"Malloch, 1929",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 6,
+"COI": 6,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Atherigona oryzae",
+"bold": 183,
+"checked": "2026-12-25"
+},
+"Atherigona soccata": {
+"dna": "Atherigona soccata",
+"syn": [
+[
+"Atherigona indica",
+"Malloch, 1923",
+"heterotypic"
+],
+[
+"Atherigona infuscata",
+"Emden, 1940",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Sorghum Shoot Fly",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 10,
+"COI": 8,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Atherigona soccata",
+"bold": 5,
+"checked": "2026-12-25"
+},
+"Cadra cautella": {
+"dna": "Cadra cautella",
+"syn": [
+[
+"Nephopteryx desuetella",
+"Walker, 1866",
+"homotypic"
+],
+[
+"Pempelia cautella",
+"Walker, 1863",
+"homotypic"
+],
+[
+"Cadra defectella",
+"Walker, 1864",
+"heterotypic"
+],
+[
+"Cryptoblabes formosella",
+"Wileman & South, 1918",
+"heterotypic"
+],
+[
+"Ephestia irakella",
+"Amsel, 1959",
+"heterotypic"
+],
+[
+"Ephestia passulella",
+"Barrett, 1875",
+"heterotypic"
+],
+[
+"Ephestia pelopis",
+"Turner, 1947",
+"heterotypic"
+],
+[
+"Ephestia rotundatella",
+"Turati, 1930",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Almond moth",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+],
+[
+"English",
+"Dried Currant Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Dried-fruit Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"fig-moth",
+"Catalogue of Life"
+],
+[
+"English",
+"tropical warehouse moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 175,
+"COI": 49,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Cadra cautella",
+"bold": 282,
+"checked": "2026-12-25"
+},
+"Calocoris angustatus": {
+"dna": "Calocoris angustatus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Calocoris angustatus",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Carpophilus lugubris": {
+"dna": "Carpophilus lugubris",
+"syn": [],
+"cm": [
+[
+"English",
+"dusky sap beetle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 3,
+"16S": 7,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Carpophilus lugubris",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Chilo partellus": {
+"dna": "Chilo partellus",
+"syn": [
+[
+"Chilo lutulentalis",
+"Tams, 1932",
+"heterotypic"
+],
+[
+"Chilo zonellus",
+"Swinhoe, 1884",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Sorghum Stem Borer",
+"Catalogue of Life"
+],
+[
+"English",
+"Spotted Stem Borer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 138,
+"COI": 68,
+"16S": 22,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Chilo partellus",
+"bold": 91,
+"checked": "2026-12-25"
+},
+"Chiloloba acuta": {
+"dna": "Chiloloba acuta",
+"syn": [
+[
+"Cetonia acuta",
+"Wiedemann, 1823",
+"homotypic"
+],
+[
+"Cetonia perplexa",
+"Gory & Percheron, 1833",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 19,
+"COI": 6,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Chiloloba acuta",
+"bold": 7,
+"checked": "2026-12-25"
+},
+"Chrysodeixis chalcites": {
+"dna": "Chrysodeixis chalcites",
+"syn": [
+[
+"Noctua chalsytis",
+"(Hübner, 1790)",
+"homotypic"
+],
+[
+"Phalaena (Noctua) chalcites",
+"Esper, 1789",
+"homotypic"
+],
+[
+"Noctua bengalensis",
+"Rossi, 1794",
+"heterotypic"
+],
+[
+"Noctua quaestionis",
+"Fabricius, 1794",
+"heterotypic"
+],
+[
+"Plusia buchholzi",
+"Plötz, 1880",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Golden Twin-Spot",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 52,
+"COI": 38,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Chrysodeixis chalcites",
+"bold": 14,
+"checked": "2026-12-25"
+},
+"Cicadulina mbila": {
+"dna": "Cicadulina mbila",
+"syn": [
+[
+"Balclutha mbila",
+"Naudé, 1924",
+"homotypic"
+],
+[
+"Balclutha mbila",
+"Naudé, 1926",
+"heterotypic"
+],
+[
+"Cicadula mbila",
+"(Naudé, 1924)",
+"heterotypic"
+],
+[
+"Cicadulina mobila",
+"Naudé, 1924",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Maize Leafhopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Maize-jassid",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1,
+"COI": 0,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Cicadulina mbila",
+"bold": 295,
+"checked": "2026-12-25"
+},
+"Cnaphalocrocis trapezalis": {
+"dna": "Cnaphalocrocis trapezalis",
+"syn": [
+[
+"Cnaphalocrocis creonalis",
+"Walker, 1859",
+"heterotypic"
+],
+[
+"Cnaphalocrocis neoclesalis",
+"Walker, 1859",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Trapeze Moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 23,
+"COI": 19,
+"16S": 0,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Cnaphalocrocis trapezalis",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Cryptoblabes gnidiella": {
+"dna": "Cryptoblabes gnidiella",
+"syn": [
+[
+"Cryptoblabes aliena",
+"Swezey, 1909",
+"heterotypic"
+],
+[
+"Cryptoblabes wockiana",
+"Briosi, 1877",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Christmas berry webworm",
+"Catalogue of Life"
+],
+[
+"English",
+"Honeydew Moth",
+"Catalogue of the Lepidoptera of Belgium"
+],
+[
+"English",
+"Pomegranate Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"the honeydew moth or Christmasberry moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 14,
+"COI": 13,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Cryptoblabes gnidiella",
+"bold": 74,
+"checked": "2026-12-25"
+},
+"Cyrtacanthacris tatarica": {
+"dna": "Cyrtacanthacris tatarica",
+"syn": [
+[
+"Gryllus (Locusta) tataricus",
+"Linnaeus, 1758",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown‐spotted Locust",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 26,
+"COI": 16,
+"16S": 3,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Cyrtacanthacris tatarica",
+"bold": 37,
+"checked": "2026-12-25"
+},
+"Delia platura": {
+"dna": "Delia platura",
+"syn": [
+[
+"Anthomyia platura",
+"Meigen, 1826",
+"homotypic"
+],
+[
+"Anthomyia extranea",
+"Stein, 1901",
+"heterotypic"
+],
+[
+"Anthomyia fulviceps",
+"Macquart, 1835",
+"heterotypic"
+],
+[
+"Anthomyia funesta",
+"Kühn, 1870",
+"heterotypic"
+],
+[
+"Anthomyia lanicrus",
+"Thomson, 1869",
+"heterotypic"
+],
+[
+"Anthomyia perrima",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Anthomyia peshawarensis",
+"Cotes, 1893",
+"heterotypic"
+],
+[
+"Anthomyia platygaster",
+"Thomson, 1869",
+"heterotypic"
+],
+[
+"Anthomyia raphani",
+"Harris, 1841",
+"heterotypic"
+],
+[
+"Anthomyia raphani",
+"Harris, 1835",
+"heterotypic"
+],
+[
+"Anthomyia reces",
+"Harris, 1835",
+"heterotypic"
+],
+[
+"Anthomyia rubifrons",
+"Bigot, 1885",
+"heterotypic"
+],
+[
+"Anthomyia rubrifrons",
+"Macquart, 1851",
+"heterotypic"
+],
+[
+"Anthomyia secunda",
+"Stein, 1901",
+"heterotypic"
+],
+[
+"Anthomyia sergia",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Anthomyia simulans",
+"Stein, 1901",
+"heterotypic"
+],
+[
+"Anthomyia tinia",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Anthomyia trifilis",
+"Giglio-Tos, 1893",
+"heterotypic"
+],
+[
+"Anthomyia tyana",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Anthomyia viana",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Anthomyia zeas",
+"Riley, 1869",
+"heterotypic"
+],
+[
+"Aricia fusciceps",
+"Zetterstedt, 1845",
+"heterotypic"
+],
+[
+"Chorthophila cilicrura",
+"Rondani, 1866",
+"heterotypic"
+],
+[
+"Chortophila caesia",
+"Macquart, 1835",
+"heterotypic"
+],
+[
+"Chortophila rubrifrons",
+"Bigot, 1885",
+"heterotypic"
+],
+[
+"Chortophila spinipes",
+"Bigot, 1885",
+"heterotypic"
+],
+[
+"Dialyta cupreifrons",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Eriphia marginata",
+"Walker, 1849",
+"heterotypic"
+],
+[
+"Homalomyia rava",
+"Hutton, 1901",
+"heterotypic"
+],
+[
+"Homalomyia rupecula",
+"Bigot, 1885",
+"heterotypic"
+],
+[
+"Hylemya deceptiva",
+"Fitch, 1856",
+"heterotypic"
+],
+[
+"Phorbia novaezealandiae",
+"Hutton, 1901",
+"heterotypic"
+],
+[
+"Phorbia prisca",
+"Wulp, 1896",
+"heterotypic"
+],
+[
+"Anthomyia cana",
+"Macquart, 1835",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Bean Seed Fly",
+"Catalogue of Life"
+],
+[
+"English",
+"Onion Fly",
+"Catalogue of Life"
+],
+[
+"English",
+"Seedcorn Maggot",
+"TAXREF"
+]
+],
+"ncbi": {
+"all": 13395,
+"COI": 13323,
+"16S": 47,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Delia platura",
+"bold": 25906,
+"checked": "2026-12-25"
+},
+"Dolycoris indicus": {
+"dna": "Dolycoris indicus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 6,
+"COI": 5,
+"16S": 5,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Dolycoris indicus",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Helicoverpa armigera": {
+"dna": "Helicoverpa armigera",
+"syn": [
+[
+"Noctua armigera",
+"Hübner, 1808",
+"homotypic"
+],
+[
+"Helicoverpa insularis",
+"Walker, 1875",
+"heterotypic"
+],
+[
+"Heliothis conferta",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Heliothis fusca",
+"Cockerell, 1889",
+"heterotypic"
+],
+[
+"Heliothis guidellii",
+"Constantini, 1922",
+"heterotypic"
+],
+[
+"Heliothis pulverosa",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Heliothis rama",
+"Bhattacherjee & Gupta, 1972",
+"heterotypic"
+],
+[
+"Heliothis uniformis",
+"Wallengren, 1860",
+"heterotypic"
+],
+[
+"Noctua barbara",
+"Fabricius, 1794",
+"heterotypic"
+],
+[
+"Chloridea rufa",
+"Warren, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"African Bollworm Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"American Boll-worm",
+"Catalogue of Life"
+],
+[
+"English",
+"Chickpea Pod Borer Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Corn Earworm Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"cotton bollworm",
+"Catalogue of Life"
+],
+[
+"English",
+"Cotton Bollworm Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Legume Pod Borer Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Old World Bollworm",
+"Catalogue of Life"
+],
+[
+"English",
+"Scarce Bordered Sallow",
+"Catalogue of the Lepidoptera of Belgium"
+],
+[
+"English",
+"Scarce Bordered Straw",
+"TAXREF"
+],
+[
+"English",
+"Scarce Bordered Straw Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Scarce Bordered Straw or Old World Bollworm",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 179501,
+"COI": 1711,
+"16S": 32,
+"EF1a": 16,
+"wingless": 2
+},
+"ncbi_name": "Helicoverpa armigera",
+"bold": 2104,
+"checked": "2026-12-25"
+},
+"Hieroglyphus banian": {
+"dna": "Hieroglyphus banian",
+"syn": [
+[
+"Gryllus banian",
+"Fabricius, 1798",
+"homotypic"
+],
+[
+"Acridium furcifer",
+"Serville, 1838",
+"heterotypic"
+],
+[
+"Hieroglyphus banian var. elongata",
+"Uvarov, 1922",
+"heterotypic"
+],
+[
+"Hieroglyphus furcifer",
+"(Serville, 1838)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 18,
+"COI": 12,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hieroglyphus banian",
+"bold": 18,
+"checked": "2026-12-25"
+},
+"Hieroglyphus nigrorepletus": {
+"dna": "Hieroglyphus nigrorepletus",
+"syn": [
+[
+"Hieroglyphus bettoni",
+"Kirby, 1914",
+"heterotypic"
+],
+[
+"Hieroglyphus nigro-repletus",
+"Bolívar, 1912",
+"heterotypic"
+],
+[
+"Hieroglyphus vastator",
+"Carl, 1916",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 11,
+"COI": 10,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hieroglyphus nigrorepletus",
+"bold": 1,
+"checked": "2026-12-25"
+},
+"Holotrichia serrata": {
+"dna": "Holotrichia serrata",
+"syn": [
+[
+"Melolontha serrata",
+"Fabricius, 1781",
+"homotypic"
+],
+[
+"Holotrichia ceylonensis",
+"Moser, 1912",
+"heterotypic"
+],
+[
+"Holotrichia serraticollis",
+"Moser, 1912",
+"heterotypic"
+],
+[
+"Neolepidiota obscura",
+"Blackburn, 1890",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 55,
+"COI": 43,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Holotrichia serrata",
+"bold": 9,
+"checked": "2026-12-25"
+},
+"Leucania loreyi": {
+"dna": "Leucania loreyi",
+"syn": [
+[
+"Noctua loreyi",
+"Duponchel, 1827",
+"homotypic"
+],
+[
+"Borolia melanostrotoides",
+"Strand, 1915",
+"heterotypic"
+],
+[
+"Leucania caricis",
+"Treitschke, 1835",
+"heterotypic"
+],
+[
+"Leucania collecta",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Leucania curvula",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Leucania denotata",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Leucania designata",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Leucania exterior",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Leucania thoracica",
+"Walker, 1856",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Cosmopolitan",
+"Catalogue of Life"
+],
+[
+"English",
+"false army worm",
+"Catalogue of Life"
+],
+[
+"English",
+"nightfeeding rice armyworm",
+"Catalogue of Life"
+],
+[
+"English",
+"The Cosmopolitan",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 330,
+"COI": 93,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Leucania loreyi",
+"bold": 208,
+"checked": "2026-12-25"
+},
+"Melanitis leda": {
+"dna": "Melanitis leda",
+"syn": [
+[
+"Melanitis banksia",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Melanitis bernardi",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Papilio leda",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Cyllo helena",
+"Plötz, 1880",
+"heterotypic"
+],
+[
+"Cyllo helena",
+"Westwood",
+"heterotypic"
+],
+[
+"Cyllo obsoleta",
+"Felder, 1867",
+"heterotypic"
+],
+[
+"Melanitis africana",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis bankia",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Melanitis barnardi",
+"Lucas, 1892",
+"heterotypic"
+],
+[
+"Melanitis bouruana",
+"Holland, 1900",
+"heterotypic"
+],
+[
+"Melanitis buruana",
+"Fruhstorfer",
+"heterotypic"
+],
+[
+"Melanitis celebicola",
+"Martin, 1929",
+"heterotypic"
+],
+[
+"Melanitis crimisa",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis desperatat",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis destitans",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis determinata",
+"Butler, 1885",
+"heterotypic"
+],
+[
+"Melanitis dominans",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis fulvescens",
+"Guenée, 1863",
+"heterotypic"
+],
+[
+"Melanitis hopkinsi",
+"Riley, 1929",
+"heterotypic"
+],
+[
+"Melanitis ismenides",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis kiriwinae",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis lacrima",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis levuna",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis moluccarum",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis mycena",
+"Cramer, 1782",
+"heterotypic"
+],
+[
+"Melanitis obsolescens",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis offaka",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis palliata",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis plagiata",
+"Aurivillius, 1911",
+"heterotypic"
+],
+[
+"Melanitis ponapensis",
+"Mathew",
+"heterotypic"
+],
+[
+"Melanitis salomonis",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis simessa",
+"Fruhstorfer, 1911",
+"heterotypic"
+],
+[
+"Melanitis solandra",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Melanitis taitensis",
+"Felder, 1862",
+"heterotypic"
+],
+[
+"Melanitis zitenides",
+"Fruhstorfer, 1908",
+"heterotypic"
+],
+[
+"Melanitis ambasara",
+"Moore, 1857",
+"heterotypic"
+],
+[
+"Melanitis arcensia",
+"Fruhstorfer, 1908",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Evening Brown",
+"Catalogue of Life"
+],
+[
+"English",
+"Evening Brown",
+"Catalogue of Life"
+],
+[
+"English",
+"Twilight Brown",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"সাঁঝলা",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"കരിയില ശലഭം",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"அந்திச் சிறகன்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 876,
+"COI": 198,
+"16S": 23,
+"EF1a": 88,
+"wingless": 87
+},
+"ncbi_name": "Melanitis leda",
+"bold": 363,
+"checked": "2026-12-25"
+},
+"Monolepta signata": {
+"dna": "Monolepta signata",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 584,
+"COI": 9,
+"16S": 3,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Monolepta signata",
+"bold": 14,
+"checked": "2026-12-25"
+},
+"Myllocerus discolor": {
+"dna": "Myllocerus discolor",
+"syn": [
+[
+"Myllocerus discolor",
+"Boheman, 1834",
+"homotypic"
+],
+[
+"Myllocerus canescens",
+"Marshall, 1916",
+"heterotypic"
+],
+[
+"Myllocerus persicus",
+"Zumpt, 1938",
+"heterotypic"
+],
+[
+"Myllocerus variegatus",
+"Boheman, 1842",
+"heterotypic"
+],
+[
+"Myllocerus uniformis",
+"Marshall, 1916",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Myllocerus discolor",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Myllocerus undecimpustulatus": {
+"dna": "Myllocerus undecimpustulatus",
+"syn": [
+[
+"Myllocerus undecimpustulatus",
+"Faust, 1891",
+"homotypic"
+],
+[
+"Myllocerus (Myllocerus) undecimpustulatus maculosus",
+"Desbrochers des Loges, 1899",
+"heterotypic"
+],
+[
+"Myllocerus (Myllocerus) undecimpustulatus marmoratus",
+"Faust, 1897",
+"heterotypic"
+],
+[
+"Myllocerus fausti",
+"Formánek, 1927",
+"heterotypic"
+],
+[
+"Myllocerus maculosus",
+"Desbrochers des Loges, 1899",
+"heterotypic"
+],
+[
+"Myllocerus marmoratus",
+"Faust, 1897",
+"heterotypic"
+],
+[
+"Myllocerus pistor",
+"Faust, 1897",
+"heterotypic"
+],
+[
+"Myllocerus pistor pistor",
+"Faust, 1897",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 18,
+"COI": 16,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Myllocerus undecimpustulatus",
+"bold": 28,
+"checked": "2026-12-25"
+},
+"Myllocerus viridanus": {
+"dna": "Myllocerus viridanus",
+"syn": [
+[
+"Curculio viridanus",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Myllocerus angustifrons",
+"Faust, 1897",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 20,
+"COI": 19,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Myllocerus viridanus",
+"bold": 19,
+"checked": "2026-12-25"
+},
+"Mythimna separata": {
+"dna": "Mythimna separata",
+"syn": [
+[
+"Leucania separata",
+"Walker, 1865",
+"homotypic"
+],
+[
+"Mythimna luteomaculata",
+"Bremer, 1853",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Oriental armyworm",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1369,
+"COI": 337,
+"16S": 7,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Mythimna separata",
+"bold": 319,
+"checked": "2026-12-25"
+},
+"Nezara viridula": {
+"dna": "Nezara viridula",
+"syn": [],
+"cm": [
+[
+"English",
+"Common Green Vegetable Bug",
+"Catalogue of Life"
+],
+[
+"English",
+"green stink bug",
+"Catalogue of Life"
+],
+[
+"English",
+"Green vegetable bug",
+"Catalogue of Life"
+],
+[
+"English",
+"Southern Green Shield Bug",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Southern Green Shieldbug",
+"Catalogue of Life"
+],
+[
+"English",
+"Southern Green Stink Bug",
+"Martha's Vineyard species checklist"
+]
+],
+"ncbi": {
+"all": 1245,
+"COI": 586,
+"16S": 24,
+"EF1a": 167,
+"wingless": 0
+},
+"ncbi_name": "Nezara viridula",
+"bold": 710,
+"checked": "2026-12-25"
+},
+"Odontotermes obesus": {
+"dna": "Odontotermes obesus",
+"syn": [
+[
+"Termes obesus",
+"Rambur, 1842",
+"homotypic"
+],
+[
+"Odontotermes (Cyclotermes) assamensis",
+"Holmgren, 1913",
+"heterotypic"
+],
+[
+"Odontotermes (Cyclotermes) bangalorensis",
+"Holmgren, 1913",
+"heterotypic"
+],
+[
+"Odontotermes (Cyclotermes) flavomaculatus",
+"Holmgren & Holmgren, 1917",
+"heterotypic"
+],
+[
+"Odontotermes (Cyclotermes) obesus oculatus",
+"Silvestri, 1923",
+"heterotypic"
+],
+[
+"Termes (Cyclotermes) orissae",
+"Snyder, 1934",
+"heterotypic"
+],
+[
+"Termes fatalis",
+"König, 1779",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 101,
+"COI": 37,
+"16S": 31,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Odontotermes obesus",
+"bold": 24,
+"checked": "2026-12-25"
+},
+"Oedaleus senegalensis": {
+"dna": "Oedaleus senegalensis",
+"syn": [
+[
+"Pachytylus senegalensis",
+"Krauss, 1877",
+"homotypic"
+],
+[
+"Ctypohippus arenivolans",
+"Butler, 1881",
+"heterotypic"
+],
+[
+"Oedaleus dimidiatus",
+"Bolívar, 1889",
+"heterotypic"
+],
+[
+"Oedaleus mlocosiewiczi",
+"Bolívar, 1884",
+"heterotypic"
+],
+[
+"Oedaleus mlokosiewitchi",
+"Bolívar, 1884",
+"heterotypic"
+],
+[
+"Oedalius senegalensis",
+"(Krauss, 1877)",
+"heterotypic"
+],
+[
+"Pachytylus mlokoziewiztcki",
+"Bolívar, 1884",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Senegalese Grasshopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 2,
+"COI": 0,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Oedaleus senegalensis",
+"bold": 8,
+"checked": "2026-12-25"
+},
+"Olene mendosa": {
+"dna": "Olene mendosa",
+"syn": [
+[
+"Antipha basalis",
+"Walker, 1855",
+"heterotypic"
+],
+[
+"Dasychira basalis",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Dasychira basigera",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Dasychira divisa",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Dasychira sawanta",
+"Moore, 1860",
+"heterotypic"
+],
+[
+"Nioda fusiformis",
+"Walker, 1855",
+"heterotypic"
+],
+[
+"Olene ruficata",
+"Swinhoe, 1923",
+"heterotypic"
+],
+[
+"Rilia distinguenda",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Rilia lanceolata",
+"Walker, 1855",
+"heterotypic"
+],
+[
+"Turriga invasa",
+"Walker, 1869",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown Tussock Moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 12,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Olene mendosa",
+"bold": 54,
+"checked": "2026-12-25"
+},
+"Olepa ricini": {
+"dna": "Olepa ricini",
+"syn": [
+[
+"Bombyx ricini",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Pericallia ricini",
+"(Fabricius, 1775)",
+"heterotypic"
+],
+[
+"Pericallia zerah",
+"(Stoll, 1782)",
+"heterotypic"
+],
+[
+"Phalaena zerah",
+"Stoll, 1782",
+"heterotypic"
+]
+],
+"cm": [
+[
+"Malayalam",
+"സകലൻ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 20,
+"COI": 18,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Olepa ricini",
+"bold": 42,
+"checked": "2026-12-25"
+},
+"Ostrinia furnacalis": {
+"dna": "Ostrinia furnacalis",
+"syn": [
+[
+"Botys furnacalis",
+"Guenée, 1854",
+"homotypic"
+],
+[
+"Botys damoalis",
+"Walker, 1959",
+"heterotypic"
+],
+[
+"Botys salentialis",
+"Snellen, 1880",
+"heterotypic"
+],
+[
+"Pyrausta polygoni",
+"Dyar, 1905",
+"heterotypic"
+],
+[
+"Pyrausta vastatrix",
+"Schultze, 1908",
+"heterotypic"
+],
+[
+"Spilodes kodzukalis",
+"Matsumura, 1897",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Corn Borer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 99593,
+"COI": 3284,
+"16S": 12,
+"EF1a": 12,
+"wingless": 65
+},
+"ncbi_name": "Ostrinia furnacalis",
+"bold": 2715,
+"checked": "2026-12-25"
+},
+"Oxya chinensis": {
+"dna": "Oxya chinensis",
+"syn": [
+[
+"Gryllus chinensis",
+"Thunberg, 1815",
+"homotypic"
+],
+[
+"Gryllus lutescens",
+"Thunberg, 1815",
+"heterotypic"
+],
+[
+"Oxya chinensis chinensis",
+"(Thunberg, 1815)",
+"heterotypic"
+],
+[
+"Oxya vittigera",
+"(Blanchard, 1853)",
+"heterotypic"
+],
+[
+"Acridium vittigerum",
+"Blanchard, 1853",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Chinese rice grasshopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Small rice grasshopper",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+]
+],
+"ncbi": {
+"all": 101,
+"COI": 14,
+"16S": 12,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Oxya chinensis",
+"bold": 9,
+"checked": "2026-12-25"
+},
+"Patanga succincta": {
+"dna": "Patanga succincta",
+"syn": [
+[
+"Gryllus succinctus",
+"Johannson, 1763",
+"homotypic"
+],
+[
+"Acridium assectator",
+"Fischer von Waldheim, 1833",
+"heterotypic"
+],
+[
+"Acridium elongatum",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Acridium rubescens",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Acridium succinctum",
+"(Johannson, 1763)",
+"heterotypic"
+],
+[
+"Acridium zehntneri",
+"Zehntner, 1897",
+"heterotypic"
+],
+[
+"Cyrtacanthacris assectator",
+"(Fischer von Waldheim, 1833)",
+"heterotypic"
+],
+[
+"Cyrtacanthacris fusilinea",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Cyrtacanthacris inficita",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Cyrtacanthacris rubescens",
+"(Walker, 1870)",
+"heterotypic"
+],
+[
+"Cyrtacanthacris sternocardias",
+"Bolívar, 1914",
+"heterotypic"
+],
+[
+"Cyrtacanthacris succincta",
+"(Johannson, 1763)",
+"heterotypic"
+],
+[
+"Gryllus (Locusta) succinctus",
+"Johannson, 1763",
+"heterotypic"
+],
+[
+"Locusta succincta",
+"(Johannson, 1763)",
+"heterotypic"
+],
+[
+"Nomadacris (Patanga) succincta",
+"(Johannson, 1763)",
+"heterotypic"
+],
+[
+"Nomadacris succincta",
+"(Johannson, 1763)",
+"heterotypic"
+],
+[
+"Orthacanthacris succincta",
+"(Johannson, 1763)",
+"heterotypic"
+],
+[
+"Patanga (Patanga) succincta",
+"(Johannson, 1763)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 14,
+"COI": 10,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Patanga succincta",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Peregrinus maidis": {
+"dna": "Peregrinus maidis",
+"syn": [
+[
+"Delphax maidis",
+"Ashmead, 1890",
+"homotypic"
+],
+[
+"Peregrinus maydis",
+"Ashmead, 1890",
+"homotypic"
+],
+[
+"Delphacodes albinotatus",
+"(Crawford, 1914)",
+"heterotypic"
+],
+[
+"Delphax psylloides",
+"Lethierry, 1894",
+"heterotypic"
+],
+[
+"Dicranotropis maidis",
+"(Ashmead, 1890)",
+"heterotypic"
+],
+[
+"Liburnia psylloides",
+"(Lethierry, 1894)",
+"heterotypic"
+],
+[
+"Megamelus teapae albinotatus",
+"Crawford, 1914",
+"heterotypic"
+],
+[
+"Pundaluoya simplicia",
+"Distant, 1906",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"corn delphacid",
+"Catalogue of Life"
+],
+[
+"English",
+"Corn leafhopper",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+],
+[
+"English",
+"corn planthopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Maize planthopper",
+"TAXREF"
+]
+],
+"ncbi": {
+"all": 20748,
+"COI": 16,
+"16S": 5,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Peregrinus maidis",
+"bold": 23,
+"checked": "2026-12-25"
+},
+"Protaetia alboguttata": {
+"dna": "Protaetia alboguttata",
+"syn": [
+[
+"Cetonia alboguttata",
+"Vigors, 1826",
+"homotypic"
+],
+[
+"Cetonia saundersii",
+"Bainbridge, 1842",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 4,
+"COI": 4,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Protaetia alboguttata",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Pyrilla perpusilla": {
+"dna": "Pyrilla perpusilla",
+"syn": [
+[
+"Pyrops perpusilla",
+"Walker, 1851",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian Sugarcane Grasshopper",
+"Catalogue of Life"
+],
+[
+"English",
+"Sugarcane Planthopper",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 7,
+"COI": 7,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pyrilla perpusilla",
+"bold": 63,
+"checked": "2026-12-25"
+},
+"Rhopalosiphum maidis": {
+"dna": "Rhopalosiphum maidis",
+"syn": [
+[
+"Aphis maidis",
+"Fitch, 1856",
+"homotypic"
+],
+[
+"Aphis (Genuini) maidis",
+"Fitch, 1856",
+"heterotypic"
+],
+[
+"Aphis adusta",
+"Zehntner, 1897",
+"heterotypic"
+],
+[
+"Aphis africana",
+"Theobald, 1914",
+"heterotypic"
+],
+[
+"Aphis cooki",
+"(Essig, 1911)",
+"heterotypic"
+],
+[
+"Aphis cookii",
+"Essig, 1911",
+"heterotypic"
+],
+[
+"Aphis maydis",
+"(Fitch, 1856)",
+"heterotypic"
+],
+[
+"Aphis vulpiae",
+"Del Guercio, 1914",
+"heterotypic"
+],
+[
+"Rhopalosiphon cookii",
+"(Essig, 1911)",
+"heterotypic"
+],
+[
+"Rhopalosiphon zeae",
+"",
+"heterotypic"
+],
+[
+"Rhopalosiphum maydis",
+"",
+"heterotypic"
+],
+[
+"Rhopalosiphum obnoxia",
+"",
+"heterotypic"
+],
+[
+"Rhopalosiphum setariae",
+"",
+"heterotypic"
+],
+[
+"Rhopalosiphum zeae",
+"Rusanova, 1942",
+"heterotypic"
+],
+[
+"Siphonaphis maidis",
+"(Fitch, 1856)",
+"heterotypic"
+],
+[
+"Stenaphis monticallii",
+"(Del Guercio, 1914)",
+"heterotypic"
+],
+[
+"Stenaphis monticellii",
+"Del Guercio, 1914",
+"heterotypic"
+],
+[
+"Aphis avenae",
+"",
+"heterotypic"
+],
+[
+"Rhopalosiphon maidis",
+"(Fitch, 1856)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Corn leaf aphid",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"Maize Aphid, Corn Leaf Aphid",
+"TAXREF"
+],
+[
+"English",
+"Puceron vert du mais (Leclant 2000)",
+"DAISIE - Inventory of alien invasive species in Europe"
+]
+],
+"ncbi": {
+"all": 38899,
+"COI": 172,
+"16S": 11,
+"EF1a": 13,
+"wingless": 0
+},
+"ncbi_name": "Rhopalosiphum maidis",
+"bold": 336,
+"checked": "2026-12-25"
+},
+"Sesamia inferens": {
+"dna": "Sesamia inferens",
+"syn": [
+[
+"Leucania inferens",
+"Walker, 1856",
+"homotypic"
+],
+[
+"Leucania proscripta",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Nonagria gracilis",
+"Butler, 1880",
+"heterotypic"
+],
+[
+"Nonagria innocens",
+"Butler, 1881",
+"heterotypic"
+],
+[
+"Sesamia albiciliata",
+"Snellen, 1880",
+"heterotypic"
+],
+[
+"Sesamia creticoides",
+"Strand, 1920",
+"heterotypic"
+],
+[
+"Sesamia hirayamae",
+"Matsumura, 1929",
+"heterotypic"
+],
+[
+"Sesamia kosempona",
+"Strand, 1920",
+"heterotypic"
+],
+[
+"Sesamia sokutsuana",
+"Strand, 1920",
+"heterotypic"
+],
+[
+"Sesamia tranquilaris",
+"Butler, 1880",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Noctuid moth",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+],
+[
+"English",
+"Purple Stem Borer",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 723,
+"COI": 264,
+"16S": 6,
+"EF1a": 14,
+"wingless": 0
+},
+"ncbi_name": "Sesamia inferens",
+"bold": 238,
+"checked": "2026-12-25"
+},
+"Sitophilus oryzae": {
+"dna": "Sitophilus oryzae",
+"syn": [],
+"cm": [
+[
+"English",
+"Lesser Rice Weevil",
+"Checklist of Vermont Species"
+],
+[
+"English",
+"Rice Weevil",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 55350,
+"COI": 540,
+"16S": 15,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Sitophilus oryzae",
+"bold": 554,
+"checked": "2026-12-25"
+},
+"Sitophilus zeamais": {
+"dna": "Sitophilus zeamais",
+"syn": [
+[
+"Sitophilus zea-mais",
+"Motschulsky, V. de, 1855",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"greater grain weevil",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Greater Rice Weevil",
+"TAXREF"
+],
+[
+"English",
+"Maize Weevil",
+"United Kingdom Species Inventory (UKSI)"
+],
+[
+"English",
+"Palm weevil",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+]
+],
+"ncbi": {
+"all": 1619,
+"COI": 323,
+"16S": 17,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Sitophilus zeamais",
+"bold": 345,
+"checked": "2026-12-25"
+},
+"Sitotroga cerealella": {
+"dna": "Sitotroga cerealella",
+"syn": [
+[
+"Alucita cerealella",
+"Olivier, 1789",
+"homotypic"
+],
+[
+"Alucita cereella",
+"Bosc, 1800",
+"heterotypic"
+],
+[
+"Aristotelia ochrescens",
+"Meyrick, 1938",
+"heterotypic"
+],
+[
+"Aristotelia ochroscens",
+"Popescu-Gorj, 1992",
+"heterotypic"
+],
+[
+"Epithectis palearis",
+"Meyrick, 1913",
+"heterotypic"
+],
+[
+"Gelechia arctella",
+"Walker, 1864",
+"heterotypic"
+],
+[
+"Gelechia cereallella",
+"Dietz, 1890",
+"heterotypic"
+],
+[
+"Gelechia melanarthra",
+"Lower, 1900",
+"heterotypic"
+],
+[
+"Phalaena hordei",
+"Beckmann, 1790",
+"heterotypic"
+],
+[
+"Tinea hordei",
+"Kirby & Spence, 1815",
+"heterotypic"
+],
+[
+"Tinea pyrophagella",
+"Kollar, 1853",
+"heterotypic"
+],
+[
+"Ypsolophus granulellus",
+"Riley, 1891",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Angoumois Grain Moth",
+"TAXREF"
+],
+[
+"English",
+"French Grain-moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 144,
+"COI": 62,
+"16S": 5,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Sitotroga cerealella",
+"bold": 131,
+"checked": "2026-12-25"
+},
+"Sogatella furcifera": {
+"dna": "Sogatella furcifera",
+"syn": [
+[
+"Delphax furcifera",
+"Horváth, 1899",
+"homotypic"
+],
+[
+"Chloriona (Sogatella) furcifera",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Chloriona (Sogatella) kyusyuensis",
+"(Matsumura & Ishihara, 1945)",
+"heterotypic"
+],
+[
+"Delphacodes furcifer",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Delphax fuscifera",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Delphax nigrigenis",
+"Jacobi, 1917",
+"heterotypic"
+],
+[
+"Kirbyana furcifera",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Liburina furcifera",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Liburnia (Delphax) furcifera",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Megamelus furcifer",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Sogata distincta",
+"Distant, 1912",
+"heterotypic"
+],
+[
+"Sogata furcifera furcifera",
+"(Horváth, 1899)",
+"heterotypic"
+],
+[
+"Sogata kyusyuensis",
+"Matsumura & Ishihara, 1945",
+"heterotypic"
+],
+[
+"Sogata pallescens",
+"Distant, 1912",
+"heterotypic"
+],
+[
+"Sogata tandojamensis",
+"Qadri & Mirza, 1960",
+"heterotypic"
+],
+[
+"Sogatella furcifera distincta",
+"(Distant, 1912)",
+"heterotypic"
+],
+[
+"Sogatella furcifera pallescens",
+"(Distant, 1912)",
+"heterotypic"
+],
+[
+"Sogota fulcifera",
+"(Horváth, 1899)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"White-backed Planthopper",
+"Catalogue of Life"
+],
+[
+"English",
+"white-backed planthopper (WBPH)",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1555,
+"COI": 554,
+"16S": 247,
+"EF1a": 1,
+"wingless": 1
+},
+"ncbi_name": "Sogatella furcifera",
+"bold": 881,
+"checked": "2026-12-25"
+},
+"Spodoptera exempta": {
+"dna": "Spodoptera exempta",
+"syn": [
+[
+"Agrotis exempta",
+"Walker, 1856",
+"homotypic"
+],
+[
+"Prodenia bipars",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Prodenia ingloria",
+"Walker, 1858",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"African armyworm",
+"The Integrated Taxonomic Information System"
+],
+[
+"English",
+"African Armyworm Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"nutgrass armyworm",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 165,
+"COI": 119,
+"16S": 9,
+"EF1a": 2,
+"wingless": 0
+},
+"ncbi_name": "Spodoptera exempta",
+"bold": 151,
+"checked": "2026-12-25"
+},
+"Spodoptera exigua": {
+"dna": "Spodoptera exigua",
+"syn": [
+[
+"Noctua exigua",
+"Hübner, 1808",
+"homotypic"
+],
+[
+"Caradrina albimacula",
+"Dannehl, 1929",
+"heterotypic"
+],
+[
+"Caradrina decolorata",
+"Dannehl, 1929",
+"heterotypic"
+],
+[
+"Caradrina flavimaculata",
+"Harvey, 1876",
+"heterotypic"
+],
+[
+"Caradrina junceti",
+"Zeller, 1847",
+"heterotypic"
+],
+[
+"Caradrina pygmaea",
+"Rambur, 1834",
+"heterotypic"
+],
+[
+"Caradrina sebghana",
+"Austaut, 1880",
+"heterotypic"
+],
+[
+"Caradrina variegata",
+"Dannehl, 1929",
+"heterotypic"
+],
+[
+"Caradrina venosa",
+"Butler, 1880",
+"heterotypic"
+],
+[
+"Douzdrina protector",
+"de Laever, 1985",
+"heterotypic"
+],
+[
+"Laphygma antipodea",
+"Warren, 1914",
+"heterotypic"
+],
+[
+"Laphygma canior",
+"Strand, 1916",
+"heterotypic"
+],
+[
+"Laphygma caradrinoides",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Noctua fulgens",
+"Geyer, 1832",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Beet Armyworm",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Beet Armyworm Moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Lesser Army Worm",
+"Catalogue of Life"
+],
+[
+"English",
+"Small Mottled Willow",
+"Catalogue of the Lepidoptera of Belgium"
+]
+],
+"ncbi": {
+"all": 198525,
+"COI": 722,
+"16S": 39,
+"EF1a": 62,
+"wingless": 0
+},
+"ncbi_name": "Spodoptera exigua",
+"bold": 1028,
+"checked": "2026-12-25"
+},
+"Spodoptera frugiperda": {
+"dna": "Spodoptera frugiperda",
+"syn": [
+[
+"Spodoptera autumnalis",
+"Riley, 1871",
+"heterotypic"
+],
+[
+"Spodoptera flavimaculata",
+"Druce, 1889",
+"heterotypic"
+],
+[
+"Spodoptera fulvosa",
+"Riley, 1871",
+"heterotypic"
+],
+[
+"Spodoptera inepta",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Spodoptera macra",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Spodoptera obscura",
+"Ribbe, 1871",
+"heterotypic"
+],
+[
+"Spodoptera plagiata",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Spodoptera signifera",
+"Walker, 1856",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"autumn army worm",
+"Catalogue of Life"
+],
+[
+"English",
+"Fall Armyworm",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Fall Armyworm Moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 501944,
+"COI": 4600,
+"16S": 682,
+"EF1a": 14,
+"wingless": 1
+},
+"ncbi_name": "Spodoptera frugiperda",
+"bold": 4294,
+"checked": "2026-12-25"
+},
+"Spodoptera litura": {
+"dna": "Spodoptera litura",
+"syn": [
+[
+"Noctua litura",
+"Fabricius, 1775",
+"homotypic"
+],
+[
+"Mamestra albisparsa",
+"Walker, 1862",
+"heterotypic"
+],
+[
+"Noctua elata",
+"Fabricius, 1781",
+"heterotypic"
+],
+[
+"Noctua histrionica",
+"Fabricius, 1775",
+"heterotypic"
+],
+[
+"Orthosia conjuncta",
+"Rebel, 1921",
+"heterotypic"
+],
+[
+"Prodenia ciligera",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Prodenia declinata",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Prodenia evanescens",
+"Butler, 1884",
+"heterotypic"
+],
+[
+"Prodenia glaucistriga",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Prodenia tasmanica",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Prodenis subterminalis",
+"Walker, 1856",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Asian Cotton Leafworm",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Cutworm",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"Oriental leafworm moth",
+"Catalogue of Life"
+],
+[
+"English",
+"Tropical armyworm moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 59660,
+"COI": 1995,
+"16S": 39,
+"EF1a": 10,
+"wingless": 5
+},
+"ncbi_name": "Spodoptera litura",
+"bold": 845,
+"checked": "2026-12-25"
+},
+"Spodoptera mauritia": {
+"dna": "Spodoptera mauritia",
+"syn": [
+[
+"Hadena mauritia",
+"Boisduval, 1833",
+"homotypic"
+],
+[
+"Spodoptera permbuda",
+"Boisduval, 1833",
+"homotypic"
+],
+[
+"Spodoptera acronyctiformis",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Spodoptera acronyctoides",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Spodoptera aliena",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Spodoptera effeminata",
+"Warren, 1911",
+"heterotypic"
+],
+[
+"Spodoptera filium",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Spodoptera filium",
+"Swinhoe, 1900",
+"heterotypic"
+],
+[
+"Spodoptera formosana",
+"Matsumura, 1913",
+"heterotypic"
+],
+[
+"Spodoptera infecta",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Spodoptera insignata",
+"Walker, 1856",
+"heterotypic"
+],
+[
+"Spodoptera margarita",
+"Hawthorne, 1897",
+"heterotypic"
+],
+[
+"Spodoptera nubes",
+"Guenée, 1852",
+"heterotypic"
+],
+[
+"Spodoptera obliqua",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Spodoptera ogasawarensis",
+"Matsumura, 1926",
+"heterotypic"
+],
+[
+"Spodoptera permuda",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Spodoptera squalida",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Spodoptera submarginalis",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Spodoptera transducta",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Spodoptera venustula",
+"Walker, 1865",
+"heterotypic"
+],
+[
+"Spodoptera yernauxi",
+"Hulstaert, 1924",
+"heterotypic"
+],
+[
+"Spodoptera bisignata",
+"Walker, 1865",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Lawn Armyworm",
+"TAXREF"
+],
+[
+"English",
+"Lawn Armyworm Moth",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 68,
+"COI": 27,
+"16S": 9,
+"EF1a": 2,
+"wingless": 0
+},
+"ncbi_name": "Spodoptera mauritia",
+"bold": 371,
+"checked": "2026-12-25"
+},
+"Tribolium castaneum": {
+"dna": "Tribolium castaneum",
+"syn": [],
+"cm": [
+[
+"English",
+"bran bug",
+"Catalogue of Life"
+],
+[
+"English",
+"Bran bug.",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Ferrugineous flour beetle",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Red flour beetle",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"red grain beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Rust-red Flour Beetle",
+"TAXREF"
+],
+[
+"English",
+"Rust-red Flour-beetle",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"മാവുവണ്ട്",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 129095,
+"COI": 510,
+"16S": 182,
+"EF1a": 8,
+"wingless": 16
+},
+"ncbi_name": "Tribolium castaneum",
+"bold": 378,
+"checked": "2026-12-25"
+}
+}
