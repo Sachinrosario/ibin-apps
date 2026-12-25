@@ -3051,7 +3051,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (6 of 54 changed), current families, IUCN status, synonyms, common names and DNA barcodes of the maize pests. Characters, pictures and matching stay as in the original.",
           "facts": [
             "Catalogue of Life names",
@@ -3068,35 +3068,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "PestIdentification2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "4.3 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "PestIdentification2.exe",
-              "size": "",
+              "size": "8.0 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "PestIdentification2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "8.1 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "PestIdentification2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "3.9 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "PestIdentification2_2.0.0_offline.zip",
-              "size": "",
+              "size": "2.5 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
