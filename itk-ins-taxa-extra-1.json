@@ -1,0 +1,1235 @@
+{
+"Acheta domesticus": {
+"dna": "Acheta domesticus",
+"syn": [
+[
+"Gryllus (Acheta) domesticus",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Acheta melanocephalus",
+"Zacher, 1917",
+"heterotypic"
+],
+[
+"Gryllulus domesticus",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Gryllus aegyptiacus",
+"Haan, 1843",
+"heterotypic"
+],
+[
+"Gryllus domesticus",
+"Linnaeus, 1758",
+"heterotypic"
+],
+[
+"Gryllus transversalis",
+"Walker, 1871",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common House Cricket",
+"Catalogue of Life"
+],
+[
+"English",
+"Cricket on the Hearth",
+"Catalogue of Life"
+],
+[
+"English",
+"European House-Cricket",
+"Catalogue of Life"
+],
+[
+"English",
+"House Cricket",
+"TAXREF"
+],
+[
+"English",
+"house-cricket",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"വീട്ടു ചീവീട്",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"Дьиэ чөкчөҥөтө",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 1803,
+"COI": 156,
+"16S": 21,
+"EF1a": 3,
+"wingless": 1
+},
+"ncbi_name": "Acheta domesticus",
+"bold": 179,
+"checked": "2026-12-25"
+},
+"Anoplocnemis phasianus": {
+"dna": "Anoplocnemis phasianus",
+"syn": [
+[
+"Cimex phasianus",
+"Fabricius, 1781",
+"homotypic"
+],
+[
+"Lygaeus erythronotus",
+"Lichtenstein, 1796",
+"heterotypic"
+],
+[
+"Lygaeus tumidipes",
+"Fabricius, 1803",
+"heterotypic"
+],
+[
+"Lygaeus varus",
+"Lichtenstein, 1796",
+"heterotypic"
+],
+[
+"Mictis castanea",
+"Dallas, 1852",
+"heterotypic"
+],
+[
+"Mictis dubia",
+"Dallas, 1852",
+"heterotypic"
+],
+[
+"Mictis ferrifera",
+"Walker, 1871",
+"heterotypic"
+],
+[
+"Mictis lata",
+"Dallas, 1852",
+"heterotypic"
+],
+[
+"Myctis affinis",
+"Westwood, 1842",
+"heterotypic"
+],
+[
+"Myctis bicolor",
+"Westwood, 1842",
+"heterotypic"
+],
+[
+"Myctis punctum",
+"Westwood, 1842",
+"heterotypic"
+],
+[
+"Physomerus mictiformis",
+"Walker, 1871",
+"heterotypic"
+],
+[
+"Lygaeus grossipes",
+"Fabricius, 1803",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 23,
+"COI": 15,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Anoplocnemis phasianus",
+"bold": 5,
+"checked": "2026-12-25"
+},
+"Apis dorsata": {
+"dna": "Apis dorsata",
+"syn": [
+[
+"Apis dorsata indica",
+"Sharma & Thakur, 1999",
+"heterotypic"
+],
+[
+"Apis dorsata torsada",
+"Engel, 2003",
+"heterotypic"
+],
+[
+"Apis nigripennis",
+"Latreille, 1804",
+"heterotypic"
+],
+[
+"Megapis dorsata",
+"(Fabricius, 1793)",
+"heterotypic"
+],
+[
+"Megapis zonata",
+"(Smith, 1859)",
+"heterotypic"
+],
+[
+"Apis bicolor",
+"Klug, 1807",
+"heterotypic"
+],
+[
+"Apis testacea",
+"Smith, 1857",
+"heterotypic"
+],
+[
+"Apis zonata",
+"Smith, 1859",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Giant Honey Bee",
+"Catalogue of Life"
+],
+[
+"Bengali",
+"বৃহৎ মৌমাছি",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"મોટી મધમાખી",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"महासारस मधुमक्खी",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"බඹර මැස්සා",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"பெரிய தேனீ",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"పెద్ద తేనెటీగ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 30361,
+"COI": 354,
+"16S": 45,
+"EF1a": 11,
+"wingless": 4
+},
+"ncbi_name": "Apis dorsata",
+"bold": 447,
+"checked": "2026-12-25"
+},
+"Batocera rufomaculata": {
+"dna": "Batocera rufomaculata",
+"syn": [
+[
+"Batocera (Batocera) rufomaculata",
+"",
+"heterotypic"
+],
+[
+"Batocera chlorinda",
+"Thomson, 1857",
+"heterotypic"
+],
+[
+"Batocera diana",
+"Nonfried, 1892",
+"heterotypic"
+],
+[
+"Batocera horsfieldi var. kuntzeni",
+"Kriesche, 1915",
+"heterotypic"
+],
+[
+"Batocera lineolata kuntzeni",
+"Kriesche, 1915",
+"heterotypic"
+],
+[
+"Batocera lineolata var. kuntzeni",
+"Kriesche, 1915",
+"heterotypic"
+],
+[
+"Batocera polli",
+"Gahan, 1890",
+"heterotypic"
+],
+[
+"Batocera rubra",
+"",
+"heterotypic"
+],
+[
+"Batocera rufomaculata chlorinda",
+"Thomson, 1857",
+"heterotypic"
+],
+[
+"Batocera rufomaculata polli",
+"Gahan, 1890",
+"heterotypic"
+],
+[
+"Batocera rufomaculata rufomaculata",
+"",
+"heterotypic"
+],
+[
+"Batocera rufomaculata thysbe",
+"Thomson, 1878",
+"heterotypic"
+],
+[
+"Batocera rufomaculata var. diana",
+"Nonfried, 1892",
+"heterotypic"
+],
+[
+"Batocera rufomaculata var. flavescens",
+"Gilmour & Dibb, 1948",
+"heterotypic"
+],
+[
+"Batocera rufomaculata var. polli",
+"Gahan, 1890",
+"heterotypic"
+],
+[
+"Batocera rufomaculata var. thysbe",
+"Thomson, 1878",
+"heterotypic"
+],
+[
+"Batocera thysbe",
+"Thomson, 1878",
+"heterotypic"
+],
+[
+"Cerambyx (Stenocorus) cruentatus",
+"Gmelin, 1790",
+"heterotypic"
+],
+[
+"Cerambyx rubiginosus",
+"Voet, 1781",
+"heterotypic"
+],
+[
+"Cerambyx rubus",
+"",
+"heterotypic"
+],
+[
+"Batocera rubus",
+"",
+"misapplied"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 12,
+"COI": 9,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Batocera rufomaculata",
+"bold": 5,
+"checked": "2026-12-25"
+},
+"Chloracris brullei": {
+"dna": "Chloracris brullei",
+"syn": [
+[
+"Pseudophyllus brullei",
+"(Pictet & Saussure, 1892)",
+"heterotypic"
+],
+[
+"Pseudophyllus harrisoni",
+"Rehn, 1902",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Chloracris brullei",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Coridius nepalensis": {
+"dna": "Coridius nepalensis",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 8,
+"COI": 3,
+"16S": 5,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Coridius nepalensis",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Dalader planiventris": {
+"dna": "Dalader planiventris",
+"syn": [
+[
+"Acanonicus planiventris",
+"Westwood, 1842",
+"homotypic"
+],
+[
+"Dalader rotundicosta",
+"Amyot & Serville, 1843",
+"homotypic"
+],
+[
+"Dalader rotundicostata",
+"Amyot & Serville, 1843",
+"homotypic"
+],
+[
+"Dalader planiventris",
+"",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 9,
+"COI": 2,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Dalader planiventris",
+"bold": 2,
+"checked": "2026-12-25"
+},
+"Dundubia rufivena": {
+"dna": "Dundubia rufivena",
+"syn": [
+[
+"Dundubia intemerata",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Dundubia intenerata",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Dundubia intermerata",
+"Walker, 1857",
+"heterotypic"
+],
+[
+"Dundubia mellea",
+"Distant, 1889",
+"heterotypic"
+],
+[
+"Dundubia rufivena rufivena",
+"Walker, 1850",
+"heterotypic"
+],
+[
+"Fidicina confinis",
+"Walker, 1868",
+"heterotypic"
+],
+[
+"Pomponia intemerata",
+"(Walker, 1857)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 1,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Dundubia rufivena",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Erthesina fullo": {
+"dna": "Erthesina fullo",
+"syn": [],
+"cm": [
+[
+"English",
+"Yellow spotted stink bug",
+"Catalogue of Life"
+],
+[
+"English",
+"Yellow-spotted Stink Bug",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 19,
+"COI": 13,
+"16S": 7,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Erthesina fullo",
+"bold": 11,
+"checked": "2026-12-25"
+},
+"Gryllotalpa orientalis": {
+"dna": "Gryllotalpa orientalis",
+"syn": [
+[
+"Curtilla oryctes",
+"(Scudder, 1869)",
+"heterotypic"
+],
+[
+"Gryllotalpa oryctes",
+"Scudder, 1869",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Grasshopper",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"Oriental Mole Cricket",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 98,
+"COI": 33,
+"16S": 5,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Gryllotalpa orientalis",
+"bold": 30,
+"checked": "2026-12-25"
+},
+"Hieroglyphus banian": {
+"dna": "Hieroglyphus banian",
+"syn": [
+[
+"Gryllus banian",
+"Fabricius, 1798",
+"homotypic"
+],
+[
+"Acridium furcifer",
+"Serville, 1838",
+"heterotypic"
+],
+[
+"Hieroglyphus banian var. elongata",
+"Uvarov, 1922",
+"heterotypic"
+],
+[
+"Hieroglyphus furcifer",
+"(Serville, 1838)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 18,
+"COI": 12,
+"16S": 2,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hieroglyphus banian",
+"bold": 18,
+"checked": "2026-12-25"
+},
+"Laccotrephes ruber": {
+"dna": "Laccotrephes ruber",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 2,
+"COI": 2,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Laccotrephes ruber",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Lucanus laminifer": {
+"dna": "Lucanus laminifer",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 3,
+"COI": 2,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lucanus laminifer",
+"bold": 1,
+"checked": "2026-12-25"
+},
+"Megapomponia imperatoria": {
+"dna": "Megapomponia imperatoria",
+"syn": [
+[
+"Cicada imperatoria",
+"Westwood, 1842",
+"homotypic"
+],
+[
+"Dundubia imperatoria",
+"(Westwood, 1842)",
+"heterotypic"
+],
+[
+"Pomponia imperatoria",
+"(Westwood, 1842)",
+"heterotypic"
+],
+[
+"Pomponia impteratoria",
+"(Westwood, 1842)",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Empress Cicada",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Megapomponia imperatoria",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Myrmica rubra": {
+"dna": "Myrmica rubra",
+"syn": [
+[
+"Formica rubra",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Myrmica laevinodis",
+"Nylander, 1846",
+"heterotypic"
+],
+[
+"Myrmica laevinodis bruesi",
+"Weber, 1947",
+"heterotypic"
+],
+[
+"Myrmica laevinodis europaea",
+"Finzi, 1926",
+"heterotypic"
+],
+[
+"Myrmica longiscapus",
+"Curtis, 1854",
+"heterotypic"
+],
+[
+"Myrmica microrubra",
+"Seifert, 1993",
+"heterotypic"
+],
+[
+"Myrmica rubra champlaini",
+"Forel, 1901",
+"heterotypic"
+],
+[
+"Myrmica rubra europaea",
+"Finzi, 1926",
+"heterotypic"
+],
+[
+"Myrmica rubra laevinodis",
+"Nylander, 1846",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"European fire ant",
+"Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+],
+[
+"English",
+"Red Ant",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 87601,
+"COI": 1784,
+"16S": 2,
+"EF1a": 4,
+"wingless": 2
+},
+"ncbi_name": "Myrmica rubra",
+"bold": 2232,
+"checked": "2026-12-25"
+},
+"Nezara viridula": {
+"dna": "Nezara viridula",
+"syn": [],
+"cm": [
+[
+"English",
+"Common Green Vegetable Bug",
+"Catalogue of Life"
+],
+[
+"English",
+"green stink bug",
+"Catalogue of Life"
+],
+[
+"English",
+"Green vegetable bug",
+"Catalogue of Life"
+],
+[
+"English",
+"Southern Green Shield Bug",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"Southern Green Shieldbug",
+"Catalogue of Life"
+],
+[
+"English",
+"Southern Green Stink Bug",
+"Martha's Vineyard species checklist"
+]
+],
+"ncbi": {
+"all": 1245,
+"COI": 586,
+"16S": 24,
+"EF1a": 167,
+"wingless": 0
+},
+"ncbi_name": "Nezara viridula",
+"bold": 710,
+"checked": "2026-12-25"
+},
+"Odontotermes obesus": {
+"dna": "Odontotermes obesus",
+"syn": [
+[
+"Termes obesus",
+"Rambur, 1842",
+"homotypic"
+],
+[
+"Odontotermes (Cyclotermes) assamensis",
+"Holmgren, 1913",
+"heterotypic"
+],
+[
+"Odontotermes (Cyclotermes) bangalorensis",
+"Holmgren, 1913",
+"heterotypic"
+],
+[
+"Odontotermes (Cyclotermes) flavomaculatus",
+"Holmgren & Holmgren, 1917",
+"heterotypic"
+],
+[
+"Odontotermes (Cyclotermes) obesus oculatus",
+"Silvestri, 1923",
+"heterotypic"
+],
+[
+"Termes (Cyclotermes) orissae",
+"Snyder, 1934",
+"heterotypic"
+],
+[
+"Termes fatalis",
+"König, 1779",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 101,
+"COI": 37,
+"16S": 31,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Odontotermes obesus",
+"bold": 24,
+"checked": "2026-12-25"
+},
+"Oxya fuscovittata": {
+"dna": "Oxya fuscovittata",
+"syn": [
+[
+"Gryllus fuscovittatus",
+"Marschall, 1836",
+"homotypic"
+],
+[
+"Oxya oryzivora",
+"Willemse, 1925",
+"heterotypic"
+],
+[
+"Oxya turanica",
+"Uvarov, 1912",
+"heterotypic"
+],
+[
+"Oxya uvarovi",
+"Willemse, 1925",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 21,
+"COI": 18,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Oxya fuscovittata",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Periplaneta americana": {
+"dna": "Periplaneta americana",
+"syn": [
+[
+"Blatta americana",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Blatta aurelianensis",
+"Fourcroy, 1785",
+"heterotypic"
+],
+[
+"Blatta domicola",
+"Risso, 1826",
+"heterotypic"
+],
+[
+"Blatta ferrugineofusca",
+"Gronov, 1764",
+"heterotypic"
+],
+[
+"Blatta heros",
+"Eschscholtz, 1822",
+"heterotypic"
+],
+[
+"Blatta kakkerlac",
+"De Geer, 1773",
+"heterotypic"
+],
+[
+"Blatta siccifolia",
+"Stoll, 1813",
+"heterotypic"
+],
+[
+"Kakerlac americanum",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Periplaneta colorata",
+"Rehn, 1901",
+"heterotypic"
+],
+[
+"Periplaneta stolida",
+"Walker, 1868",
+"heterotypic"
+],
+[
+"Blatta orientalis",
+"Sulzer, 1776",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"American Cockroach",
+"TAXREF"
+],
+[
+"English",
+"american cockroach, ship cockroach",
+"Belgian Species List"
+],
+[
+"English",
+"American or ship cockroach",
+"DAISIE - Inventory of alien invasive species in Europe"
+],
+[
+"English",
+"B-52 Cockroach",
+"Catalogue of Life"
+],
+[
+"English",
+"B52",
+"Catalogue of Life"
+],
+[
+"English",
+"Bombay canary",
+"Cockroach Species File"
+],
+[
+"English",
+"Common Cockroach",
+"Catalogue of Life"
+],
+[
+"English",
+"ship cockroach",
+"Cockroach Species File"
+],
+[
+"Malayalam",
+"പാറ്റ",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"கரப்பான் பூச்சி",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 51498,
+"COI": 1063,
+"16S": 81,
+"EF1a": 5,
+"wingless": 129
+},
+"ncbi_name": "Periplaneta americana",
+"bold": 1087,
+"checked": "2026-12-25"
+},
+"Potamarcha congener": {
+"dna": "Potamarcha congener",
+"syn": [
+[
+"Libellula congener",
+"Rambur, 1842",
+"homotypic"
+],
+[
+"Libellula obscura",
+"Rambur, 1842",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Blue Chaser",
+"Catalogue of Life"
+],
+[
+"English",
+"Common Chaser",
+"Catalogue of Life"
+],
+[
+"English",
+"Swampwatcher",
+"Catalogue of Life"
+],
+[
+"English",
+"Yellow-tailed Ashy Skimmer",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"പുള്ളിവാലൻതുമ്പി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 13,
+"COI": 9,
+"16S": 2,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Potamarcha congener",
+"bold": 11,
+"checked": "2026-12-25"
+},
+"Reticulitermes flavipes": {
+"dna": "Reticulitermes flavipes",
+"syn": [
+[
+"Termes flavipes",
+"Kollar, 1837",
+"homotypic"
+],
+[
+"Reticulitermes claripennis",
+"Banks, 1920",
+"heterotypic"
+],
+[
+"Reticulitermes flavipes santonensis",
+"Feytaud, 1950",
+"heterotypic"
+],
+[
+"Termes frontalis",
+"Haldeman, 1844",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Eastern Subterranean Termite",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 20407,
+"COI": 175,
+"16S": 171,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Reticulitermes flavipes",
+"bold": 194,
+"checked": "2026-12-25"
+},
+"Ruspolia baileyi": {
+"dna": "Ruspolia baileyi",
+"syn": [
+[
+"Homorocoryphus brevipennis",
+"Chopard, 1954",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Ruspolia baileyi",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Tarbinskiellus portentosus": {
+"dna": "Tarbinskiellus portentosus",
+"syn": [
+[
+"Acheta portentosa",
+"Lichtenstein, 1796",
+"homotypic"
+],
+[
+"Brachytrupes portenosus",
+"(Lichtenstein, 1796)",
+"heterotypic"
+],
+[
+"Brachytrupes portentosus",
+"(Lichtenstein, 1796)",
+"heterotypic"
+],
+[
+"Brachytrupes ustulatus",
+"Serville, 1838",
+"heterotypic"
+],
+[
+"Brachytrypes portentosus",
+"(Lichtenstein, 1796)",
+"heterotypic"
+],
+[
+"Brachytrypus achatinus",
+"(Stoll, 1813)",
+"heterotypic"
+],
+[
+"Gryllus (Acheta) achatina",
+"Stoll, 1813",
+"heterotypic"
+],
+[
+"Gryllus (Acheta) fuliginosa",
+"Stoll, 1813",
+"heterotypic"
+],
+[
+"Liogryllus formosanus",
+"Matsumura, 1910",
+"heterotypic"
+],
+[
+"Tarbinskiellus (Brachytrypes) portentosus",
+"(Lichtenstein, 1796)",
+"heterotypic"
+],
+[
+"Gryllus fuliginosus",
+"Stoll, 1813",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 257,
+"COI": 55,
+"16S": 205,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Tarbinskiellus portentosus",
+"bold": 57,
+"checked": "2026-12-25"
+},
+"Vespa orientalis": {
+"dna": "Vespa orientalis",
+"syn": [
+[
+"Vespa aegyptiaca",
+"André, 1884",
+"heterotypic"
+],
+[
+"Vespa aegyptiaca",
+"Vallot, 1802",
+"heterotypic"
+],
+[
+"Vespa fusca",
+"Christ, 1791",
+"heterotypic"
+],
+[
+"Vespa indica",
+"Wrought., 1889",
+"heterotypic"
+],
+[
+"Vespa jurinei",
+"de Saussure, 1854",
+"heterotypic"
+],
+[
+"Vespa turcica",
+"Drury, 1773",
+"heterotypic"
+],
+[
+"Vespa quadripunctata",
+"Forskal, 1775",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Oriental Hornet",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 53,
+"COI": 27,
+"16S": 12,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Vespa orientalis",
+"bold": 14,
+"checked": "2026-12-25"
+}
+}
