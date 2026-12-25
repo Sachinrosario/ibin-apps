@@ -2987,7 +2987,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-25",
-          "published": false,
+          "published": true,
           "summary": "The original kit rebuilt. Choose maize, then a part of the plant (cobs, kernels, leaves, roots, silk, stem, tassel and others) and the damage you see, from pictures; the kit narrows the 54 insect pests of maize down to those that cause it.",
           "facts": [
             "54 pests of maize",
@@ -3001,35 +3001,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "PestIdentification_1.0.0_Setup.exe",
-              "size": "",
+              "size": "4.3 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "PestIdentification.exe",
-              "size": "",
+              "size": "7.9 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "PestIdentification_1.0.0_universal.dmg",
-              "size": "",
+              "size": "8.0 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "PestIdentification_1.0.0_amd64.deb",
-              "size": "",
+              "size": "3.9 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "PestIdentification_1.0.0_offline.zip",
-              "size": "",
+              "size": "2.4 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
