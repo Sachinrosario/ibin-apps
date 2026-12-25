@@ -21,3 +21,4 @@ apps/*/web/img/season
 !apps/pathanga-bharathi/web/img/photos
 !apps/sahyadri-pathanga/web/img/photos
 !apps/pathanga-bharathi/web/img/host
+__pycache__/

@@ -3,8 +3,8 @@
 // 2. a scientific name that has another current name shows it in brackets  3. the "Names today" card
 "use strict";
 (() => {
-  const {db, media} = window.JS2, HERE = document.currentScript.src.replace(/now\.js.*$/, ''), WEB = 'https://sachinrosario.github.io/ibin-apps/jeeva-sampada/' + db + '/';
-  const site = /github\.io$/.test(location.hostname); if (!site) document.write('<script src="../media/here.js"><\/script>');
+  const {db = '', media = [], inputs = []} = window.JS2, HERE = document.currentScript.src.replace(/now\.js.*$/, ''), WEB = 'https://sachinrosario.github.io/ibin-apps/jeeva-sampada/' + db + '/';
+  const site = /github\.io$/.test(location.hostname); if (!site && media.length) document.write('<script src="../media/here.js"><\/script>');
   document.write('<script src="' + HERE + 'names.js"><\/script>');
   const map = u => { if (typeof u !== 'string' || /^([a-z]+:|\/|\.\.|#)/i.test(u) || window.MEDIA_HERE) return u; let f = u.replace(/^\.\//, '').split('/')[0]; try { f = decodeURIComponent(f); } catch (e) {} return media.includes(f) ? WEB + u.replace(/^\.\//, '') : u; };
   window.mediaUrl = map;
@@ -20,22 +20,25 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   let LOW = null; const low = () => LOW || (LOW = new Map(Object.keys(window.NOW2026 || {}).map(k => [k.toLowerCase(), k])));
   // the name in a text: the text itself, or its beginning (author or sub-species may follow)
-  function find(t) { t = (t || '').replace(/\s+/g, ' ').trim(); if (t.length < 5 || t.length > 160 || !/^[A-Z]/.test(t)) return null; const w = t.replace(/ \([^)]*\)/, '').split(' '); if (w.length < 2) return null; return low().get(w.slice(0, 3).join(' ').toLowerCase()) || low().get(w.slice(0, 2).join(' ').toLowerCase().replace(/[.,;:]$/, '')) || null; }
+  function find(t) { t = (t || '').replace(/\s+/g, ' ').trim(); if (t.length < 5 || t.length > 160 || !/^[A-Z]/.test(t)) return null; const w = t.replace(/ \([^)]*\)/, '').split(' '); if (w.length < 2) return null; if (w[2] === 'sensu') return null; if (/^(var|subsp|ssp|f)\.$/.test(w[2] || '')) return low().get(w.slice(0, 4).join(' ').toLowerCase()) || null; return low().get(w.slice(0, 3).join(' ').toLowerCase()) || low().get(w.slice(0, 2).join(' ').toLowerCase().replace(/[.,;:]$/, '')) || null; }
   const now = n => { const r = n && window.NOW2026[n]; return r && r[0] && r[2] !== 'possible' ? r[0] : ''; };
   window.nowName = t => now(find(t));
   const seen = new Set(); let last = null;
   function mark(e) {
-    if (e.nodeType !== 1 || e.closest('#nowcard,#nowbtn,style,script')) return;
+    if (e.nodeType !== 1 || e.closest('#nowcard,#nowbtn,.nowtag,style,script')) return;
     if (e.childElementCount === 0) { const n = /^(OPTION|INPUT|TEXTAREA|SELECT)$/.test(e.tagName) ? null : find(e.textContent);
       if (n) { e.dataset.sci = n; const a = now(n); if (a) e.dataset.now = a; else delete e.dataset.now; seen.add(e); } else if (e.dataset.sci) { delete e.dataset.sci; delete e.dataset.now; seen.delete(e); } }
     else for (const c of e.children) mark(c);
   }
+  // a name in a text box: the current name stands at the right end of the box
+  function boxes() { for (const id of inputs) { const i = document.getElementById(id); if (!i) continue; let t = i.nextElementSibling; if (!t || !t.classList.contains('nowtag')) { t = document.createElement('span'); t.className = 'nowtag'; t.style.cssText = `position:absolute;text-align:right;pointer-events:none;font:13px/17px Arial,Helvetica,sans-serif;color:#404040;white-space:nowrap`; i.after(t); } t.style.left = i.offsetLeft + 4 + 'px'; t.style.top = i.offsetTop + 3 + 'px'; t.style.width = i.offsetWidth - 10 + 'px';
+    const n = find(i.value), a = now(n), v = a ? '(' + a + ')' : ''; if (t.textContent !== v) t.textContent = v; if (n) { if (t.dataset.box !== n) last = n; t.dataset.box = n; t.dataset.sci = n; seen.add(t); } else { delete t.dataset.sci; delete t.dataset.box; seen.delete(t); } } }
   let btn = null, card = null;
-  const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.right > 0 && r.bottom > 0 && r.top < innerHeight && r.left < innerWidth && getComputedStyle(e).visibility !== 'hidden'; };
+  const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && (r.height > 0 || e.classList.contains('nowtag')) && r.right > 0 && r.bottom > 0 && r.top < innerHeight && r.left < innerWidth && getComputedStyle(e).visibility !== 'hidden'; };
   function onScreen() { const out = []; for (const e of seen) { if (!e.isConnected) { seen.delete(e); continue; } if (vis(e) && !out.includes(e.dataset.sci)) out.push(e.dataset.sci); } if (last && out.includes(last)) out.unshift(...out.splice(out.indexOf(last), 1)); return out; }
   window.namesOnScreen = onScreen;
-  let due = 0; function refresh() { due = 0; if (!btn) { if (typeof CL === 'undefined') return; btn = document.createElement('div'); btn.id = 'nowbtn'; btn.textContent = 'Names today'; btn.title = 'Current name, IUCN status, synonyms, common names and DNA records'; btn.addEventListener('click', e => { e.stopPropagation(); card ? close() : show(); }); CL.stage.append(btn); } btn.style.display = onScreen().length ? '' : 'none'; }
-  const later = () => { if (!due) due = setTimeout(refresh, 60); };
+  let due = 0; function refresh() { due = 0; boxes(); if (!btn) { if (typeof CL === 'undefined') return; btn = document.createElement('div'); btn.id = 'nowbtn'; btn.textContent = 'Names today'; btn.title = 'Current name, IUCN status, synonyms, common names and DNA records'; btn.addEventListener('click', e => { e.stopPropagation(); card ? close() : show(); }); CL.stage.append(btn); } btn.style.display = onScreen().length ? '' : 'none'; }
+  window.nowRefresh = refresh; const later = () => { if (!due) due = setTimeout(refresh, 60); };
   function close() { if (card) { card.remove(); card = null; } }
   const crcT = Array.from({length: 256}, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
   const crc = s => { let c = ~0; for (const b of new TextEncoder().encode(s)) c = crcT[(c ^ b) & 255] ^ (c >>> 8); return ~c >>> 0; };
@@ -63,5 +66,5 @@
   addEventListener('DOMContentLoaded', () => { mark(document.body); later();
     new MutationObserver(ms => { const done = new Set(); for (const m of ms) { if (m.target.closest && m.target.closest('#nowcard,#nowbtn')) continue; if (m.type === 'childList') { for (const a of m.addedNodes) { const e = a.nodeType === 1 ? a : a.parentElement; if (e && !done.has(e)) { done.add(e); mark(e); } } if (m.target.nodeType === 1 && m.target.childElementCount === 0) mark(m.target); } else if (m.type === 'characterData' && m.target.parentElement) mark(m.target.parentElement); } later(); }).observe(document.body, {childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['style']}); });
   addEventListener('click', e => { const s = e.target.closest && e.target.closest('[data-sci]'); if (s && !s.closest('#nowcard')) last = s.dataset.sci; if (card && !e.target.closest('#nowcard,#nowbtn')) close(); later(); }, true);
-  addEventListener('scroll', later, true);
+  addEventListener('scroll', later, true); addEventListener('input', later, true);
 })();

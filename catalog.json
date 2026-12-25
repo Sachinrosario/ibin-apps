@@ -1885,6 +1885,69 @@
       "category": "Plants",
       "editions": [
         {
+          "id": "cyber-taxonomy-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The Version 1 screens, with today's name in brackets (Catalogue of Life 2026) beside every name that has changed, so the opinion of the 20 floras can be compared with the present one. Press Names today for IUCN Red List status, synonyms, common names and DNA records.",
+          "facts": [
+            "457 names looked up",
+            "243 with another name today",
+            "IUCN Red List status",
+            "Synonyms and common names",
+            "GenBank and BOLD records"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/cyber-taxonomy-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "CyberTaxonomy2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "CyberTaxonomy2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "CyberTaxonomy2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "CyberTaxonomy2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "CyberTaxonomy2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Version 2: current names, IUCN status, synonyms, common names and DNA records added to the Version 1 screens."
+            }
+          ]
+        },
+        {
           "id": "cyber-taxonomy",
           "key": "v1",
           "label": "Version 1 – Original",
@@ -2437,6 +2500,69 @@
       "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
       "category": "Bioresource databases",
       "editions": [
+        {
+          "id": "crop-pests-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The Version 1 screens, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. Press Names today for the current family, IUCN Red List status, synonyms, common names and DNA records in GenBank and BOLD.",
+          "facts": [
+            "5,877 names looked up",
+            "1,688 renamed since",
+            "IUCN Red List status",
+            "Synonyms and common names",
+            "GenBank and BOLD records"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/crop-pests-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "CropPests2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "CropPests2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "CropPests2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "CropPests2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures and web pages are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "CropPests2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Version 2: current names, IUCN status, synonyms, common names and DNA records added to the Version 1 screens."
+            }
+          ]
+        },
         {
           "id": "crop-pests",
           "key": "v1",
