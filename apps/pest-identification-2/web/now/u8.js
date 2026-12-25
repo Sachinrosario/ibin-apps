@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[8]={"Calocoris angustatus":{"s":[],"c":[],"n":{"all":0},"nn":"Calocoris angustatus","b":0,"d":"2026-12-25"},"Dolycoris indicus":{"s":[],"c":[],"n":{"all":6,"COI":5,"16S":5,"EF1a":0,"wingless":0},"nn":"Dolycoris indicus","b":0,"d":"2026-12-25"}};

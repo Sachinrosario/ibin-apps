@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[34]={"Protaetia alboguttata":{"s":[["Cetonia alboguttata","Vigors, 1826","homotypic"],["Cetonia saundersii","Bainbridge, 1842","heterotypic"]],"c":[],"n":{"all":4,"COI":4,"16S":0,"EF1a":0,"wingless":0},"nn":"Protaetia alboguttata","b":4,"d":"2026-12-25"}};

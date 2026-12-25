@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[22]={"Hieroglyphus nigrorepletus":{"s":[["Hieroglyphus bettoni","Kirby, 1914","heterotypic"],["Hieroglyphus nigro-repletus","Bolívar, 1912","heterotypic"],["Hieroglyphus vastator","Carl, 1916","heterotypic"]],"c":[],"n":{"all":11,"COI":10,"16S":1,"EF1a":0,"wingless":0},"nn":"Hieroglyphus nigrorepletus","b":1,"d":"2026-12-25"}};

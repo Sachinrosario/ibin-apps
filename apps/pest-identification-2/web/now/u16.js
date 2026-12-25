@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[16]={"Atherigona oryzae":{"s":[["Atherigona samoaensis","Malloch, 1929","heterotypic"]],"c":[],"n":{"all":6,"COI":6,"16S":0,"EF1a":0,"wingless":0},"nn":"Atherigona oryzae","b":183,"d":"2026-12-25"}};

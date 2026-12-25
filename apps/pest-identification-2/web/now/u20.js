@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[20]={"Pyrilla perpusilla":{"s":[["Pyrops perpusilla","Walker, 1851","homotypic"]],"c":[["English","Indian Sugarcane Grasshopper"],["English","Sugarcane Planthopper"]],"n":{"all":7,"COI":7,"16S":0,"EF1a":0,"wingless":0},"nn":"Pyrilla perpusilla","b":63,"d":"2026-12-25"}};

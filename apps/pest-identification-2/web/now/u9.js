@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[9]={"Chilo partellus":{"s":[["Chilo lutulentalis","Tams, 1932","heterotypic"],["Chilo zonellus","Swinhoe, 1884","heterotypic"]],"c":[["English","Sorghum Stem Borer"],["English","Spotted Stem Borer"]],"n":{"all":138,"COI":68,"16S":22,"EF1a":1,"wingless":0},"nn":"Chilo partellus","b":91,"d":"2026-12-25"}};

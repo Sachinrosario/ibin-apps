@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[13]={"Carpophilus lugubris":{"s":[],"c":[["English","dusky sap beetle"]],"n":{"all":13,"COI":3,"16S":7,"EF1a":0,"wingless":0},"nn":"Carpophilus lugubris","b":4,"d":"2026-12-25"}};

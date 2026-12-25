@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[21]={"Cnaphalocrocis trapezalis":{"s":[["Cnaphalocrocis creonalis","Walker, 1859","heterotypic"],["Cnaphalocrocis neoclesalis","Walker, 1859","heterotypic"]],"c":[["English","Trapeze Moth"]],"n":{"all":23,"COI":19,"16S":0,"EF1a":1,"wingless":1},"nn":"Cnaphalocrocis trapezalis","b":0,"d":"2026-12-25"}};
