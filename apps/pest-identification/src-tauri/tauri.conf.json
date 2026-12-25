@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Pest Identification Kit",
+  "mainBinaryName": "pest-identification",
+  "version": "1.0.0",
+  "identifier": "in.ibinapps.pestidentification",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Pest Identification Kit",
+        "width": 1100,
+        "height": 840,
+        "minWidth": 380,
+        "minHeight": 560,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "IBIN Apps",
+    "copyright": "Pest Identification Kit (c) K.N. Ganeshaiah, University of Agricultural Sciences, Bangalore. Rebuild 2026.",
+    "category": "Education",
+    "shortDescription": "Names the pest of maize from the damage seen on the plant",
+    "longDescription": "Version 1: the original Pest Identification Kit rebuilt: choose the part of the maize plant and the damage seen, with pictures, and the kit lists which of 54 insect pests can cause it.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

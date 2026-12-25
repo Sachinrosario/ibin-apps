@@ -2972,6 +2972,76 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Pest Identification Kit",
+      "icon": "apps/pest-identification.png",
+      "origin": "Pest Identification Kit: names the insect pest of maize from the damage it does to the plant.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Bioresource databases",
+      "editions": [
+        {
+          "id": "pest-identification",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original kit rebuilt. Choose maize, then a part of the plant (cobs, kernels, leaves, roots, silk, stem, tassel and others) and the damage you see, from pictures; the kit narrows the 54 insect pests of maize down to those that cause it.",
+          "facts": [
+            "54 pests of maize",
+            "11 parts of the plant",
+            "35 kinds of damage with pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/pest-identification/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PestIdentification_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PestIdentification.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PestIdentification_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PestIdentification_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PestIdentification_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "Faithful rebuild of the Pest Identification Kit."
+            }
+          ]
+        }
+      ]
     }
   ],
   "upcoming": [],

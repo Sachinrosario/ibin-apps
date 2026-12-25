@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pest Identification Kit</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+</head>
+<body>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script src="mini.js"></script>
+<script>
+const VERSION = '1.0.0';
+const PN = new Map(PI.pests.map(p => [p[0], p[1]])), ALL = PI.pests.map(p => p[0]);
+let W, sel = PI.parts.map(() => []), view = -1;
+function shell(title) { document.getElementById('win')?.remove(); document.getElementById('credit')?.remove(); W = mini(title, 1024, 728, 1, 'Pest Identification Kit', VERSION); document.getElementById('win').style.top = '0px'; }
+function splash() { shell('Bird Group Identification'); W.style.background = '#fff';
+  T(W, 0, 40, 1024, 110, 'Pest Identification Kit', 'font:italic 80px/100px "Monotype Corsiva",Chorus,"Apple Chancery",Arial,sans-serif;text-align:center');
+  B(W, 432, 652, 73, 41, 'Next', crops, 'next', 'font:16px Arial'); B(W, 512, 652, 73, 41, 'Exit', () => document.getElementById('close').click(), 'exit1', 'font:16px Arial'); }
+function crops() { shell('Choose a Crop'); [['Maize', 56, 32], ['Groundnut', 336, 32], ['Rice', 632, 32], ['Sorghum', 56, 216], ['Chickpea', 336, 216], ['Cotton', 632, 216], ['Raagi', 56, 400]].forEach(([n, x, y]) => B(W, x + 60, y + 60, 193, 137, n, () => n === 'Maize' ? choose() : msg('Only maize is in this kit. The original program gave no data for ' + n + ' either.', 'Choose a Crop'), 'crop_' + n, 'font:24px Arial'));
+  B(W, 812, 556, 73, 41, 'Exit', () => document.getElementById('close').click(), 'exit2', 'font:16px Arial'); }
+// the pests that have every character chosen
+function matched() { let m = ALL; PI.parts.forEach((p, k) => sel[k].forEach(s => { const r = new Set(p[1].find(x => x[0] === s)[1]); m = m.filter(i => r.has(i)); })); return m; }
+const any = () => sel.some(s => s.length);
+function choose() { shell('Choose Characters'); W.style.background = '#fff'; view = -1;
+  const main = el('div', box(0, 0, 796, 728), W, 'abs'); main.id = 'main'; const side = el('div', box(804, 0, 216, 728), W, 'abs');
+  T(side, 0, 6, 216, 18, 'List of Characters Picked', 'font:14px Arial;text-align:center'); const l1 = el('div', box(0, 28, 216, 210) + 'font:12px/15px Arial', side, 'sunk lst'); l1.id = 'picked';
+  const bk = B(side, 16, 250, 81, 41, 'Back', overview, 'back', 'font:15px Arial'), cl = B(side, 112, 250, 81, 41, 'Clear', () => { sel = PI.parts.map(() => []); overview(); }, 'clear', 'font:15px Arial');
+  T(side, 0, 300, 216, 18, 'Total Pests Present : ' + ALL.length, 'font:bold 14px Arial;color:#0000ff;text-align:center').id = 'total'; T(side, 8, 326, 140, 18, 'Pests Matched:', 'font:bold 14px Arial;text-align:right'); const nm = T(side, 152, 326, 60, 18, '', 'font:bold 14px Arial'); nm.id = 'nmatch';
+  const l3 = el('div', box(0, 352, 216, 300) + 'font:14px/18px Verdana,Arial;color:#800000', side, 'sunk lst'); l3.id = 'found'; B(side, 152, 664, 57, 49, 'Exit', () => document.getElementById('close').click(), 'exit3', 'font:15px Arial');
+  const h = el('img', box(86, 664, 55, 50) + 'border:1px solid #808080;cursor:default', side, 'abs'); h.src = 'ui/home.png'; h.id = 'home'; h.title = 'Click here for Home Page'; h.addEventListener('click', () => { sel = PI.parts.map(() => []); crops(); });
+  window.refresh = () => { l1.innerHTML = PI.parts.map((p, k) => sel[k].length ? `<div class="row">${esc(p[0] + ': ' + sel[k].join('&'))}</div>` : '').join(''); const m = any() ? matched() : null; nm.textContent = m ? m.length : ''; l3.innerHTML = m ? [...new Set(m.map(i => PN.get(i)))].sort((a, b) => a.toLowerCase() < b.toLowerCase() ? -1 : 1).map(n => `<div class="row" title="${esc((PI.cm[PI.pests.find(p => p[1] === n)[0]] || []).join(', '))}">${esc(n)}</div>`).join('') : ''; bk.style.opacity = view >= 0 ? 1 : .55; bk.style.pointerEvents = view >= 0 ? '' : 'none'; };
+  overview(); }
+function overview() { view = -1; document.querySelector('#win .cap').lastChild.textContent = 'Choose Characters'; const m = document.getElementById('main'); m.textContent = '';
+  PI.parts.forEach((p, k) => { const x = 18 + (k % 4) * 196, y = 14 + Math.floor(k / 4) * 236, c = el('div', box(x, y, 180, 220) + 'cursor:default', m, 'abs part'); c.id = 'part' + k; const i = el('img', 'display:block;width:180px;height:140px;object-fit:cover;margin:0 auto', c); i.src = `ui/p/${k}.webp`; const t = el('div', 'font:bold 17px/20px Calibri,Arial;text-align:center;margin-top:6px;color:' + (sel[k].length ? '#0000c0' : '#000'), c); t.textContent = p[0]; c.addEventListener('click', () => part(k)); });
+  refresh(); }
+// the characters of one part of the plant, as pictures
+function part(k) { view = k; const p = PI.parts[k], m = document.getElementById('main'); m.textContent = ''; document.querySelector('#win .cap').lastChild.textContent = `Choose ${p[0]}               * Click on the Thumbnail to Select / Unselect the Character.   Click on the Blue Button to view Images of the Character.`;
+  T(m, 0, 0, 796, 26, p[0], 'font:20px Arial;color:#c00000;text-align:center'); const g = el('div', box(0, 30, 796, 698), m, 'abs lst'); g.id = 'chars';
+  const now = new Set(matched()), show = p[1].filter(s => sel[k].includes(s[0]) || s[1].some(i => now.has(i)));
+  show.forEach((s, n) => { const j = p[1].indexOf(s), c = el('div', box(10 + (n % 5) * 156, 6 + Math.floor(n / 5) * 170, 148, 162) + 'cursor:default', g, 'abs ch'); c.dataset.s = s[0]; const on = sel[k].includes(s[0]);
+    const f = el('div', box(0, 0, 148, 128) + `border:3px solid ${on ? '#0000ff' : '#c0c0c0'};display:flex;align-items:center;justify-content:center;background:#fff`, c, 'abs'), i = el('img', 'max-width:140px;max-height:120px', f); if (s[2]) i.src = `ui/c/${k}_${j}.webp`;
+    T(c, -4, 130, 156, 30, s[0], 'font:11px/13px Arial;text-align:center;overflow:hidden'); f.addEventListener('click', () => { const a = sel[k]; a.includes(s[0]) ? a.splice(a.indexOf(s[0]), 1) : a.push(s[0]); part(k); });
+    if (s[2]) { const b = el('div', box(130, 110, 15, 15) + 'background:#000080;border:1px solid;border-color:#fff #404040 #404040 #fff;cursor:default', c, 'abs blue'); b.title = 'View the picture'; b.addEventListener('click', e => { e.stopPropagation(); big(`ui/c/${k}_${j}f.webp`, s[0]); }); } });
+  if (!show.length) T(g, 0, 120, 796, 40, 'None of the pests matched so far shows a character of the ' + p[0].toLowerCase() + '. Press Back.', 'font:16px Arial;text-align:center;color:#404040').id = 'none';
+  refresh(); }
+function big(src, t) { const r = el('div', 'inset:0;z-index:8000;background:#808080', stage, 'abs'); r.id = 'pic'; const c = el('div', 'padding-left:6px', r, 'cap'); c.textContent = t; const x = el('div', '', r, 'cb'); x.textContent = '×'; x.id = 'picclose'; x.addEventListener('click', () => r.remove()); const a = el('div', box(0, 18, 1024, 750) + 'display:flex;align-items:center;justify-content:center;background:#fff', r, 'abs'), i = el('img', 'max-width:1020px;max-height:746px', a); i.id = 'full'; i.src = src; }
+splash();
+const READY = true;
+</script>
+</body></html>
