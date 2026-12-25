@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bird Search</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+</head>
+<body>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script src="mini.js"></script>
+<script>
+const VERSION = '1.0.0';
+const W = mini('Bird Search', 601, 478, 1.45, 'Bird Search', VERSION), C = BS.box.map((b, i) => { T(W, b[1], b[2] + 3, b[3], 14, b[0], 'text-align:center;white-space:nowrap'); return combo(W, b[4], b[5], b[6], 'c' + i, b[7]); }); C.forEach(c => c.set('Unknown'));
+const list = el('div', box(320, 296, 273, 173), W, 'sunk lst'); list.id = 'list';
+// the weights of the chosen states are added up for each bird; the three highest sums are listed
+function ranking() { const sum = new Map(); C.forEach((c, i) => { const k = BS.box[i][7].indexOf(c.text); if (k > 0) (BS.key[BS.box[i][8][k]] || []).forEach(([s, v]) => sum.set(s, (sum.get(s) || 0) + v)); });
+  const g = new Map(); for (const [s, v] of sum) { const r = +v.toPrecision(12); (g.get(r) || g.set(r, []).get(r)).push(BS.sp[s]); } return [...g].sort((a, b) => b[0] - a[0]).slice(0, 3).map(x => [...new Set(x[1])].sort((a, b) => a.toLowerCase() < b.toLowerCase() ? -1 : 1)); }
+B(W, 376, 256, 81, 33, 'Search', () => { const r = ranking(); if (!r.length) { list.textContent = ''; return msg(C.every(c => c.text === 'Unknown') ? 'Choose at least one character.' : 'No bird in the database has this character.', 'Bird Search'); } list.innerHTML = r.flat().map(n => `<div class="row">${esc(n)}</div>`).join(''); list.scrollTop = 0; }, 'search');
+B(W, 464, 256, 81, 33, 'Clear', () => { C.forEach(c => c.set('Unknown')); list.textContent = ''; }, 'clear');
+list.addEventListener('click', e => { const r = e.target.closest('.row'); if (r) { list.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); r.classList.add('sel'); } });
+const READY = true;
+</script>
+</body></html>

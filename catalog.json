@@ -2636,6 +2636,69 @@
       "category": "Plants",
       "editions": [
         {
+          "id": "chromosome-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The Version 1 screens, with today's name in brackets (Catalogue of Life 2026) wherever it differs from the name in the program. Press Names today for the current family, IUCN Red List status, synonyms, common names and DNA records in GenBank and BOLD.",
+          "facts": [
+            "2,240 names looked up",
+            "826 renamed since",
+            "IUCN Red List status",
+            "Synonyms and common names",
+            "GenBank and BOLD records"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/chromosome-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PlantChromosome2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PlantChromosome2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PlantChromosome2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PlantChromosome2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PlantChromosome2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-25",
+              "text": "Version 2: current names, IUCN status, synonyms, common names and DNA records added to the Version 1 screens."
+            }
+          ]
+        },
+        {
           "id": "chromosome",
           "key": "v1",
           "label": "Version 1 – Original",
@@ -2695,6 +2758,216 @@
               "version": "1.0.0",
               "date": "2026-12-25",
               "text": "Faithful rebuild of the Plant Chromosome Database 2.0."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bird Search",
+      "icon": "apps/bird-search.png",
+      "origin": "Bird Search: names a bird from twenty characters seen in the field.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Birds",
+      "editions": [
+        {
+          "id": "bird-search",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original one-window program rebuilt. Choose what you saw (zone, month, habitat, size, colours, crest, bill, legs, tail, flight, voice) and press Search: the birds with the highest scores are listed, out of 470 birds and plumages.",
+          "facts": [
+            "470 birds and plumages",
+            "20 characters",
+            "152 character states"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/bird-search/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BirdSearch_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BirdSearch.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BirdSearch_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BirdSearch_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BirdSearch_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "Faithful rebuild of Bird Search."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Species Cluster",
+      "icon": "apps/cluster.png",
+      "origin": "Cluster: how the squares in which a species was found join up to clusters.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Mapping and GIS",
+      "editions": [
+        {
+          "id": "cluster",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original one-window program rebuilt. For all 1,389 plant species, or for one, it joins neighbouring map squares in which the species was found and gives the size of every cluster, their number, the total and the average, as a table that can be saved for Excel.",
+          "facts": [
+            "1,389 plant species",
+            "27,129 occupied squares",
+            "Excel table"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/cluster/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SpeciesCluster_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SpeciesCluster.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SpeciesCluster_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SpeciesCluster_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SpeciesCluster_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "Faithful rebuild of Cluster."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Biological Diversity",
+      "icon": "apps/biological-diversity.png",
+      "origin": "Biological Diversity (Avalanche Index): diversity indices from a list of species and their counts.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Plants",
+      "editions": [
+        {
+          "id": "biological-diversity",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original one-window program rebuilt. Give it an Excel sheet with the captions Species and Count and it calculates the Margalef, Menhinick, Berger-Parker, Simpson and Shannon indices, and the Avalanche Index, which also takes into account how closely the species are related.",
+          "facts": [
+            "7 indices",
+            "Classification of 27,074 plants",
+            "Reads .xls, .xlsx and .csv"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/biological-diversity/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "BiologicalDiversity_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "BiologicalDiversity.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "BiologicalDiversity_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "BiologicalDiversity_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "BiologicalDiversity_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "Faithful rebuild of Biological Diversity."
             }
           ]
         }

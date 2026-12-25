@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cluster</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+</head>
+<body>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script src="xlsx.js"></script>
+<script src="mini.js"></script>
+<script>
+const VERSION = '1.0.0';
+// the squares of one species, joined to clusters in the order of the original program
+function clusters(flat) { let t = []; for (let i = 0; i < flat.length; i += 2) t.push([flat[i], flat[i + 1], false]); const out = [];
+  while (t.length) { t[0][2] = true; let c = 1; for (;;) { const a = t.find(x => x[2]); if (!a) break; for (const x of t) if (!x[2] && (x[0] === a[0] || x[0] === a[0] + 1) && Math.abs(x[1] - a[1]) <= 1) { x[2] = true; c++; } t = t.filter(x => x !== a); } out.push(c); } return out; }
+const W = mini('Cluster', 391, 283, 1.8, 'Cluster', VERSION), names = CLU.map(x => x[0]); let all = true, rows = [];
+const dot = (y, t, id, on) => { const e = el('div', box(24, y, 170, 33) + 'display:flex;align-items:center;gap:4px', W, 'abs'); e.id = id; e.innerHTML = `<svg width="13" height="13"><circle cx="6.5" cy="6.5" r="5.5" fill="#fff" stroke="#606060"/><circle class="d" cx="6.5" cy="6.5" r="2.3"/></svg><span>${t}</span>`; e.addEventListener('click', () => { closeDrop(); all = on; draw(); }); return e; };
+const o1 = dot(24, 'All species', 'all', true), o2 = dot(80, 'Select species', 'one', false), C = combo(W, 24, 152, 233, 'sp', names, true), note = T(W, 16, 208, 360, 33, 'Results are stored in cluster.xls', 'font:bold 13px/16px Arial;display:none'); note.id = 'note';
+const draw = () => { o1.querySelector('.d').style.display = all ? '' : 'none'; o2.querySelector('.d').style.display = all ? 'none' : ''; C.e.style.display = all ? 'none' : ''; }; draw();
+const avg = (a, b) => String(+(a / b).toPrecision(15));
+B(W, 240, 48, 129, 41, 'Process', () => { let l = CLU; if (!all) { C.leave(); l = CLU.filter(x => x[0].toLowerCase() === C.text.trim().toLowerCase()); if (!l.length) return msg('Select a species from the list.', 'Cluster'); }
+  rows = l.map(x => { const c = clusters(x[1]), t = c.reduce((a, b) => a + b, 0); return [x[0], ', ' + c.join(', '), c.length, t, avg(t, c.length)]; }); note.style.display = ''; msg('over', 'Cluster', results); }, 'process', 'font-size:16px');
+const HEAD = ['speciesname', 'grid', 'num1', 'tot1', 'avg1'];
+// the table that the original wrote to C:\cluster.xls
+function results() { document.getElementById('res')?.remove(); const r = el('div', 'inset:0;z-index:8000;background:#d4d0c8', stage, 'abs'); r.id = 'res'; const c = el('div', 'padding-left:6px', r, 'cap'); c.textContent = `cluster.xls  –  ${rows.length} species`;
+  const a = el('div', box(10, 28, 1004, 690), r, 'sunk lst'); a.innerHTML = `<table id="tab"><tr>${HEAD.map((h, i) => `<th title="${['species', 'number of squares in each cluster', 'number of clusters', 'number of squares', 'average size of a cluster'][i]}">${h}</th>`).join('')}</tr>${rows.map(x => '<tr>' + x.map(v => `<td>${esc(v)}</td>`).join('') + '</tr>').join('')}</table>`;
+  B(r, 10, 728, 170, 32, 'Save cluster.xls', () => save('cluster.xls', XLSX.write((w => { XLSX.utils.book_append_sheet(w, XLSX.utils.aoa_to_sheet([HEAD, ...rows.map(x => [x[0], x[1], x[2], x[3], +x[4]])]), 'Sheet1'); return w; })(XLSX.utils.book_new()), {bookType: 'xls', type: 'array'}), 'application/vnd.ms-excel'), 'save'); B(r, 190, 728, 170, 32, 'Copy the table', async e => { const t = [HEAD, ...rows].map(x => x.join('\t')).join('\n'); try { await navigator.clipboard.writeText(t); e.textContent = 'Copied'; } catch (x) { e.textContent = 'Not allowed here'; } setTimeout(() => { e.textContent = 'Copy the table'; }, 1500); }, 'copy'); B(r, 924, 728, 90, 32, 'Close', () => r.remove(), 'resclose'); }
+document.head.insertAdjacentHTML('beforeend', '<style>#tab{border-collapse:collapse;font:12px/15px Arial;user-select:text;-webkit-user-select:text}#tab th{position:sticky;top:0;background:#d4d0c8}#tab td,#tab th{border:1px solid #a0a0a0;padding:1px 5px;text-align:left;vertical-align:top}#tab td:nth-child(1){white-space:nowrap}#tab td:nth-child(2){max-width:560px;overflow-wrap:anywhere}#tab td:nth-child(n+3){text-align:right}</style>');
+const READY = true;
+</script>
+</body></html>

@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "title": "Plant Chromosome Database – Version 2 – Updated names (2.0.0)",
+  "fileBase": "PlantChromosome2",
+  "remote": [
+    "k",
+    "h"
+  ],
+  "test": "tests/chromosome.test.js"
+}

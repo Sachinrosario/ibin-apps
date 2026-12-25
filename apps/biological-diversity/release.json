@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Biological Diversity – Version 1 – Original (1.0.0)",
+  "fileBase": "BiologicalDiversity",
+  "test": "tests/mini.test.js"
+}

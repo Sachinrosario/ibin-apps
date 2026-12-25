@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Bird Search – Version 1 – Original (1.0.0)",
+  "fileBase": "BirdSearch",
+  "test": "tests/mini.test.js"
+}

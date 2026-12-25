@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Species Cluster – Version 1 – Original (1.0.0)",
+  "fileBase": "SpeciesCluster",
+  "test": "tests/mini.test.js"
+}
