@@ -3042,6 +3042,77 @@
           ]
         }
       ]
+    },
+    {
+      "name": "ITK of North East India",
+      "icon": "apps/itk-ne-india.png",
+      "origin": "Indigenous Technical Knowledge of North East India: traditionally processed foods, edible and therapeutic insects, wild edible and healthcare plants of the North East, from published studies (program 'Traditional Processed Food').",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Bioresource databases",
+      "editions": [
+        {
+          "id": "itk-ne-india",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original ITK of North East India, rebuilt screen for screen: 107 traditionally processed foods, edible and therapeutic insects, and wild edible and healthcare plants of the North East, with the published references, which now open.",
+          "facts": [
+            "107 processed foods",
+            "168 edible and 43 therapeutic insects",
+            "60 wild edible and 80 healthcare plants",
+            "84 references, 52 with their PDF"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/itk-ne-india/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "ITKNorthEastIndia_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Reference PDFs are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "ITKNorthEastIndia.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Reference PDFs are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "ITKNorthEastIndia_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Reference PDFs are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "ITKNorthEastIndia_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Reference PDFs are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "ITKNorthEastIndia_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "First release, rebuilt from the original program, its three databases and reference PDFs; references open again, and empty lists and dead buttons fixed."
+            }
+          ]
+        }
+      ]
     }
   ],
   "upcoming": [],

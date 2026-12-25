@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "title": "ITK of North East India – Version 1 – Original (1.0.0)",
+  "fileBase": "ITKNorthEastIndia",
+  "remote": ["source"],
+  "test": "tests/itk.test.js"
+}
