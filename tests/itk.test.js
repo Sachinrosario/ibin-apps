@@ -28,7 +28,7 @@ const D = JSON.parse(fs.readFileSync(path.join(WEB, 'data.js'), 'utf8').replace(
     for (const [b, n] of [['Command5', 'About Us'], ['Command2', 'Credits'], ['Command4', 'Introduction'], ['Command3', 'Data Profile']]) { await tap('#frmsplash_' + b); ok(n + ' opens its PDF', await pdfOk()); await tap('#pdfback'); }
     if (SMALL) ok('without the PDFs in the program, they come from the IBIN site', webAsked.some(u => /About Us\.pdf/.test(u)), webAsked.length + ' fetched');
     await tap('#frmsplash_Command1'); ok('NEXT opens the main window with its menus', /Traditionally Processed Food.*Edible Insects.*Therapeutic Insects.*Edible Plants.*Therapeutic Plants/.test(await txt('#menubar')) && /ITK of North East India/.test(await txt('#mdi .cap')));
-    ok('the picture mosaic', await p.evaluate(() => document.getElementById('mosaic').naturalWidth === 1024));
+    ok('the picture mosaic', await p.waitForFunction(() => document.getElementById('mosaic').naturalWidth === 1024, null, { timeout: 30000 }).then(() => true, () => false));
 
     // ---------------- traditionally processed food
     await menu('mnutra', 'mnuprod'); ok('Search by Product Name: every product', (await txt('#frmscientificnames_Label3')) === 'Search by Product Name' && await p.evaluate(() => OPEN.frmscientificnames.cbogenus.items.length) === Object.keys(D.food).length, Object.keys(D.food).length);

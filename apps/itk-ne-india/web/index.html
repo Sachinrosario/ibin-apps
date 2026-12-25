@@ -268,7 +268,7 @@ function showSource(ids) {
 let pdfLib = null;
 function loadPdfLib() { return pdfLib || (pdfLib = new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'pdfjs/pdf.min.js'; s.onload = () => { pdfjsLib.GlobalWorkerOptions.workerSrc = 'pdfjs/pdf.worker.min.js'; ok(pdfjsLib); }; s.onerror = no; document.head.append(s); })); }
 // the local copy if this copy of the program has it, otherwise the one on the IBIN site
-async function locate(path) { try { const r = await fetch(path, {method: 'HEAD'}); if (r.ok) return path; } catch (e) {} return WEB + path.split('/').map(encodeURIComponent).join('/'); }
+async function locate(path) { if (/github\.io$/.test(location.hostname) && /\/itk-ne-india-2\//.test(location.pathname)) return WEB + path.split('/').map(encodeURIComponent).join('/'); try { const r = await fetch(path, {method: 'HEAD'}); if (r.ok) return path; } catch (e) {} return WEB + path.split('/').map(encodeURIComponent).join('/'); }
 async function pdf(path, title) {
   const host = MDI ? area : stage, m = form('pdfview', {w: MDI ? 917 : 913, h: MDI ? 653 : 600, x: MDI ? 0 : 55, y: MDI ? 0 : 70, parent: host, cap: title, onclose: () => unload('pdfview')});
   const bk = el('div', box(8, 6, 81, 33) + fcss(['Comic Sans MS', 15.75, 700]), m.body, 'btn'); bk.textContent = 'Back'; bk.id = 'pdfback'; bk.addEventListener('click', () => unload('pdfview'));
