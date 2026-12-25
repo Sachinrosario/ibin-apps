@@ -22,7 +22,7 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
       const w = await p.evaluate(() => { C[8].set('Red'); const r = ranking().flat().length; C[8].set('Unknown'); return r; }); ok('the four "color" boxes work', w > 0, w); await tap('#clear'); ok('Clear', (await rows('#list .row')).length === 0);
     } else if (KIND === 'cluster') {
       ok('1,389 species, 27,129 squares', await p.evaluate(() => CLU.length === 1389 && CLU.reduce((a, x) => a + x[1].length, 0) === 54258)); await tap('#one'); await tap('#process'); ok('no species: a message', await msg(/Select a species/));
-      await p.fill('#sp_in', 'Thespesia populnea'); await tap('#drop .opt'); await tap('#process'); ok('the message of the original', await msg(/over/)); let r = await rows('#tab tr'); ok('Thespesia populnea: as stored in the original database', r[1] === (V2 ? 'X' : 'Thespesia populnea, 1, 1, 3, 1, 2, 1, 27111.57142857142857'), r[1]);
+      await p.fill('#sp_in', 'Thespesia populnea'); await tap('#drop .opt'); await tap('#process'); ok('the message of the original', await msg(/over/)); let r = await rows('#tab tr'); ok('Thespesia populnea: as stored in the original database', r[1] === 'Thespesia populnea, 1, 1, 3, 1, 2, 1, 27111.57142857142857', r[1]);
       if (MODE !== 'phone') { const [d] = await Promise.all([p.waitForEvent('download'), tap('#save')]); const f = path.join(os.tmpdir(), 'cluster-test.xls'); await d.saveAs(f); const h = fs.readFileSync(f); ok('Save writes an Excel file', d.suggestedFilename() === 'cluster.xls' && h.slice(0, 4).toString('hex') === 'd0cf11e0' && await p.evaluate(a => { const w = XLSX.read(new Uint8Array(a)), s = XLSX.utils.sheet_to_json(w.Sheets.Sheet1); return s.length === 1 && s[0].num1 === 7 && s[0].tot1 === 11; }, [...h])); }
       await tap('#resclose'); ok('the line on the results', /Results are stored in cluster.xls/.test(await p.textContent('#note')) && await p.isVisible('#note')); await tap('#all'); await tap('#process'); await msg(/over/); r = await rows('#tab tr'); ok('All species', r.length === 1390, r.length - 1); ok('every square is counted once', await p.evaluate(() => rows.reduce((a, r) => a + r[3], 0)) === 27129); await tap('#resclose');
     } else {
@@ -35,7 +35,11 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
       for (const [i, t] of ['xls', 'xlsx'].entries()) { await give(f('t.' + t, Buffer.from(xls[i]))); ok(`an .${t} file is read`, await p.textContent('#file') === 't.' + t); await tap('#process'); r = await rows('#list .row'); ok(`its indices (.${t})`, eq(v(0), 3 / Math.log(20)) && /Not in the list.*Zz yy/.test(r[7])); }
       ok('2,000 species in good time', await p.evaluate(() => { const t = performance.now(), r = indices(BD.sp.slice(0, 2000).map((s, i) => [s[0], 1 + i % 9])); return r.out.length === 7 && isFinite(+r.out[6].split('= ')[1]) && performance.now() - t < 15000; }));
     }
-//V2
+    if (V2) { const NOW = JSON.parse(fs.readFileSync(path.join(WEB, 'now', 'names.js'), 'utf8').replace(/^window\.NOW2026=/, '').replace(/;\s*$/, ''));
+      ok('Version 2: every name of the program was looked up', Object.keys(NOW).length > 0, Object.keys(NOW).length);
+      if (KIND === 'cluster') { const ch = Object.keys(NOW).find(k => k.split(' ').length === 2 && NOW[k][0] && NOW[k][2] !== 'possible'); await tap('#one'); await p.fill('#sp_in', ch); await tap('#drop .opt'); await p.waitForTimeout(300);
+        ok('a changed name: its name of 2026 in brackets', (await p.textContent('#sp .nowtag')) === '(' + NOW[ch][0] + ')', ch + ' -> ' + NOW[ch][0]); await tap('#nowbtn'); await p.waitForTimeout(400); ok('Names today: the card', /Catalogue of Life/.test(await p.textContent('#nowcard'))); await tap('#nowcard .x'); }
+    }
     await tap('#close'); await p.waitForTimeout(500); ok('Close ends the program with a way back', /is closed/.test(await p.textContent('body')));
   } catch (e) { ok('the test ran to the end', false, e.message.slice(0, 400)); }
   if (LIVE) await require('./retry-busy.js')(bad);

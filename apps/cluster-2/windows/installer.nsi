@@ -1,0 +1,62 @@
+; Setup for the Species Cluster 2 (version passed in as /DVERSION=x.y.z)
+; Installs for the current user only: no administrator password needed.
+Unicode true
+!ifndef VERSION
+  !define VERSION "1.0.0"
+!endif
+!include "MUI2.nsh"
+Name "Species Cluster 2"
+OutFile "SpeciesCluster2_${VERSION}_Setup.exe"
+InstallDir "$LOCALAPPDATA\Programs\SpeciesCluster2"
+RequestExecutionLevel user
+SetCompressor /SOLID lzma
+VIProductVersion "${VERSION}.0"
+VIAddVersionKey "ProductName" "Species Cluster 2"
+VIAddVersionKey "FileDescription" "Setup - Species Cluster 2"
+VIAddVersionKey "FileVersion" "${VERSION}"
+VIAddVersionKey "ProductVersion" "${VERSION}"
+VIAddVersionKey "CompanyName" "IBIN Apps"
+VIAddVersionKey "LegalCopyright" "Species Cluster 2 (c) K.N. Ganeshaiah. Rebuild 2026."
+!define MUI_ICON "app.ico"
+!define MUI_UNICON "app.ico"
+!define MUI_FINISHPAGE_RUN "$INSTDIR\SpeciesCluster2.exe"
+!define MUI_FINISHPAGE_RUN_TEXT "Open Species Cluster 2 now"
+!insertmacro MUI_PAGE_WELCOME
+!insertmacro MUI_PAGE_DIRECTORY
+!insertmacro MUI_PAGE_INSTFILES
+!insertmacro MUI_PAGE_FINISH
+!insertmacro MUI_UNPAGE_CONFIRM
+!insertmacro MUI_UNPAGE_INSTFILES
+!insertmacro MUI_LANGUAGE "English"
+!define UNINST "Software\Microsoft\Windows\CurrentVersion\Uninstall\SpeciesCluster2"
+
+Section "Install"
+  SetOutPath "$INSTDIR"
+  File "SpeciesCluster2.exe"
+  File "app.ico"
+  WriteUninstaller "$INSTDIR\Uninstall.exe"
+  CreateDirectory "$SMPROGRAMS\Species Cluster 2"
+  CreateShortcut "$SMPROGRAMS\Species Cluster 2\Species Cluster 2.lnk" "$INSTDIR\SpeciesCluster2.exe" "" "$INSTDIR\app.ico"
+  CreateShortcut "$SMPROGRAMS\Species Cluster 2\Uninstall.lnk" "$INSTDIR\Uninstall.exe"
+  CreateShortcut "$DESKTOP\Species Cluster 2.lnk" "$INSTDIR\SpeciesCluster2.exe" "" "$INSTDIR\app.ico"
+  WriteRegStr HKCU "${UNINST}" "DisplayName" "Species Cluster 2"
+  WriteRegStr HKCU "${UNINST}" "DisplayVersion" "${VERSION}"
+  WriteRegStr HKCU "${UNINST}" "Publisher" "IBIN Apps"
+  WriteRegStr HKCU "${UNINST}" "DisplayIcon" "$INSTDIR\app.ico"
+  WriteRegStr HKCU "${UNINST}" "InstallLocation" "$INSTDIR"
+  WriteRegStr HKCU "${UNINST}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
+  WriteRegDWORD HKCU "${UNINST}" "NoModify" 1
+  WriteRegDWORD HKCU "${UNINST}" "NoRepair" 1
+SectionEnd
+
+Section "Uninstall"
+  Delete "$INSTDIR\SpeciesCluster2.exe"
+  Delete "$INSTDIR\app.ico"
+  Delete "$INSTDIR\Uninstall.exe"
+  RMDir "$INSTDIR"
+  Delete "$SMPROGRAMS\Species Cluster 2\*.lnk"
+  RMDir "$SMPROGRAMS\Species Cluster 2"
+  Delete "$DESKTOP\Species Cluster 2.lnk"
+  RMDir /r "$LOCALAPPDATA\SpeciesCluster2"
+  DeleteRegKey HKCU "${UNINST}"
+SectionEnd
