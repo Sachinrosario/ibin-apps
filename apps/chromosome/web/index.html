@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plant Chromosome Database</title>
+<link rel="icon" href="ui/icon16.png">
+<style>
+@font-face{font-family:Chorus;src:url(ui/chorus.woff2)}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1024px;height:768px;transform-origin:0 0;background:#3a6ea5;overflow:hidden;user-select:none;-webkit-user-select:none;font:bold 13px/15px Arial,Helvetica,sans-serif;color:#000}
+#stage *{box-sizing:border-box}
+.abs{position:absolute}
+.form{position:absolute;left:0;top:0;width:1024px;height:768px;overflow:hidden;background:#fff url(ui/bg.webp) 0 19px no-repeat}
+.cap{position:absolute;left:0;top:0;width:100%;height:18px;background:linear-gradient(90deg,#0a246a,#a6caf0);color:#fff;font:bold 11px/18px Tahoma,Verdana,Arial,sans-serif;padding-left:20px;white-space:nowrap;overflow:hidden}
+.cap img{position:absolute;left:3px;top:1px;width:16px;height:16px}
+.cb{position:absolute;top:2px;width:16px;height:14px;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;color:#000;font:bold 11px/11px Arial;text-align:center}
+.cb.off{color:#808080}
+.sunk{position:absolute;background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #404040}
+.btn{position:absolute;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px 0 #808080;font:bold 13px/15px Arial,Helvetica,sans-serif;text-align:center;display:flex;align-items:center;justify-content:center;white-space:pre-wrap;cursor:default}
+.btn:active{border-color:#404040 #fff #fff #404040}
+.btn.off{color:#808080;text-shadow:1px 1px 0 #fff;pointer-events:none}
+.btn.foc{border-color:#000;outline:1px dotted #000;outline-offset:-5px}
+.lst{overflow:auto}
+.lst::-webkit-scrollbar{width:16px;height:16px;background:#ebe8e3}
+.lst::-webkit-scrollbar-thumb{background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff}
+.lst::-webkit-scrollbar-corner{background:#d4d0c8}
+.row{padding:0 2px;white-space:pre;min-width:100%;width:max-content;font-weight:400;line-height:15px;min-height:15px}
+.row.sel,.opt:hover,.opt.sel{background:#0a246a;color:#fff}
+input.sunk,textarea.sunk{font:bold 13px Arial,Helvetica,sans-serif;padding:0 2px;border-radius:0;outline:0;margin:0;resize:none;user-select:text;-webkit-user-select:text}
+.ro{font:12px/14px Arial,Helvetica,sans-serif!important;padding:1px 3px!important;overflow:auto;white-space:pre-wrap;user-select:text!important;-webkit-user-select:text!important}
+.combo input{position:absolute;left:0;top:0;width:100%;height:100%;font-weight:400}
+.combo i{position:absolute;right:2px;top:2px;bottom:2px;width:16px;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px 0 #808080}
+.combo i:after{content:"";position:absolute;left:3px;top:50%;margin-top:-2px;border:4px solid transparent;border-top-color:#000;border-bottom:0}
+#drop{position:absolute;background:#fff;border:1px solid #000;z-index:9000;font:13px/16px Arial,Helvetica,sans-serif}
+.opt{padding:0 3px;white-space:pre;height:16px;min-width:100%;width:max-content}
+.fr{position:absolute;background:#c0c0c0;border:1px solid;border-color:#808080 #fff #fff #808080;outline:1px solid #fff;outline-offset:-2px}
+.fr>b{position:absolute;left:5px;top:-8px;font:bold 16px/17px Arial,Helvetica,sans-serif;background:#c0c0c0;padding:0 2px}
+.tab{position:absolute;top:0;height:21px;background:#d4d0c8;border:1px solid #000;border-bottom:0;border-radius:5px 5px 0 0;box-shadow:inset 1px 1px 0 #fff,inset -1px 0 0 #808080;font:13px/20px Arial,Helvetica,sans-serif;text-align:center;white-space:nowrap}
+.tab.on{height:23px;font-weight:700;z-index:2}.tab.on span{outline:1px dotted #808080}
+.pane{position:absolute;left:0;top:20px;right:0;bottom:0;background:#d4d0c8;border:1px solid #000;box-shadow:inset 1px 1px 0 #fff,inset -2px -2px 0 #808080}
+.pg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:3;pointer-events:none}.pg>*{pointer-events:auto}
+.s11{font:11px/12px Arial,Helvetica,sans-serif}.s12{font:12px/14px Arial,Helvetica,sans-serif}
+.box{position:absolute;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #404040}
+table{border-collapse:separate;border-spacing:0;table-layout:fixed}
+.g1 th,.g1 td{border-right:1px solid #808080;border-bottom:1px solid #808080;padding:0 3px;text-align:left;overflow:hidden;font:bold 16px/20px Arial,Helvetica,sans-serif;background:#fff}
+.g1 th{background:#008080;color:#fff;border-color:#000;position:sticky;top:0;z-index:1}
+.g1 td{color:#000}.g1 td.c{color:#804040}
+td.lg{vertical-align:top!important}td.lg span{position:sticky;top:120px}
+.g2 th,.g2 td{border-right:1px solid #808080;border-bottom:1px solid #808080;height:33px;padding:0 3px;text-align:left;overflow:hidden;overflow-wrap:anywhere;font:bold 13px/15px Arial,Helvetica,sans-serif;color:#804040;background:#fff}
+.g2 th{background:#008080;color:#fff;font-size:16px;border-color:#000;position:sticky;top:0;z-index:1;height:34px}
+.g2 .p{background:#dfd0cc}
+.g3 th,.g3 td{border-right:1px solid #000;border-bottom:1px solid #000;height:15px;padding:0 3px;text-align:left;font:11px/14px Arial,Helvetica,sans-serif;background:#fff;vertical-align:top;overflow-wrap:anywhere}
+.g3 th{background:#d4d0c8;white-space:nowrap;overflow:hidden;border-color:#404040;position:sticky;top:0}
+.ph{position:absolute;width:117px}
+.ph img{width:117px;height:101px;object-fit:fill;border:2px solid;border-color:#808080 #fff #fff #808080;display:block;background:#fff}
+.ph div{height:33px;margin-top:1px;border:1px solid;border-color:#404040 #fff #fff #404040;font:10.5px/12px Arial,Helvetica,sans-serif;text-align:center;overflow:hidden}
+#pic{position:absolute;inset:0;background:#d4d0c8;z-index:8000}
+.msg{position:absolute;z-index:9500;background:#d4d0c8;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:0 0 0 1px #d4d0c8,0 0 0 2px #404040}
+.shade{position:absolute;inset:0;z-index:9400}
+.load{position:absolute;left:0;right:0;top:45%;text-align:center;font:13px Arial}
+/* touch screens: taller rows, so that a finger hits the right name */
+@media (pointer:coarse){.opt{height:26px;line-height:26px}.row{line-height:25px}}
+</style></head>
+<body>
+<script src="classic.js"></script>
+<script src="data/core.js"></script>
+<script>
+"use strict";
+const VERSION = '1.0.0', {stage, el, box, esc} = CL, U = 'ui/', PICS_WEB = 'https://sachinrosario.github.io/ibin-apps/chromosome/';
+// the pictures lie beside the page (web and offline copy); the small installers fetch them from the website
+let PICS = ''; const onWeb = /github\.io$/.test(location.hostname); if (/-2\/?$/.test(location.pathname.replace(/index\.html$/, '')) && onWeb) PICS = PICS_WEB;
+const probe = onWeb ? Promise.resolve() : new Promise(r => { const i = new Image(); i.onload = r; i.onerror = () => { PICS = PICS_WEB; r(); }; i.src = 'k/0/0.webp'; });
+const pic = (o, n) => `${PICS}${o}/${Math.floor(n / 500)}/${n}.webp`;
+const cmp = (a, b) => { a = a.toLowerCase(); b = b.toLowerCase(); return a < b ? -1 : a > b ? 1 : 0; };
+const uniq = a => [...new Map(a.map(x => [JSON.stringify(x).toLowerCase(), x])).values()];
+const SPN = CH.sp.map(s => s[0] + ' ' + s[1]), GEN = uniq(CH.sp.map(s => s[0])).sort(cmp);
+// ---- small parts ----
+const L = (p, x, y, w, h, t, css = '', cls = '') => { const e = el('div', box(x, y, w, h) + css, p, 'abs ' + cls); e.textContent = t; return e; };
+const B = (p, x, y, w, h, t, fn, id) => { const e = el('div', box(x, y, w, h), p, 'btn'); e.textContent = t; if (id) e.id = id; e.addEventListener('click', ev => { ev.stopPropagation(); closeDrop(); if (!e.classList.contains('off')) fn(e); }); return e; };
+const IN = (p, x, y, w, h, id) => { const e = el('input', box(x, y, w, h), p, 'sunk'); e.id = id; e.autocomplete = 'off'; e.spellcheck = false; return e; };
+const RO = (p, x, y, w, h, t, id) => { const e = el('div', box(x, y, w, h), p, 'sunk ro lst'); e.textContent = t || ''; if (id) e.id = id; return e; };
+let dropOf = null; function closeDrop() { const d = document.getElementById('drop'); if (d) d.remove(); dropOf = null; }
+document.addEventListener('pointerdown', e => { if (dropOf && !e.target.closest('#drop') && !dropOf.e.contains(e.target)) dropOf.leave(); });
+// a combo box: type a name or choose it from the list
+function combo(p, x, y, w, id, items, onpick = () => {}) {
+  const c = el('div', box(x, y, w, 24), p, 'abs combo'); c.id = id; const i = el('input', '', c, 'sunk'), a = el('i', '', c); i.autocomplete = 'off'; i.spellcheck = false;
+  const o = {e: c, items, v: '', get text() { return i.value; }, set(v) { i.value = o.v = v; }, fill(l) { o.items = l; }, leave() { closeDrop(); const t = i.value.trim(); if (t === o.v) return; const m = o.items.find(n => n.toLowerCase() === t.toLowerCase()); pick(m || t); }};
+  function pick(v) { closeDrop(); i.value = o.v = v; onpick(v); }
+  function open(f) { closeDrop(); if (!o.items.length) return; dropOf = o; const r = c.getBoundingClientRect(), s = stage.getBoundingClientRect(), k = s.width / 1024, X = (r.left - s.left) / k, Y = (r.bottom - s.top) / k, rh = matchMedia('(pointer:coarse)').matches ? 26 : 16;
+    const q = f ? i.value.trim().toLowerCase() : '', l = q ? o.items.filter(n => n.toLowerCase().startsWith(q)) : o.items, h = Math.min(l.length, rh > 20 ? 10 : 12) * rh + 2; if (!l.length) return closeDrop();
+    const d = el('div', box(X, Math.min(Y, 768 - h), w, h), stage, 'lst'); d.id = 'drop'; let n = 0, on = null;
+    // long lists are drawn as they are scrolled
+    const more = to => { const fr = document.createDocumentFragment(); for (; n < Math.min(to, l.length); n++) { const e = document.createElement('div'); e.className = 'opt'; e.textContent = l[n]; if (l[n] === o.v && !q) { e.classList.add('sel'); on = e; } fr.append(e); } d.append(fr); };
+    more(Math.max(200, l.indexOf(o.v) + 40)); d.addEventListener('scroll', () => { if (d.scrollTop + d.clientHeight > d.scrollHeight - 600) more(n + 200); }); if (on) d.scrollTop = on.offsetTop;
+    d.addEventListener('click', e => { const t = e.target.closest('.opt'); if (t) pick(t.textContent); }); }
+  a.addEventListener('click', () => dropOf === o ? closeDrop() : open(false)); i.addEventListener('input', () => open(true)); i.addEventListener('focus', () => i.select());
+  i.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === 'Tab') { const f = document.querySelector('#drop .opt'); if (dropOf === o && f && i.value.trim() && !o.items.some(n => n.toLowerCase() === i.value.trim().toLowerCase()) && document.querySelectorAll('#drop .opt').length === 1) pick(f.textContent); else o.leave(); } else if (e.key === 'Escape') closeDrop(); else if (e.key === 'ArrowDown' && dropOf !== o) open(false); });
+  i.addEventListener('blur', () => setTimeout(() => { if (dropOf !== o) o.leave(); }, 0)); return o;
+}
+function msg(t, then) { const s = el('div', '', stage, 'shade'), w = Math.min(420, Math.max(130, t.length * 6.4 + 50)), lines = Math.ceil(t.length * 6.4 / (w - 40)), h = 74 + lines * 15, m = el('div', box(512 - w / 2, 384 - h / 2, w, h), stage, 'msg'); m.id = 'msg'; const c = el('div', '', m, 'cap'); c.style.paddingLeft = '4px'; c.textContent = 'Chromosome'; L(m, 14, 30, w - 28, lines * 15, t, 'font-weight:400;text-align:center'); B(m, w / 2 - 38, h - 32, 76, 23, 'OK', () => { s.remove(); m.remove(); then && then(); }).classList.add('foc'); }
+function form(title, icon, onclose) { closeDrop(); stage.querySelectorAll('.form').forEach(f => f.style.display = 'none'); const f = el('div', '', stage, 'form'), c = el('div', '', f, 'cap'); el('img', '', c).src = U + icon; c.append(title);
+  for (const [i, t] of ['–', '□', '×'].entries()) { if (title === 'Chromosome' && i < 2) continue; const b = el('div', `right:${[34, 18, 2][i]}px`, f, 'cb' + (i === 1 ? ' off' : '')); b.textContent = t; if (i === 2) { b.id = 'close'; b.addEventListener('click', onclose); } } return f; }
+const unload = (f, back) => { f.remove(); closeDrop(); if (back) back.style.display = ''; };
+function quitApp() { try { window.close(); } catch (e) {} setTimeout(() => { document.body.innerHTML = '<div style="position:fixed;inset:0;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:20px Arial"><div>Plant Chromosome Database is closed.</div><button style="font:16px Arial;padding:8px 18px" onclick="location.reload()">Open again</button></div>'; }, 300); }
+// ---- opening screen ----
+function first() {
+  const f = form('Chromosome', 'icon16.png', quitApp); f.id = 'first'; f.style.background = '#fff url(ui/first.webp) 0 19px no-repeat'; const R = 'color:#800000;';
+  const t = L(f, 72, 38, 825, 150, '', R + 'text-align:center;white-space:pre;font:64px/70px "Monotype Corsiva",Chorus,"Apple Chancery",cursive'); for (const x of ['Plant Chromosome Database', '50 Years of Chromosome Research']) { const d = el('div', '', t); d.textContent = x; }
+  L(f, 200, 203, 570, 28, 'Professor A.K.Sharma and his Students', 'font:24px/28px Arial,Helvetica,sans-serif;text-align:center');
+  const I = (n, x, y, w, h) => { const i = el('img', box(x, y, w, h), f, 'abs'); i.src = U + n; return i; }; I('prof.webp', 336, 259, 305, 260); I('dbt.png', 72, 219, 75, 123); I('eco.png', 64, 403, 81, 81); I('cu.png', 816, 283, 121, 121);
+  L(f, 8, 339, 217, 49, 'Department of Biotechnology,\nGovernment of India', R + 'text-align:center;white-space:pre'); L(f, 16, 488, 185, 33, 'School of Ecology and\nConservation, UAS, GKVK', R + 'text-align:center;white-space:pre');
+  L(f, 768, 403, 225, 73, '    University Of Calcutta\nCentre of Advanced Study\nDepartment of Botany', R + 'font-size:15.5px;line-height:17px;white-space:pre');
+  L(f, 8, 707, 577, 17, 'Copyright @ 2013 Department of Biotechnology (GOI) & University of Calcutta', R + 'text-align:center'); L(f, 608, 707, 105, 17, 'Version 2.0', R + 'text-align:center');
+  const c = L(f, 0, 737, 1024, 20, `Proprietary right holder - Dr. K.N. Ganeshaiah  ·  Updated in 2026 by Dr. Sachin A. Rosario  ·  Version ${VERSION[0]} (${VERSION})`, R + 'text-align:center;font-size:12px'); c.id = 'credit';
+  for (const [n, x, w, h, t, fn] of [['credits', 728, 75, 35, 'Click here to view the Details', team], ['next', 808, 66, 34, 'Click here to Continue', () => { unload(f); options(); }], ['exit', 880, 64, 34, 'Click here to Quit', quitApp]]) { const i = I(n + '.png', x, 699, w, h); i.id = 'b_' + n; i.title = t; i.onpointerenter = () => i.src = U + 'over' + n + '.png'; i.onpointerleave = () => i.src = U + n + '.png'; i.addEventListener('click', fn); }
+}
+function team() { const w = el('div', 'background:#808080', stage); w.id = 'pic'; const c = el('div', '', w, 'cap'); c.style.paddingLeft = '6px'; c.textContent = 'Team.pdf'; const b = el('div', 'right:2px', w, 'cb'); b.textContent = '×'; b.id = 'picclose'; b.addEventListener('click', () => w.remove());
+  const s = el('div', box(0, 18, 1024, 750) + 'text-align:center', w, 'abs lst'); for (let i = 1; i <= 6; i++) { const p = el('img', 'display:block;margin:8px auto;width:900px', s); p.src = `${U}team${i}.webp`; } }
+// ---- options ----
+let OPT;
+function options() {
+  const f = OPT = form('Options', 'icon16.png', quitApp); f.id = 'options'; const g = el('div', box(248, 147, 217, 305) + 'background:#e0e0e0', f, 'abs'), big = b => { b.style.font = 'bold 16px/17px Arial,Helvetica,sans-serif'; return b; };
+  const fixed = 'The data of this version cannot be changed. ';
+  big(B(g, 24, 24, 161, 57, 'Add Data', () => msg(fixed + 'New data can be added only in the original program for Windows.'), 'add')); big(B(g, 24, 88, 161, 57, 'Modify Data', () => msg(fixed + 'The original program opened its database in Microsoft Access here.'), 'modify'));
+  big(B(g, 24, 160, 161, 57, 'Backup Data', () => msg(fixed + 'No backup is needed.'), 'backup')); big(B(g, 24, 232, 161, 57, 'Restore Data', () => msg(fixed + 'There is nothing to restore.'), 'restore'));
+  big(B(f, 496, 211, 153, 65, 'Search by\nParameters', params, 'byparam')); big(B(f, 496, 307, 153, 65, 'Search by Species', byName, 'byname')); B(f, 680, 259, 57, 41, 'Exit', quitApp, 'exit').classList.add('foc');
+}
+// ---- search by species ----
+function byName() {
+  const f = form('Search by Species', 'icon16.png', () => 0); f.id = 'frmsp'; Object.assign(f.style, {left: '223px', top: '217px', width: '578px', height: '332px', backgroundPosition: '0 19px', outline: '2px solid #d4d0c8', boxShadow: '0 0 0 3px #404040'}); const back = () => unload(f, OPT); f.querySelector('#close').onclick = back; f.querySelectorAll('.cb').forEach(b => { if (b.id !== 'close') b.remove(); });
+  B(f, 448, 27, 57, 41, 'Back', back, 'back'); B(f, 512, 27, 57, 41, 'Exit', quitApp, 'exit');
+  for (const [y, t] of [[83, 'Family'], [131, 'Genus'], [179, 'Species']]) L(f, 48, y, 65, 33, t);
+  const famOf = g => uniq(CH.sp.flatMap((s, i) => s[0].toLowerCase() === g.toLowerCase() ? CH.sf[i] : [])).sort(cmp)[0];
+  const F = combo(f, 112, 83, 321, 'fam', CH.fam, v => { if (!v) return; G.set(''); S.set(''); S.fill([]); G.fill(uniq(CH.sp.filter((s, i) => CH.sf[i].some(x => x.toLowerCase() === v.toLowerCase())).map(s => s[0])).sort(cmp)); });
+  const G = combo(f, 112, 131, 321, 'gen', GEN, v => { if (!v) return; S.set(''); S.fill(SPN.filter((n, i) => CH.sp[i][0].toLowerCase() === v.toLowerCase())); const a = famOf(v); if (a) F.set(a); });
+  const S = combo(f, 112, 179, 321, 'spc', SPN, v => { const i = SPN.indexOf(v); if (i < 0) return; G.set(CH.sp[i][0]); const a = famOf(CH.sp[i][0]); if (a) F.set(a); });
+  B(f, 152, 235, 89, 49, 'Refresh', () => { F.set(''); G.set(''); S.set(''); F.fill(CH.fam); G.fill(GEN); S.fill(SPN); }, 'refresh');
+  B(f, 256, 235, 161, 49, 'View Species Details', () => { const i = SPN.findIndex(n => n.toLowerCase() === S.text.trim().toLowerCase()); if (i < 0) return msg('Select Species'); MATCH = null; species(i, f); }, 'view');
+}
+// ---- search by parameters ----
+let MATCH = null;                                          // the records found by the last search (null: all records)
+function params() {
+  const f = form('Search by Parameters', 'icon16.png', () => 0); f.id = 'frmselect'; const back = () => unload(f, OPT); f.querySelector('#close').onclick = back;
+  B(f, 704, 43, 65, 41, 'Back', back, 'back'); B(f, 776, 43, 65, 41, 'Exit', quitApp, 'exit');
+  const fr = (y, h, t) => { const e = el('div', box(32, y, 329, h), f, 'fr'); el('b', '', e).textContent = t; }; fr(59, 161, 'Mitotic Data'); fr(243, 169, 'Meiotic Data'); fr(435, 161, 'DNA Content');
+  for (const [x, y, t, w] of [[40, 83, 'Chromosome Number'], [40, 115, 'Ploidy Level'], [40, 147, 'Chromosome Length'], [264, 147, 'To'], [40, 179, 'Chromosome Type'], [40, 267, 'Chromosome\nNumber'], [208, 275, 'Ploidy\nLevel'], [48, 307, 'Univalent'], [48, 339, 'Bivalent'], [48, 371, 'Multivalent'], [208, 323, 'Trivalent'], [200, 363, 'Quadrivalent'], [72, 451, 'C Value'], [72, 499, 'Picograms'], [216, 499, 'To'], [40, 531, 'OR'], [96, 551, 'AU'], [216, 555, 'To']]) L(f, x, y, 160, 30, t, 'white-space:pre;pointer-events:none');
+  const I = {}; for (const [k, x, y, w] of [['chro', 208, 83, 89], ['len1', 200, 147, 49], ['len2', 296, 147, 49], ['mchro', 136, 267, 49], ['uni', 136, 307, 49], ['bi', 136, 339, 49], ['multi', 136, 371, 49], ['tri', 296, 323, 49], ['quadri', 296, 363, 49], ['pg1', 160, 491, 49], ['pg2', 248, 491, 49], ['au1', 160, 547, 49], ['au2', 248, 547, 49]]) I[k] = IN(f, x, y, w, 25, k);
+  const C = {ploidy: combo(f, 200, 115, 137, 'ploidy', CH.pl), type: combo(f, 200, 179, 137, 'type', CH.ty), mploidy: combo(f, 256, 275, 97, 'mploidy', CH.mp), cval: combo(f, 160, 451, 137, 'cval', CH.cv)};
+  const cap = L(f, 568, 139, 241, 25, 'Select a species to view details'), li = el('div', box(544, 171, 297, 260), f, 'sunk lst'), v = B(f, 616, 451, 161, 49, 'View Species Details', () => { MATCH = found; species(sel, f); }, 'view'); li.id = 'found'; let sel = -1, found = null; const hide = () => { cap.style.display = li.style.display = v.style.display = 'none'; }; hide();
+  B(f, 400, 243, 97, 49, 'Clear', () => { hide(); li.textContent = ''; for (const k in I) I[k].value = ''; for (const k in C) C[k].set(''); }, 'clear');
+  const search = () => {
+    const t = k => I[k].value.trim(), eq = (a, b) => a.toLowerCase() === b.toLowerCase(), n = k => { const x = parseFloat(t(k).replace(',', '.')); return isNaN(x) ? null : x; }, T = []; for (const k in C) C[k].leave();
+    const rng = (a, b, get) => { if (t(a) === '' || t(b) === '') return; const x = n(a), y = n(b); if (x === null || y === null) return T.push(() => false); const lo = Math.min(x, y), hi = Math.max(x, y); T.push(q => get(q).some(z => z >= lo && z <= hi)); }, col = i => q => q[6].filter(r => r[i] !== '').map(r => +r[i]);
+    if (C.cval.text) T.push(q => q[6].some(r => eq(r[0], C.cval.text))); if (C.mploidy.text) T.push(q => q[5].some(r => eq(r[1], C.mploidy.text)));
+    if (t('chro')) T.push(q => q[1].some(x => eq(x, t('chro')))); if (C.ploidy.text) T.push(q => q[2].some(x => eq(x, C.ploidy.text))); if (C.type.text) T.push(q => q[3].some(x => eq(x, C.type.text)));
+    rng('len1', 'len2', q => q[4]); rng('pg1', 'pg2', col(1)); rng('au1', 'au2', col(2));
+    for (const [k, i] of [['mchro', 0], ['uni', 2], ['bi', 3], ['tri', 4], ['quadri', 5], ['multi', 6]]) if (t(k)) T.push(q => q[5].some(r => eq(r[i], t(k))));
+    found = new Set(); const S = new Set(); if (T.length) CH.q.forEach((q, i) => { if (T.every(c => c(q))) { found.add(i); q[0].forEach(s => S.add(s)); } });
+    sel = -1; v.style.display = 'none'; cap.style.display = li.style.display = ''; li.scrollTop = 0; li.innerHTML = [...S].sort((a, b) => a - b).map(s => `<div class="row" data-i="${s}">${esc(SPN[s])}</div>`).join('');
+  };
+  B(f, 400, 307, 97, 49, 'Search', search, 'search'); f.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('input') && !e.target.closest('.combo')) search(); });
+  li.addEventListener('click', e => { const r = e.target.closest('.row'); if (!r) return; li.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); r.classList.add('sel'); sel = +r.dataset.i; v.style.display = ''; }); li.addEventListener('dblclick', e => { if (sel >= 0) { MATCH = found; species(sel, f); } });
+}
+// ---- data of one species ----
+const loadingK = {}; const load = i => window.KD && KD[i] ? Promise.resolve(KD[i]) : (loadingK[i % 100] ||= new Promise((ok, no) => { const s = document.createElement('script'); s.src = `data/k${i % 100}.js`; s.onload = ok; s.onerror = () => { delete loadingK[i % 100]; s.remove(); no(new Error('data')); }; document.head.append(s); })).then(() => KD[i]);
+const offline = () => msg('This part could not be loaded. Please check the internet connection and try again.');
+function tabs(p, x, y, w, h, names, draw) { const t = el('div', box(x, y, w, h), p, 'abs'), k = w / names.length, T = names.map((n, i) => { const e = el('div', `left:${Math.round(k * i)}px;width:${Math.round(k * (i + 1)) - Math.round(k * i)}px`, t, 'tab'); e.innerHTML = `<span>${n}</span>`; e.dataset.tab = n; e.addEventListener('click', () => go(i)); return e; }); el('div', '', t, 'pane'); const g = el('div', '', t, 'pg'); let cur = 0; g.style.top = '0';
+  function go(i) { cur = i; T.forEach((e, j) => e.classList.toggle('on', i === j)); g.textContent = ''; draw(i, g); } return {e: t, go, get cur() { return cur; }}; }
+// equal cells one below the other are joined; empty ones are not
+function grid(p, x, y, w, h, cls, head, widths, rows, merge, paint = () => '') {
+  const b = el('div', box(x, y, w, h), p, 'box lst'), n = rows.length; let t = `<table class="${cls}" style="width:${widths.reduce((a, c) => a + c)}px"><colgroup>${widths.map(c => `<col style="width:${c}px">`).join('')}</colgroup><tr>${head.map(c => `<th>${esc(c)}</th>`).join('')}</tr>`;
+  const same = (i, j, c) => rows[i][c] !== '' && rows[i][c] === rows[j][c];
+  rows.forEach((r, i) => { t += '<tr>'; r.forEach((v, c) => { if (merge && i && same(i, i - 1, c)) return; let s = 1; if (merge) while (i + s < n && same(i + s, i, c)) s++; t += s > 8 ? `<td class="${paint(c)} lg" rowspan="${s}"><span>${esc(v)}</span></td>` : `<td class="${paint(c)}"${s > 1 ? ` rowspan="${s}"` : ''}>${esc(v)}</td>`; }); t += '</tr>'; }); b.innerHTML = t + '</table>'; return b;
+}
+function thumbs(p, x, y, w, h, list, labels) { const b = el('div', box(x, y, w, h), p, 'box lst'), n = Math.floor((w - 22) / 117.7), col = n < 1 ? 1 : n; b.id = 'thumbs'; list.forEach((r, i) => { const c = el('div', `left:${Math.round(i % col * 117.7)}px;top:${Math.floor(i / col) * 134}px`, b, 'ph'), m = el('img', '', c); m.loading = 'lazy'; m.src = r.src; m.alt = r.t; m.onerror = () => { if (!m.dataset.x) { m.dataset.x = 1; setTimeout(() => { m.src = r.src + '?r'; }, 1500); } }; if (labels) el('div', '', c).textContent = r.l; c.title = r.t; c.addEventListener('click', () => picture(list, i)); }); return b; }
+// a picture at full size (the original opened it in the picture program of Windows)
+function picture(list, i) {
+  document.getElementById('pic')?.remove(); const w = el('div', '', stage); w.id = 'pic'; const c = el('div', '', w, 'cap'); c.style.paddingLeft = '6px'; const x = el('div', 'right:2px', w, 'cb'); x.textContent = '×'; x.id = 'picclose'; x.addEventListener('click', () => w.remove());
+  const a = el('div', box(4, 22, 1016, 706) + 'background:#fff;border:1px solid #808080;display:flex', w, 'abs lst'), m = el('img', 'margin:auto;flex-shrink:0', a); m.id = 'full'; let full = false; const n = L(w, 462, 740, 100, 18, '', 'text-align:center');
+  const show = () => { c.textContent = list[i].t; m.src = list[i].src; n.textContent = `[${i + 1}/${list.length} ]`; pv.classList.toggle('off', i === 0); nx.classList.toggle('off', i === list.length - 1); size(); }, size = () => { m.style.maxWidth = m.style.maxHeight = full ? 'none' : '100%'; m.style.objectFit = 'contain'; m.style.width = full ? Math.max(1400, m.naturalWidth * 1.5) + 'px' : ''; z.textContent = full ? 'Fit' : 'Enlarge'; };
+  const pv = B(w, 370, 733, 86, 28, 'Previous', () => { i--; show(); }, 'pprev'), nx = B(w, 568, 733, 86, 28, 'Next', () => { i++; show(); }, 'pnext'), z = B(w, 20, 733, 86, 28, 'Enlarge', () => { full = !full; size(); }, 'pzoom'); B(w, 920, 733, 86, 28, 'Close', () => w.remove(), 'pclose'); show();
+}
+function species(i, from) {
+  const f = form('Species Details', 'leaf16.png', () => 0); f.id = 'species'; const back = () => unload(f, from); f.querySelector('#close').onclick = back; B(f, 56, 56, 65, 41, 'Back', back, 'back'); L(f, 136, 59, 609, 33, SPN[i], 'font:24px/28px Arial,Helvetica,sans-serif;text-align:center').id = 'spname'; const kb = B(f, 752, 51, 113, 49, 'Karyotype Details', () => details(i, f), 'karyo'); kb.style.whiteSpace = 'nowrap'; kb.style.fontSize = '12.5px';
+  let D = null; const TB = tabs(f, 56, 107, 809, 505, ['Taxonomic Hierarchy', 'Common Names', 'Distribution', 'Synonyms', 'Images'], async (k, g) => {
+    if (k === 0) { const x = CH.tax[i] || []; ['Kingdom', 'Phylum', 'Class', 'Subclass', 'Order', 'Family'].forEach((n, j) => { const y = [96, 142, 192, 237, 285, 333][j]; L(g, 112, y, 209, 33, n, 'font:19px/24px Tahoma,Verdana,Arial,sans-serif;text-align:center;padding-right:' + (j ? 0 : 0)); L(g, 288, y, 345, 33, x[j] || '', 'font:24px/32px Tahoma,Verdana,Arial,sans-serif;text-align:center;background:#fff;color:#800000').id = 'tax' + j; }); return; }
+    if (!D) { L(g, 0, 200, 809, 20, 'Loading …', 'text-align:center;font-weight:400'); try { D = await load(i); await probe; } catch (e) { g.textContent = ''; return offline(); } if (TB.cur !== k) return; g.textContent = ''; }
+    if (k === 1) grid(g, 144, 56, 521, 393, 'g1', ['LANGUAGE / REGION', 'NAME'], [200, 239], D.n.length ? D.n : [['', '']], true, c => c ? 'c' : '').id = 'names';
+    else if (k === 2) grid(g, 64, 48, 689, 440, 'g2', ['Country', 'State', 'District', 'Taluk', 'Place'], [117, 133, 133, 133, 133], D.d.length ? D.d : [['', '', '', '', '']], true, c => c % 2 ? 'p' : '').id = 'dist';
+    else if (k === 3) { L(g, 152, 40, 505, 33, 'Click on the species name to view the corresponding flora from where it is extracted.\nFlora name ; Flora volume ; Author ; Edition ; Year of Publication  Respectively.', 'white-space:pre;text-align:center;color:#800000;font-weight:400;font-size:12px').id = 'synhelp';
+      const a = el('div', box(208, 88, 393, 164), g, 'sunk lst'), b = el('div', box(80, 280, 641, 199), g, 'sunk lst'); a.id = 'syns'; b.id = 'floras'; a.innerHTML = D.s.map((s, j) => `<div class="row" data-j="${j}" style="font:bold 16px/19px Arial,Helvetica,sans-serif">${esc(s[0])}</div>`).join('');
+      a.addEventListener('click', e => { const r = e.target.closest('.row'); if (!r) return; a.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); r.classList.add('sel'); b.innerHTML = D.s[+r.dataset.j][1].map(n => `<div class="row" style="font-weight:700">${esc(CH.fl[n])}</div>`).join(''); b.scrollTop = 0; }); }
+    else { const cats = [['H', 'Herbarium Images', 16, 153], ['L', 'Line Diagrams', 184, 129], ['P', 'Paintings', 328, 121], ['F', 'Photographs', 464, 113]], bt = {};
+      const show = c => { g.querySelector('#thumbs')?.remove(); for (const k in bt) bt[k].classList.toggle('foc', k === c); thumbs(g, 16, 80, 792, 398, D.h.filter(r => r[0] === c).map(r => ({src: pic('h', r[5]), l: c === 'F' ? r[4] ? 'WesternGhat Team' : '' : (c === 'H' ? r[1] + '_' : '') + r[2], t: (c === 'H' ? r[1] + ' – ' : '') + r[2]})), true); };
+      for (const [c, n, x, w] of cats) { bt[c] = B(g, x, 32, w, 33, n, () => show(c), 'cat' + c); if (!D.h.some(r => r[0] === c)) bt[c].classList.add('off'); } const c = cats.find(c => D.h.some(r => r[0] === c[0])); if (c) show(c[0]); else el('div', box(16, 80, 792, 398), g, 'box'); }
+  }); TB.go(0);
+}
+// ---- karyotype details ----
+async function details(i, from) {
+  let D; try { D = await load(i); await probe; } catch (e) { return offline(); }
+  const R = D.r.filter(r => !MATCH || MATCH.has(r.q)); if (!R.length) return msg('No data');
+  const f = form('Details', 'icon16.png', () => 0); f.id = 'details'; const back = () => unload(f, from); f.querySelector('#close').onclick = back; el('div', box(40, 43, 809, 601) + 'background:#e0e0e0;border:1px solid;border-color:#808080 #fff #fff #808080', f, 'abs'); L(f, 64, 67, 121, 25, 'Select Karyotype'); B(f, 704, 59, 65, 41, 'Back', back, 'back'); B(f, 776, 59, 65, 41, 'Exit', quitApp, 'exit');
+  let S = [], n = 0, tb = null; const nav = [], cnt = L(f, 392, 614, 105, 20, '', 'background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;color:#808080;text-align:center;font:12px/16px Arial'); cnt.id = 'count';
+  [344, 368, 496, 520].forEach((x, j) => { const b = B(f, x, 614, 23, 20, '', () => { n = [0, n - 1, n + 1, S.length - 1][j]; upd(); }, 'nav' + j); b.innerHTML = `<svg width="12" height="10">${j === 0 ? '<path d="M1 0h2v10h-2zM9 0v10l-5-5z"/>' : j === 1 ? '<path d="M8 0v10l-5-5z"/>' : j === 2 ? '<path d="M4 0v10l5-5z"/>' : '<path d="M3 0v10l5-5zM9 0h2v10h-2z"/>'}</svg>`; nav.push(b); });
+  const upd = () => { cnt.textContent = S.length ? `[${n + 1}/${S.length} ]` : ''; nav.forEach((b, j) => { const on = j < 2 ? n > 0 : n < S.length - 1; b.classList.toggle('off', !on); b.querySelector('svg').style.fill = on ? '#000' : '#808080'; }); if (S.length) tb.go(0); }; upd();
+  // one source (book or thesis) of the chosen karyotype; its lists come from all records under that name
+  const one = k => { const v = S[n].map(r => r[k]).filter(x => x !== undefined); return v[0]; }, all = k => uniq(S[n].flatMap(r => r[k] || []));
+  const draw = (k, g) => { const E = c => Array(c).fill(''), or = (r, c) => r.length ? r : [E(c)];
+    if (k === 0) grid(g, 48, 72, 681, 305, 'g3', ['State', 'Place', 'Institute', 'Department'], [133, 200, 167, 167], or(all('c'), 4)).id = 'coll';
+    else if (k === 1) grid(g, 32, 80, 713, 305, 'g3', ['C Value', 'Picograms', 'Range', 'AU'], [133, 133, 133, 133], or(all('d'), 4)).id = 'dna';
+    else if (k === 2) { const m = one('m') || ['', '', '', [], []]; L(g, 7, 40, 65, 33, 'Chromosome\nNumber', 'white-space:pre', 's11'); L(g, 15, 88, 49, 25, 'Ploidy', '', 's11'); L(g, 303, 72, 65, 25, 'Morphology', '', 's11'); RO(g, 72, 40, 169, 33, m[0], 'mchrom'); RO(g, 72, 80, 169, 33, m[1], 'mploid'); RO(g, 368, 40, 377, 97, m[2], 'morph');
+      grid(g, 48, 152, 289, 297, 'g3', ['Chrom No', 'Length(micromts)', 'Centro Index'], [80, 87, 100], or(m[3], 3)).id = 'chroms'; grid(g, 400, 152, 297, 297, 'g3', ['Chromosome type', 'Numbers'], [133, 133], or(m[4], 2)).id = 'types'; }
+    else if (k === 3) grid(g, 24, 64, 717, 329, 'g3', ['Chrom No', 'Ploidy level', 'Univalent', 'Bivalent', 'Trivalent', 'Quadrivalent', 'Multivalent', 'Morphology'], [64, 67, 67, 67, 67, 72, 67, 200], or(all('e'), 8)).id = 'meio';
+    else if (k === 4) { const p = one('i') || [], t = (one('p') || ''); if (p.length) thumbs(g, 16, 57, 730, 420, p.map((x, j) => ({src: pic('k', x), l: '', t: t + (p.length > 1 ? ` (${j + 1})` : '')})), false); }
+    else { const a = one('a') || E(7), rep = {1: 'Report', 2: 'Thesis', 3: 'Journal'}[a[4]] || ''; for (const [x, y, t] of [[48, 64, 'Author'], [48, 112, 'Year'], [232, 112, 'Volume'], [424, 112, 'Page'], [8, 168, 'Article / Thesis'], [24, 240, 'Journal'], [16, 352, 'Comments']]) L(g, x, y, 95, 20, t, '', 's12');
+      RO(g, 96, 56, 585, 33, a[0], 'author'); RO(g, 96, 104, 105, 33, a[1], 'year'); RO(g, 288, 104, 97, 33, a[2], 'vol'); RO(g, 464, 104, 97, 33, a[3], 'page'); L(g, 584, 112, 97, 20, rep, 'text-align:center', 's12').id = 'kind'; RO(g, 96, 152, 593, 65, a[5], 'paper'); RO(g, 96, 224, 593, 65, a[6], 'journal'); RO(g, 96, 296, 593, 137, one('o'), 'comments'); } };
+  const names = uniq(R.map(r => r.n)).sort(cmp);
+  const C = combo(f, 192, 59, 465, 'kar', names, v => { const m = R.filter(r => r.n.trim().toLowerCase() === v.trim().toLowerCase()), by = new Map(); if (!m.length) { if (v) msg('Select a karyotype from the list.'); return; } m.forEach(r => (by.get(r.t) || by.set(r.t, []).get(r.t)).push(r)); S = [...by.values()].sort((a, b) => cmp(a[0].b, b[0].b)); n = 0; if (!tb) tb = tabs(f, 64, 123, 761, 481, ['Collection Details', 'DNA Content', 'Mitotic Details', 'Meiotic Details', 'Images', 'Reference'], draw); upd(); });
+}
+first(); const READY = true;
+</script>
+</body></html>

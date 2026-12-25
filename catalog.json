@@ -2627,6 +2627,78 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Plant Chromosome Database",
+      "icon": "apps/chromosome.png",
+      "origin": "Plant Chromosome Database 2.0 (2013): fifty years of chromosome research by Professor A.K. Sharma and his students, University of Calcutta.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Plants",
+      "editions": [
+        {
+          "id": "chromosome",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "published": false,
+          "summary": "The original program rebuilt screen for screen. Find a plant by family, genus or species, or by its chromosomes (number, ploidy, length, type, meiosis, DNA content), then read its classification, common names, distribution, synonyms and pictures, and for each karyotype the collection, DNA content, mitotic and meiotic details, plates and the paper or thesis it comes from.",
+          "facts": [
+            "2,240 species",
+            "5,965 karyotypes",
+            "103,490 measured chromosomes",
+            "7,258 karyotype pictures",
+            "7,125 plant pictures"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/chromosome/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "PlantChromosome_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password. Pictures are fetched online."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "PlantChromosome.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive. Pictures are fetched online."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "PlantChromosome_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs. Pictures are fetched online."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "PlantChromosome_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer. Pictures are fetched online."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "PlantChromosome_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-25",
+              "text": "Faithful rebuild of the Plant Chromosome Database 2.0."
+            }
+          ]
+        }
+      ]
     }
   ],
   "upcoming": [],

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Plant Chromosome Database",
+  "mainBinaryName": "chromosome",
+  "version": "1.0.0",
+  "identifier": "in.ibinapps.plantchromosome",
+  "build": {
+    "frontendDist": "../web"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Plant Chromosome Database",
+        "width": 1100,
+        "height": 840,
+        "minWidth": 380,
+        "minHeight": 560,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "IBIN Apps",
+    "copyright": "Plant Chromosome Database (c) K.N. Ganeshaiah, University of Agricultural Sciences, Bangalore. Rebuild 2026.",
+    "category": "Education",
+    "shortDescription": "Karyotypes, DNA content and meiosis of 2,240 plant species",
+    "longDescription": "Version 1: the original Plant Chromosome Database 2.0 rebuilt screen for screen: 5,965 karyotype records of 2,240 plant species with chromosome number, ploidy, chromosome lengths, DNA content, meiosis, pictures and references.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}
