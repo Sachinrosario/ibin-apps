@@ -10,7 +10,7 @@ The original **Plant Chromosome Database 2.0** (Department of Biotechnology, Gov
 
 ### Corrected
 - The pictures of 65 karyotypes did not open in the original because the folder name was spelt differently in the database. They open now.
-- A search by chromosome length compared the lengths as text, so 9 to 12 found nothing. It compares numbers now.
+- A search by chromosome length compared the lengths as text, not as numbers, so a range such as 9 to 12 gave wrong results. It compares numbers now.
 - A search that combined AU with another value failed. It works now.
 - Clear also empties the Multivalent box.
 
