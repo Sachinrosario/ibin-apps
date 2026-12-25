@@ -1,0 +1,1352 @@
+{
+"Aeshna mixta": {
+"dna": "Aeshna mixta",
+"syn": [
+[
+"Aeschna alpina",
+"Selys, 1848",
+"heterotypic"
+],
+[
+"Aeschna lucia",
+"Needham, 1930",
+"heterotypic"
+],
+[
+"Aeshna anglicana",
+"Stephens, 1829",
+"heterotypic"
+],
+[
+"Aeshna habermayeri",
+"Glötz, 1923",
+"heterotypic"
+],
+[
+"Libellula coluberculus",
+"Harris, 1780",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Migrant Hawker",
+"TAXREF"
+],
+[
+"English",
+"Migrant Hawker Dragonfly",
+"Catalogue of Life"
+],
+[
+"English",
+"Scarce Aeshna",
+"Catalogue of Life"
+],
+[
+"English",
+"Scarce Hawker",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 97,
+"COI": 52,
+"16S": 31,
+"EF1a": 4,
+"wingless": 0
+},
+"ncbi_name": "Aeshna mixta",
+"bold": 81,
+"checked": "2026-12-25"
+},
+"Antilochus coquebertii": {
+"dna": "Antilochus coquebertii",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 11,
+"COI": 7,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Antilochus coquebertii",
+"bold": 14,
+"checked": "2026-12-25"
+},
+"Apis mellifera": {
+"dna": "Apis mellifera",
+"syn": [
+[
+"Apis adansonii",
+"Latreille, 1804",
+"heterotypic"
+],
+[
+"Apis aenigmaticus",
+"Rayment, 1925",
+"heterotypic"
+],
+[
+"Apis australis",
+"Kiesenwetter, 1860",
+"heterotypic"
+],
+[
+"Apis caffra",
+"Lepeletier, 1836",
+"heterotypic"
+],
+[
+"Apis cerifera",
+"Gerstäcker, 1862",
+"heterotypic"
+],
+[
+"Apis cerifera",
+"Scopoli, 1770",
+"heterotypic"
+],
+[
+"Apis daurica",
+"Fischer von Waldheim, 1843",
+"heterotypic"
+],
+[
+"Apis gregaria",
+"Geoffroy, 1762",
+"heterotypic"
+],
+[
+"Apis intermissa",
+"Maa, 1953",
+"heterotypic"
+],
+[
+"Apis mellica cypria",
+"Pollmann, 1879",
+"heterotypic"
+],
+[
+"Apis mellica remipes",
+"Gerstäcker, 1862",
+"heterotypic"
+],
+[
+"Apis mellida caucasia",
+"Pollmann, 1889",
+"heterotypic"
+],
+[
+"Apis mellifera acervorum",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis mellifera adami",
+"Ruttner, 1975",
+"heterotypic"
+],
+[
+"Apis mellifera adansoni",
+"Latreille, 1804",
+"heterotypic"
+],
+[
+"Apis mellifera anatoliaca",
+"Maa, 1953",
+"heterotypic"
+],
+[
+"Apis mellifera armeniaca",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis mellifera artemisia",
+"Engel, 1999",
+"heterotypic"
+],
+[
+"Apis mellifera capensis",
+"Eschscholtz, 1822",
+"heterotypic"
+],
+[
+"Apis mellifera carnica",
+"Pollmann, 1879",
+"heterotypic"
+],
+[
+"Apis mellifera carniolica",
+"Koschevnikov, 1900",
+"heterotypic"
+],
+[
+"Apis mellifera carpatica",
+"Barac, 1977",
+"heterotypic"
+],
+[
+"Apis mellifera caucasica",
+"Gorbachev, 1916",
+"heterotypic"
+],
+[
+"Apis mellifera cecropia",
+"Kiesenwetter, 1860",
+"heterotypic"
+],
+[
+"Apis mellifera cypria",
+"Pollmann, 1879",
+"heterotypic"
+],
+[
+"Apis mellifera iberica",
+"Ruttner, 1988",
+"heterotypic"
+],
+[
+"Apis mellifera iberiensis",
+"Engel, 1999",
+"heterotypic"
+],
+[
+"Apis mellifera intermissa",
+"Maa, 1953",
+"heterotypic"
+],
+[
+"Apis mellifera jemenitica",
+"Ruttner, 1976",
+"heterotypic"
+],
+[
+"Apis mellifera lamarckii",
+"Cockerell, 1906",
+"heterotypic"
+],
+[
+"Apis mellifera ligustica",
+"Spinola, 1806",
+"heterotypic"
+],
+[
+"Apis mellifera litorea",
+"F. G. Smith, 1961",
+"heterotypic"
+],
+[
+"Apis mellifera macedonica",
+"Ruttner, 1988",
+"heterotypic"
+],
+[
+"Apis mellifera major",
+"Ruttner, 1976",
+"heterotypic"
+],
+[
+"Apis mellifera meda",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis mellifera monticola",
+"F. G. Smith, 1961",
+"heterotypic"
+],
+[
+"Apis mellifera nubica",
+"Ruttner, 1976",
+"heterotypic"
+],
+[
+"Apis mellifera remipes",
+"Gerstäcker, 1862",
+"heterotypic"
+],
+[
+"Apis mellifera ruttneri",
+"Sheppard, Arias, Grech & Meixner, 1998",
+"heterotypic"
+],
+[
+"Apis mellifera sahariensis",
+"Baldensperger, 1932",
+"heterotypic"
+],
+[
+"Apis mellifera scutellata",
+"Lepeletier, 1836",
+"heterotypic"
+],
+[
+"Apis mellifera siciliana",
+"Grassi, 1881",
+"heterotypic"
+],
+[
+"Apis mellifera sicula",
+"Montagano, 1911",
+"heterotypic"
+],
+[
+"Apis mellifera simensis",
+"Meixner, Leta, Koeniger & Fuchs, 2011",
+"heterotypic"
+],
+[
+"Apis mellifera sossimai",
+"Engel, 1999",
+"heterotypic"
+],
+[
+"Apis mellifera syriaca",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis mellifera taurica",
+"Alpatov, 1935",
+"heterotypic"
+],
+[
+"Apis mellifera unicolor",
+"Latreille, 1804",
+"heterotypic"
+],
+[
+"Apis mellifica",
+"Linnaeus, 1761",
+"heterotypic"
+],
+[
+"Apis mellifica adami",
+"Ruttner, 1975",
+"heterotypic"
+],
+[
+"Apis mellifica banatica",
+"Grozdanic, 1926",
+"heterotypic"
+],
+[
+"Apis mellifica carnica",
+"Pollmann, 1879",
+"heterotypic"
+],
+[
+"Apis mellifica cecropia",
+"Kiesenwetter, 1860",
+"heterotypic"
+],
+[
+"Apis mellifica germanica",
+"Pollmann, 1879",
+"heterotypic"
+],
+[
+"Apis mellifica hymettea",
+"Pollmann, 1879",
+"heterotypic"
+],
+[
+"Apis mellifica nigrita",
+"Lucas, 1882",
+"heterotypic"
+],
+[
+"Apis mellifica rodopica",
+"Petrov, 1991",
+"heterotypic"
+],
+[
+"Apis mellifica sahariensis",
+"Baldensperger, 1932",
+"heterotypic"
+],
+[
+"Apis nigritarum",
+"Lepeletier, 1836",
+"heterotypic"
+],
+[
+"Apis remipes armeniaca",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis remipes transcaucasica",
+"Skorikov, 1929",
+"heterotypic"
+],
+[
+"Apis siciliana",
+"Dalla Torre, 1896",
+"heterotypic"
+],
+[
+"Apis fasciata",
+"Latreille, 1804",
+"heterotypic"
+],
+[
+"Apis sicula",
+"Montgano, 1911",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Africanized honey bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Domestic Honey Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Drone-bee",
+"Catalogue of Life"
+],
+[
+"English",
+"European Honey Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Honey Bee",
+"Bees of the United States"
+],
+[
+"English",
+"Honeybee",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Killer Bee",
+"Catalogue of Life"
+],
+[
+"English",
+"Western Honey Bee",
+"Bees of the United States"
+],
+[
+"Sinhala",
+"යුරෝපීය මී මැස්සා",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"தேனீ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 398839,
+"COI": 4855,
+"16S": 562,
+"EF1a": 23,
+"wingless": 3
+},
+"ncbi_name": "Apis mellifera",
+"bold": 4548,
+"checked": "2026-12-25"
+},
+"Brachythemis contaminata": {
+"dna": "Brachythemis contaminata",
+"syn": [
+[
+"Libellula contaminata",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Libellula truncatula",
+"Rambur, 1842",
+"heterotypic"
+],
+[
+"Nannophya katrainensis",
+"Singh, 1955",
+"heterotypic"
+],
+[
+"Sympetrum aureolum",
+"Navás, 1932",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Amberwing",
+"Catalogue of Life"
+],
+[
+"English",
+"Ditch Jewel",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"ചങ്ങാതിത്തുമ്പി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 55,
+"COI": 34,
+"16S": 19,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Brachythemis contaminata",
+"bold": 36,
+"checked": "2026-12-25"
+},
+"Choroedocus robustus": {
+"dna": "Choroedocus robustus",
+"syn": [
+[
+"Acridium robustum",
+"Serville, 1838",
+"homotypic"
+],
+[
+"Heteracris ducalis",
+"Walker, 1870",
+"heterotypic"
+],
+[
+"Heteracris robusta",
+"(Serville, 1838)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 6,
+"COI": 5,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Choroedocus robustus",
+"bold": 21,
+"checked": "2026-12-25"
+},
+"Cyclopelta siccifolia": {
+"dna": "Cyclopelta siccifolia",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 8,
+"COI": 8,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Cyclopelta siccifolia",
+"bold": 4,
+"checked": "2026-12-25"
+},
+"Dorylus orientalis": {
+"dna": "Dorylus orientalis",
+"syn": [
+[
+"Alaopone oberthueri",
+"Emery, 1881",
+"heterotypic"
+],
+[
+"Dorylus curtisii",
+"(Shuckard, 1840)",
+"heterotypic"
+],
+[
+"Dorylus fuscus",
+"Emery, 1889",
+"heterotypic"
+],
+[
+"Dorylus longicornis",
+"Shuckard, 1840",
+"heterotypic"
+],
+[
+"Dorylus oberthueri",
+"(Emery, 1881)",
+"heterotypic"
+],
+[
+"Dorylus orientalis longicornis",
+"Shuckard, 1840",
+"heterotypic"
+],
+[
+"Labidus curtisii",
+"Shuckard, 1840",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 15,
+"COI": 9,
+"16S": 0,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Dorylus orientalis",
+"bold": 12,
+"checked": "2026-12-25"
+},
+"Eopycna repanda": {
+"dna": "Eopycna repanda",
+"syn": [
+[
+"Cicada repanda",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Cicada rependa",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Fidicina repanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Oxypleura repanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Platypleura congrex",
+"Butler, 1874",
+"heterotypic"
+],
+[
+"Platypleura interna",
+"Walker, 1852",
+"heterotypic"
+],
+[
+"Platypleura nepanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Platypleura phalaenoides",
+"Walker, 1850",
+"heterotypic"
+],
+[
+"Platypleura repanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Pycna repanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Pycna repanda repanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Tettigonia repanda",
+"(Linnaeus, 1758)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 103,
+"COI": 27,
+"16S": 1,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Eopycna repanda",
+"bold": 16,
+"checked": "2026-12-25"
+},
+"Eurostus grossipes": {
+"dna": "Eurostus grossipes",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Eurostus grossipes",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Halyomorpha picus": {
+"dna": "Halyomorpha picus",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 33,
+"COI": 28,
+"16S": 3,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Halyomorpha picus",
+"bold": 26,
+"checked": "2026-12-25"
+},
+"Hydrophilus bilineatus": {
+"dna": "Hydrophilus bilineatus",
+"syn": [
+[
+"Hydrophilus caschmirensis",
+"Kollar & L. Redtenbacher, 1844",
+"homotypic"
+],
+[
+"Hydrophilus japonicus",
+"Sharp, 1873",
+"heterotypic"
+],
+[
+"Stethoxus (Stethoxus) birmanicus",
+"Régimbart, 1902",
+"heterotypic"
+],
+[
+"Stethoxus (Stethoxus) cashmirensis",
+"Bedel, 1891",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 9,
+"COI": 6,
+"16S": 4,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Hydrophilus bilineatus",
+"bold": 6,
+"checked": "2026-12-25"
+},
+"Lethocerus indicus": {
+"dna": "Lethocerus indicus",
+"syn": [],
+"cm": [
+[
+"English",
+"Asian Giant Water Bug",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 297,
+"COI": 231,
+"16S": 37,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Lethocerus indicus",
+"bold": 233,
+"checked": "2026-12-25"
+},
+"Mecopoda elongata": {
+"dna": "Mecopoda elongata",
+"syn": [
+[
+"Gryllus (Tettigonia) elongatus",
+"Linnaeus, 1758",
+"homotypic"
+],
+[
+"Gryllus ferruginea",
+"Stoll, 1813",
+"heterotypic"
+],
+[
+"Gryllus rufa",
+"Stoll, 1813",
+"heterotypic"
+],
+[
+"Locusta elongata",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Locusta scalaris",
+"Thunberg, 1815",
+"heterotypic"
+],
+[
+"Mecopoda (Mecopoda) elongata",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Mecopoda elongata elongata",
+"(Linnaeus, 1758)",
+"heterotypic"
+],
+[
+"Mecopoda elongata f. burmeisteri",
+"Karny, 1924",
+"heterotypic"
+],
+[
+"Mecopoda servillei",
+"Karny, 1924",
+"heterotypic"
+],
+[
+"Mecopoda virens",
+"Brullé, 1835",
+"heterotypic"
+],
+[
+"Conocephalus elongatus",
+"(Linnaeus, 1758)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 57,
+"COI": 38,
+"16S": 2,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Mecopoda elongata",
+"bold": 37,
+"checked": "2026-12-25"
+},
+"Meloimorpha cincticornis": {
+"dna": "Meloimorpha cincticornis",
+"syn": [
+[
+"Homoeogryllus cincticornis",
+"(Walker, 1870)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Meloimorpha cincticornis",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Neurothemis fluctuans": {
+"dna": "Neurothemis fluctuans",
+"syn": [
+[
+"Libellula fluctuans",
+"Fabricius, 1793",
+"homotypic"
+],
+[
+"Neurothemis ceylanica",
+"Brauer, 1867",
+"heterotypic"
+],
+[
+"Neurothemis nicobarica",
+"Brauer, 1867",
+"heterotypic"
+],
+[
+"Polynevra palliata",
+"Rambur, 1842",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Common Parasol",
+"Catalogue of Life"
+],
+[
+"English",
+"Red Grasshawk",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 91,
+"COI": 64,
+"16S": 23,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Neurothemis fluctuans",
+"bold": 65,
+"checked": "2026-12-25"
+},
+"Odontolabis cuvera": {
+"dna": "Odontolabis cuvera",
+"syn": [],
+"cm": [
+[
+"English",
+"Golden Stag Beetle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 257,
+"COI": 56,
+"16S": 42,
+"EF1a": 0,
+"wingless": 51
+},
+"ncbi_name": "Odontolabis cuvera",
+"bold": 56,
+"checked": "2026-12-25"
+},
+"Orthetrum neglectum": {
+"dna": "Orthetrum neglectum",
+"syn": [
+[
+"Libellula neglectum",
+"Rambur, 1842",
+"homotypic"
+],
+[
+"Libellula petalura",
+"Brauer, 1865",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Crimson-tailed Marsh Hawk",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"പവിഴവാലൻ വ്യാളി",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 87,
+"COI": 28,
+"16S": 21,
+"EF1a": 1,
+"wingless": 0
+},
+"ncbi_name": "Orthetrum pruinosum",
+"bold": 67,
+"checked": "2026-12-25"
+},
+"Pantala flavescens": {
+"dna": "Pantala flavescens",
+"syn": [
+[
+"Libellula flavescens",
+"Fabricius, 1798",
+"homotypic"
+],
+[
+"Libellula analis",
+"Burmeister, 1839",
+"heterotypic"
+],
+[
+"Libellula sparshallii",
+"Curtis, 1829",
+"heterotypic"
+],
+[
+"Libellula terminalis",
+"Burmeister, 1839",
+"heterotypic"
+],
+[
+"Libellula viridula",
+"Palisot de Beauvois, 1807",
+"heterotypic"
+],
+[
+"Orthetrum mathewi",
+"Singh & Baijal, 1955",
+"heterotypic"
+],
+[
+"Sympetrum tandicola",
+"Singh, 1955",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Globe Skimmer",
+"TAXREF"
+],
+[
+"English",
+"Globe Wanderer",
+"Catalogue of Life"
+],
+[
+"English",
+"Orange Glider Dragonfly",
+"Martha's Vineyard species checklist"
+],
+[
+"English",
+"Pantala",
+"Catalogue of Life"
+],
+[
+"English",
+"Wandering Glider",
+"Martha's Vineyard species checklist"
+],
+[
+"Malayalam",
+"തുലാത്തുമ്പി",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"தேசாந்திரித் தட்டான்",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 925,
+"COI": 699,
+"16S": 26,
+"EF1a": 3,
+"wingless": 0
+},
+"ncbi_name": "Pantala flavescens",
+"bold": 710,
+"checked": "2026-12-25"
+},
+"Polistes olivaceus": {
+"dna": "Polistes olivaceus",
+"syn": [
+[
+"Polistes flavipennis",
+"de Saussure, 1854",
+"heterotypic"
+],
+[
+"Vespa hebraeus",
+"Fabricius, 1787",
+"heterotypic"
+],
+[
+"Vespa macaensis",
+"Fabricius, 1793",
+"heterotypic"
+],
+[
+"Vespa undatus",
+"Olivier, 1791",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Macao Paper Wasp",
+"Catalogue of Life"
+],
+[
+"English",
+"Paper wasp",
+"Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+],
+[
+"English",
+"Yellow Oriental Paper Wasp",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 58,
+"COI": 56,
+"16S": 1,
+"EF1a": 0,
+"wingless": 1
+},
+"ncbi_name": "Polistes olivaceus",
+"bold": 165,
+"checked": "2026-12-25"
+},
+"Pseudonemophas versteegii": {
+"dna": "Pseudonemophas versteegii",
+"syn": [
+[
+"Monohammus versteegii",
+"Ritsema, 1881",
+"homotypic"
+],
+[
+"Anoplophora (Anoplophora) glabronotatus",
+"",
+"heterotypic"
+],
+[
+"Anoplophora (Anoplophora) versteegi",
+"(Ritsema, 1881)",
+"heterotypic"
+],
+[
+"Anoplophora versteegi",
+"(Ritsema, 1881)",
+"heterotypic"
+],
+[
+"Monochamus albescens var. subuniformis",
+"Pic, 1934",
+"heterotypic"
+],
+[
+"Monochamus glabronotaus",
+"Pic, 1934",
+"heterotypic"
+],
+[
+"Monochamus versteegi",
+"(Ritsema, 1881)",
+"heterotypic"
+],
+[
+"Monochamus verstegi",
+"",
+"heterotypic"
+],
+[
+"Monohammus albescens",
+"Pic, 1920",
+"heterotypic"
+],
+[
+"Pseudonemophas versteegi",
+"(Ritsema, 1881)",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 8,
+"COI": 3,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Pseudonemophas versteegii",
+"bold": 3,
+"checked": "2026-12-25"
+},
+"Rhynchophorus ferrugineus": {
+"dna": "Rhynchophorus ferrugineus",
+"syn": [
+[
+"Calandra schah",
+"Olivier, A.G., 1807",
+"heterotypic"
+],
+[
+"Cordyle ferrugineus",
+"Thunberg, C.P., 1815",
+"heterotypic"
+],
+[
+"Cordyle sexmaculatus",
+"Thunberg, C.P., 1797",
+"heterotypic"
+],
+[
+"Calandra ferruginea",
+"(Olivier, A.G., 1791)",
+"heterotypic"
+],
+[
+"Calandra schach",
+"Fabricius, J.C., 1802",
+"heterotypic"
+],
+[
+"Cordyle ferruginea",
+"(Olivier, A.G., 1791)",
+"heterotypic"
+],
+[
+"Cordyle schach",
+"(Fabricius, J.C., 1802)",
+"heterotypic"
+],
+[
+"Cordyle sexmaculata",
+"Thunberg, C.P., 1797",
+"heterotypic"
+],
+[
+"Curculio ferrugineus",
+"Olivier, A.G., 1791",
+"heterotypic"
+],
+[
+"Curculio hemipterus",
+"Sulzer, J.H., 1776",
+"misapplied"
+]
+],
+"cm": [
+[
+"English",
+"Asian palm weevil",
+"Catalogue of Life"
+],
+[
+"English",
+"Red palm weevil",
+"Catalogue of Life"
+],
+[
+"English",
+"Red palm weevil, Asian palm weevil, Sago palm weevil",
+"TAXREF"
+],
+[
+"English",
+"Sago palm weevil",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 66623,
+"COI": 1149,
+"16S": 332,
+"EF1a": 11,
+"wingless": 5
+},
+"ncbi_name": "Rhynchophorus ferrugineus",
+"bold": 1030,
+"checked": "2026-12-25"
+},
+"Schizodactylus monstrosus": {
+"dna": "Schizodactylus monstrosus",
+"syn": [
+[
+"Acheta (Schizodactyla) monstrosus",
+"(Drury, 1773)",
+"heterotypic"
+],
+[
+"Acheta monstrosus",
+"(Drury, 1773)",
+"heterotypic"
+],
+[
+"Gryllus (Acheta) monstrosus",
+"Drury, 1773",
+"heterotypic"
+],
+[
+"Gryllus monstrosus",
+"Drury, 1773",
+"heterotypic"
+]
+],
+"cm": [],
+"ncbi": {
+"all": 1,
+"COI": 0,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Schizodactylus monstrosus",
+"bold": 0,
+"checked": "2026-12-25"
+},
+"Tessaratoma javanica": {
+"dna": "Tessaratoma javanica",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 23,
+"COI": 23,
+"16S": 0,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Tessaratoma javanica",
+"bold": 23,
+"checked": "2026-12-25"
+},
+"Xylotrupes gideon": {
+"dna": "Xylotrupes gideon",
+"syn": [
+[
+"Scarabaeus gideon",
+"Linnaeus, 1767",
+"homotypic"
+]
+],
+"cm": [
+[
+"English",
+"Brown Rhinoceros Beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Elephant Beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Fighting Beetle",
+"Catalogue of Life"
+],
+[
+"English",
+"Siamese Rhinoceros Beetle",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 102,
+"COI": 32,
+"16S": 24,
+"EF1a": 0,
+"wingless": 0
+},
+"ncbi_name": "Xylotrupes gideon",
+"bold": 30,
+"checked": "2026-12-25"
+}
+}
