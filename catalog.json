@@ -3382,7 +3382,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-27",
-          "published": false,
+          "published": true,
           "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (5 of 18 changed), current families, IUCN status, synonyms, common names and DNA barcodes of the figs. Characters and matching stay as in the original.",
           "facts": [
             "Catalogue of Life names",
@@ -3399,35 +3399,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "FicusKeys2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "2.1 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "FicusKeys2.exe",
-              "size": "",
+              "size": "5.7 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "FicusKeys2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "3.3 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "FicusKeys2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "1.7 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "FicusKeys2_2.0.0_offline.zip",
-              "size": "",
+              "size": "0.0 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
@@ -3446,7 +3446,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-27",
-          "published": false,
+          "published": true,
           "summary": "The original one-window key rebuilt. Click a character (habitat, habit, latex, aerial roots, leaf tip, texture, base, arrangement, shape, margin, fruit, its colour, arrangement and shape), pick its state, and the key lists the Ficus species that have all the states chosen.",
           "facts": [
             "18 Ficus species",
@@ -3460,35 +3460,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "FicusKeys_1.0.0_Setup.exe",
-              "size": "",
+              "size": "2.0 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "FicusKeys.exe",
-              "size": "",
+              "size": "5.7 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "FicusKeys_1.0.0_universal.dmg",
-              "size": "",
+              "size": "3.3 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "FicusKeys_1.0.0_amd64.deb",
-              "size": "",
+              "size": "1.7 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "FicusKeys_1.0.0_offline.zip",
-              "size": "",
+              "size": "0.0 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
