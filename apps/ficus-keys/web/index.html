@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficus Keys</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+<style>
+#win{font:13px/16px Arial,Helvetica,sans-serif}
+.frm{position:absolute;border:1px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px 0 #fff,1px 1px 0 #808080}
+.opt1{position:absolute;display:flex;align-items:center;gap:5px;white-space:nowrap;cursor:default}
+.opt1 svg{flex:none}
+#cb .v{font:13px/17px Arial,Helvetica,sans-serif}
+#drop{font:12px/14px Arial,Helvetica,sans-serif}
+#l1 .row,#l2 .row{font:13px/16px Arial,Helvetica,sans-serif}
+#l2 .row{font-weight:bold}
+@media (pointer:coarse){#drop .opt{height:26px;line-height:26px}#l1 .row,#l2 .row{line-height:20px}}
+</style>
+</head>
+<body>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script src="mini.js"></script>
+<script>
+const VERSION = '1.0.0';
+// Ficus Identification ("Identification Keys"), the one-window Visual Basic 6 program and its database ficus.mdb, rebuilt.
+// Every step below follows the original program: the 14 option buttons, the combo box, the two lists and Clear.
+const COLS = FK.cols.slice(1), APP = 'Ficus Identification';
+// the states the original lists for a character while nothing has been chosen yet (written into the program, in its order)
+const HARD = {'Habitat': ['Hemiphytes', 'Rocky', 'Soil - Ground'], 'Habit': ['Tree', 'Shrubs'], 'Latex': ['Absent', 'Present'], 'Aerial Roots': ['Absent', 'Present'],
+  'Leaf Tip': ['Acuminate', 'Acute', 'Caudate', 'Obtuse'], 'Fruit': ['Sessile', 'Stalked'], 'Leaf Texture': ['Leathery', 'Rough', 'Smooth'], 'Leaf Base': ['Acute', 'Cordat', 'Obtuse', 'Oblique', 'Rounded'],
+  'Fruit Colour': ['Green', 'Grey', 'Orange', 'Purple', 'Red', 'White', 'Yellow'], 'Leaf Arrangement': ['Alternate', 'Crowded', 'Opposite'], 'Leaf Shape': ['Elliptic', 'Oblong', 'Ovate', 'Rhomboid'],
+  'Leaf Margin': ['Dentate', 'Entire', 'Lobed', 'Serrate', 'Undulate'], 'Fruit Arrangement': ['Axillary', 'Branch end', 'Old stem', 'Pairs', 'Solitary'], 'Fruit Shape': ['Globose', 'Oblong', 'Obovoid', 'Pyriform']};
+const W = mini('Identification Keys', 749, 500, 1.36, 'Ficus Keys', VERSION);
+const low = s => s.toLowerCase(), byText = (a, b) => low(a) < low(b) ? -1 : low(a) > low(b) ? 1 : 0;
+// table temp of the database: the state chosen for each character (' ' = none); clause: the search condition the program keeps
+let temp = Object.fromEntries(FK.temp.map(c => [c, ' '])), clause = [], sel = 0;
+const match = r => clause.every(([c, v]) => low(r[FK.cols.indexOf(c)]) === low(v));
+el('div', box(8, 8, 369, 481), W, 'frm');
+const O = COLS.map((c, i) => { const e = el('div', box(16, 24 + 32 * i, i ? 161 : 113, 25), W, 'opt1'); e.id = 'o' + i;
+  e.innerHTML = `<svg width="13" height="13"><circle cx="6.5" cy="6.5" r="5.5" fill="#fff" stroke="#606060"/><circle class="d" cx="6.5" cy="6.5" r="2.3"/></svg><span>${esc(c)}</span>`;
+  e.addEventListener('click', () => { closeDrop(); choose(i); }); return e; });
+const CI = [], C = combo(W, 168, 184, 193, 'cb', CI, false, v => pick(v));
+const L1 = el('div', box(384, 24, 185, 452), W, 'sunk lst'), L2 = el('div', box(576, 80, 169, 292), W, 'sunk lst'); L1.id = 'l1'; L2.id = 'l2';
+const fill = (l, a) => { l.innerHTML = a.map(t => `<div class="row">${esc(t)}</div>`).join(''); l.scrollTop = 0; };
+for (const l of [L1, L2]) l.addEventListener('click', e => { const r = e.target.closest('.row'); if (r) { l.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); r.classList.add('sel'); } });
+const dots = () => O.forEach((o, i) => { o.querySelector('.d').style.display = i === sel ? '' : 'none'; }); dots();
+// OptionN_Click: the combo box gets the states of that character (only when the button was not already on, as in Visual Basic)
+function choose(i) { if (sel === i) return; sel = i; dots(); const c = COLS[i];
+  const items = clause.length ? [...new Set(FK.rows.filter(match).map(r => r[i + 1]))].sort(byText) : HARD[c]; setList(items); }
+function setList(items) { C.set(''); CI.length = 0; CI.push(...items); }
+// Combo1_Click: the state is stored for the chosen character, the chosen states are listed and the species that have all of them
+function pick(v) { if (!v) return; temp[COLS[sel]] = v; const l1 = [];
+  for (const c of FK.temp) if (temp[c].trim() !== '') { l1.push(c + ': ' + temp[c]); clause.push([c, temp[c]]); }
+  fill(L1, l1); const sp = FK.rows.filter(match).map(r => r[0]).sort(byText); fill(L2, sp); if (!sp.length) msg("This Combination doesn't exists", APP); }
+// Command1_Click (Clear)
+B(W, 624, 392, 73, 33, 'Clear', () => { fill(L1, []); fill(L2, []); C.set(''); choose(0); temp = Object.fromEntries(FK.temp.map(c => [c, ' '])); clause = []; }, 'clear', 'font:bold 13px/15px Arial,Helvetica,sans-serif');
+const READY = true;
+</script>
+</body></html>

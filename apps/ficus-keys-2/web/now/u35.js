@@ -1,0 +1,1 @@
+(window.NOWX=window.NOWX||{})[35]={"Ficus talbotii":{"s":[["Ficus pierrei","Gentil","heterotypic"],["Ficus pierrei","Gagnep.","heterotypic"]],"c":[["Malayalam","വെള്ളയാൽ"]],"n":{"all":5,"rbcL":0,"matK":0,"ITS":1,"trnH-psbA":1},"nn":"Ficus talbotii","b":1,"d":"2026-12-26"}};

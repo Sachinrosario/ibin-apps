@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Ficus Keys – Version 1 – Original (1.0.0)",
+  "fileBase": "FicusKeys",
+  "test": "tests/ficus-keys.test.js"
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "owner": "Sachinrosario",
   "releasesRepo": "ibin-apps",
   "apps": [
@@ -3363,6 +3363,140 @@
               "version": "1.0.0",
               "date": "2026-12-25",
               "text": "First release, rebuilt from the original program, its three databases and reference PDFs; references open again, and empty lists and dead buttons fixed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ficus Keys",
+      "icon": "apps/ficus-keys.png",
+      "origin": "Ficus Identification (\"Identification Keys\"): a key to 18 Ficus (fig) species of South India by 14 characters of habit, latex, leaves and fruits.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Plants",
+      "editions": [
+        {
+          "id": "ficus-keys-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-27",
+          "published": false,
+          "summary": "Version 1 with the names brought up to date: current Catalogue of Life names in brackets (5 of 18 changed), current families, IUCN status, synonyms, common names and DNA barcodes of the figs. Characters and matching stay as in the original.",
+          "facts": [
+            "Catalogue of Life names",
+            "IUCN status now",
+            "Synonyms now",
+            "Common names now",
+            "DNA barcodes",
+            "Same screen as the original"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/ficus-keys-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "FicusKeys2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "FicusKeys2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "FicusKeys2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "FicusKeys2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "FicusKeys2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-27",
+              "text": "Current names in brackets and the Names today card on the Version 1 screen."
+            }
+          ]
+        },
+        {
+          "id": "ficus-keys",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-27",
+          "published": false,
+          "summary": "The original one-window key rebuilt. Click a character (habitat, habit, latex, aerial roots, leaf tip, texture, base, arrangement, shape, margin, fruit, its colour, arrangement and shape), pick its state, and the key lists the Ficus species that have all the states chosen.",
+          "facts": [
+            "18 Ficus species",
+            "14 characters",
+            "Same screen as the original"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/ficus-keys/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "FicusKeys_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "FicusKeys.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "FicusKeys_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "FicusKeys_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "FicusKeys_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-27",
+              "text": "First release: the original program rebuilt from its database."
             }
           ]
         }
