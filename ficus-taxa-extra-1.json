@@ -1,0 +1,1244 @@
+{
+"Ficus arnottiana": {
+"dna": "Ficus arnottiana",
+"syn": [
+[
+"Urostigma arnottianum",
+"Miq.",
+"homotypic"
+],
+[
+"Covellia courtallensis",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus arnottiana var. courtallensis",
+"(Miq.) King",
+"heterotypic"
+],
+[
+"Ficus arnottiana var. courtallensis",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus courtallensis",
+"(Miq.) Baill.",
+"heterotypic"
+],
+[
+"Ficus populeaster",
+"Desf.",
+"heterotypic"
+],
+[
+"Urostigma courtallense",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus cordifolia",
+"Graham",
+"heterotypic"
+],
+[
+"Urostigma cordifolium",
+"Dalzell & A.Gibson",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian Rock Fig",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"paras peepal",
+"Catalogue of Life"
+],
+[
+"Malayalam",
+"കല്ലരയാൽ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"rbcL": 0,
+"matK": 0,
+"ITS": 1,
+"trnH-psbA": 2
+},
+"ncbi_name": "Ficus arnottiana",
+"bold": 1,
+"checked": "2026-12-26"
+},
+"Ficus benghalensis": {
+"dna": "Ficus benghalensis",
+"syn": [
+[
+"Perula benghalensis",
+"(L.) Raf.",
+"homotypic"
+],
+[
+"Ficus banyana",
+"Oken",
+"heterotypic"
+],
+[
+"Ficus chauvieri",
+"G.Nicholson",
+"heterotypic"
+],
+[
+"Ficus cotoneifolia",
+"Vahl",
+"heterotypic"
+],
+[
+"Ficus lasiophylla",
+"Link",
+"heterotypic"
+],
+[
+"Urostigma bengalense",
+"(L.) Gasp.",
+"heterotypic"
+],
+[
+"Urostigma bengalense var. cordifolium",
+"Regel",
+"heterotypic"
+],
+[
+"Ficus benghalensis var. krishnae",
+"(C.DC.) C.DC.",
+"heterotypic"
+],
+[
+"Ficus crassinervia",
+"Hort.Berol. ex Kunth & C.D.Bouché",
+"heterotypic"
+],
+[
+"Ficus indica",
+"L.",
+"heterotypic"
+],
+[
+"Ficus karet",
+"Baill.",
+"heterotypic"
+],
+[
+"Ficus lancifolia",
+"Moench",
+"heterotypic"
+],
+[
+"Ficus procera",
+"Salisb.",
+"heterotypic"
+],
+[
+"Ficus umbrosa",
+"Salisb.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Banyan",
+"Catalogue of Life"
+],
+[
+"English",
+"banyan fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"banyantree",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"Bengal banyan",
+"Catalogue of Life"
+],
+[
+"English",
+"Bengal fig",
+"Catalogue of Life"
+],
+[
+"English",
+"Bot",
+"Saidabad Water Treatment Plant Project, Phase III"
+],
+[
+"English",
+"East Indian figtree",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"horn fig",
+"Catalogue of Life"
+],
+[
+"English",
+"Indian Banyan",
+"TAXREF"
+],
+[
+"English",
+"Indian Fig Tree",
+"Catalogue of Life"
+],
+[
+"Assamese",
+"বট",
+"Catalogue of Life"
+],
+[
+"Gujarati",
+"વડ",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"Bargad",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"bot",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"बरगद",
+"Catalogue of Life"
+],
+[
+"Hindi",
+"वट",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"वड",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"Bar",
+"Catalogue of Life"
+],
+[
+"Nepali",
+"बर",
+"Catalogue of Life"
+],
+[
+"Punjabi",
+"ਬੋਹੜ",
+"Catalogue of Life"
+],
+[
+"Sanskrit",
+"वटवृक्षः",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"Maha Nuga",
+"Catalogue of Life"
+],
+[
+"Sinhala",
+"නුග",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"Alai",
+"Catalogue of Life"
+],
+[
+"Tamil",
+"ஆலமரம்",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"Peddimari",
+"Catalogue of Life"
+],
+[
+"Telugu",
+"మర్రి చెట్టు",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 161,
+"rbcL": 37,
+"matK": 26,
+"ITS": 42,
+"trnH-psbA": 15
+},
+"ncbi_name": "Ficus benghalensis",
+"bold": 28,
+"checked": "2026-12-26"
+},
+"Ficus drupacea": {
+"dna": "Ficus drupacea",
+"syn": [
+[
+"Urostigma drupaceum",
+"(Thunb.) Miq.",
+"homotypic"
+],
+[
+"Ficus aurantiicarpa",
+"Elmer",
+"heterotypic"
+],
+[
+"Ficus chrysochlamys",
+"K.Schum. & Lauterb.",
+"heterotypic"
+],
+[
+"Ficus chrysocoma",
+"Blume",
+"heterotypic"
+],
+[
+"Ficus drupacea var. auranticarpa",
+"(Elmer) Corner",
+"heterotypic"
+],
+[
+"Ficus drupacea var. glabrata",
+"Corner",
+"heterotypic"
+],
+[
+"Ficus drupacea var. mysorensis",
+"(Roth) M.R.Almeida",
+"heterotypic"
+],
+[
+"Ficus drupacea var. pedicellata",
+"Corner",
+"heterotypic"
+],
+[
+"Ficus drupacea var. pubescens",
+"(B.Heyne ex Roth) Corner",
+"heterotypic"
+],
+[
+"Ficus drupacea var. subrepanda",
+"(Wall. ex King) D.Basu",
+"heterotypic"
+],
+[
+"Ficus gonia",
+"Buch.-Ham.",
+"heterotypic"
+],
+[
+"Ficus mysorensis",
+"B.Heyne ex Roth",
+"heterotypic"
+],
+[
+"Ficus mysorensis f. parvifolia",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus mysorensis var. dasycarpa",
+"(Miq.) Barrett",
+"heterotypic"
+],
+[
+"Ficus mysorensis var. pubescens",
+"(Roth) King",
+"heterotypic"
+],
+[
+"Ficus mysorensis var. pubescens",
+"Roem. & Schult.",
+"heterotypic"
+],
+[
+"Ficus mysorensis var. subrepanda",
+"Wall. ex King",
+"heterotypic"
+],
+[
+"Ficus payapa",
+"Blanco",
+"heterotypic"
+],
+[
+"Ficus pilosa",
+"Reinw. ex Blume",
+"heterotypic"
+],
+[
+"Ficus pilosa var. chrysocoma",
+"(Blume) King",
+"heterotypic"
+],
+[
+"Ficus pubescens",
+"B.Heyne ex Roth",
+"heterotypic"
+],
+[
+"Ficus subrepanda",
+"(Wall. ex King) King",
+"heterotypic"
+],
+[
+"Ficus vidaliana",
+"Warb.",
+"heterotypic"
+],
+[
+"Urostigma bicorne",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma chrysotrix",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma dasycarpum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma mysorense",
+"(B.Heyne ex Roth) Miq.",
+"heterotypic"
+],
+[
+"Urostigma pilosum",
+"(Blume) Miq.",
+"heterotypic"
+],
+[
+"Urostigma subappendiculatum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma subcuspidatum",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus citrifolia",
+"Willd.",
+"heterotypic"
+],
+[
+"Ficus ellipsoidea",
+"F.Muell. ex Benth.",
+"heterotypic"
+],
+[
+"Ficus rupestris",
+"Buch.-Ham.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"brown-woolly fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"drupe fig",
+"Catalogue of Life"
+],
+[
+"English",
+"hairy fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"red fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+]
+],
+"ncbi": {
+"all": 28,
+"rbcL": 6,
+"matK": 5,
+"ITS": 8,
+"trnH-psbA": 5
+},
+"ncbi_name": "Ficus drupacea",
+"bold": 13,
+"checked": "2026-12-26"
+},
+"Ficus hispida": {
+"dna": "Ficus hispida",
+"syn": [
+[
+"Covellia hispida",
+"(L.fil.) Miq.",
+"homotypic"
+],
+[
+"Gonosuke hispida",
+"(L.fil.) Raf.",
+"homotypic"
+],
+[
+"Covellia assamica",
+"Miq.",
+"heterotypic"
+],
+[
+"Covellia daemonum",
+"(J.Koenig ex Vahl) Miq.",
+"heterotypic"
+],
+[
+"Covellia dasycarpa",
+"Miq.",
+"heterotypic"
+],
+[
+"Covellia oppositifolia",
+"(Roxb.) Gasp.",
+"heterotypic"
+],
+[
+"Covellia setulosa",
+"Miq.",
+"heterotypic"
+],
+[
+"Covellia wightiana",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus fecunda",
+"Blume",
+"heterotypic"
+],
+[
+"Ficus hispida f. borneensis",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus hispida f. obovifolia",
+"Hochr.",
+"heterotypic"
+],
+[
+"Ficus hispida var. incana",
+"Kuntze",
+"heterotypic"
+],
+[
+"Ficus hispida var. viridis",
+"Kuntze",
+"heterotypic"
+],
+[
+"Ficus hispidioides",
+"S.Moore",
+"heterotypic"
+],
+[
+"Ficus letaqui",
+"H.Lév. & Vaniot",
+"heterotypic"
+],
+[
+"Ficus oppositifolia",
+"Roxb.",
+"heterotypic"
+],
+[
+"Ficus oppositifolia",
+"Willd.",
+"heterotypic"
+],
+[
+"Ficus perinteregam",
+"Pennant",
+"heterotypic"
+],
+[
+"Ficus poilanei",
+"Gagnep.",
+"heterotypic"
+],
+[
+"Ficus prominens",
+"Wall. ex Miq.",
+"heterotypic"
+],
+[
+"Ficus sambucixylon",
+"H.Lév.",
+"heterotypic"
+],
+[
+"Ficus simphytifolia",
+"Lam.",
+"heterotypic"
+],
+[
+"Gonosuke demonum",
+"(Vahl) Raf.",
+"heterotypic"
+],
+[
+"Gonosuke scabra",
+"(Jacq.) Raf.",
+"heterotypic"
+],
+[
+"Sycomorphe roxburghii",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus daemonum",
+"J.Koenig ex Vahl",
+"heterotypic"
+],
+[
+"Ficus lima",
+"Royen ex Miq.",
+"heterotypic"
+],
+[
+"Ficus mollis",
+"Willd.",
+"heterotypic"
+],
+[
+"Ficus scabra",
+"Jacq.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"hairy fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"river fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"rough-leaf fig",
+"Catalogue of Life"
+],
+[
+"English",
+"soft fig",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 227,
+"rbcL": 26,
+"matK": 21,
+"ITS": 37,
+"trnH-psbA": 53
+},
+"ncbi_name": "Ficus hispida",
+"bold": 32,
+"checked": "2026-12-26"
+},
+"Ficus racemosa": {
+"dna": "Ficus racemosa",
+"syn": [
+[
+"Covellia glomerata",
+"(Roxb.) Miq.",
+"heterotypic"
+],
+[
+"Covellia mollis",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus acidula",
+"King",
+"heterotypic"
+],
+[
+"Ficus chittagonga",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus glomerata var. chittagonga",
+"(Miq.) King",
+"heterotypic"
+],
+[
+"Ficus glomerata var. miquelii",
+"King",
+"heterotypic"
+],
+[
+"Ficus glomerata var. mollis",
+"(Miq.) King",
+"heterotypic"
+],
+[
+"Ficus goolereea",
+"Roxb.",
+"heterotypic"
+],
+[
+"Ficus henrici",
+"King",
+"heterotypic"
+],
+[
+"Ficus racemosa var. miquelii",
+"(King) Corner",
+"heterotypic"
+],
+[
+"Ficus racemosa var. mollis",
+"(Miq.) Barrett",
+"heterotypic"
+],
+[
+"Ficus racemosa var. vesca",
+"(F.Muell. ex Miq.) Barrett",
+"heterotypic"
+],
+[
+"Ficus semicostata",
+"F.M.Bailey",
+"heterotypic"
+],
+[
+"Ficus trichocarpa f. glabrescens",
+"Engl.",
+"heterotypic"
+],
+[
+"Ficus vesca",
+"F.Muell. ex Miq.",
+"heterotypic"
+],
+[
+"Urostigma leucocarpum",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus glomerata",
+"Roxb.",
+"heterotypic"
+],
+[
+"Ficus leucocarpa",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus mollis",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus trichocarpa",
+"Decne.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"cluster fig",
+"Catalogue of Life"
+],
+[
+"English",
+"clustertree",
+"The Integrated Taxonomic Information System"
+],
+[
+"English",
+"country fig",
+"Catalogue of Life"
+],
+[
+"English",
+"redwood fig",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 136,
+"rbcL": 35,
+"matK": 27,
+"ITS": 21,
+"trnH-psbA": 16
+},
+"ncbi_name": "Ficus racemosa",
+"bold": 29,
+"checked": "2026-12-26"
+},
+"Ficus retusa": {
+"dna": "Ficus retusa",
+"syn": [
+[
+"Perula retusa",
+"(L.) Raf.",
+"homotypic"
+],
+[
+"Urostigma retusum",
+"(L.) Gasp.",
+"homotypic"
+],
+[
+"Urostigma truncatum",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus elliptica",
+"Hook. ex Miq.",
+"heterotypic"
+],
+[
+"Ficus truncata",
+"(Miq.) Miq.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Indian laurel",
+"World Register of Marine Species"
+]
+],
+"ncbi": {
+"all": 16,
+"rbcL": 5,
+"matK": 3,
+"ITS": 5,
+"trnH-psbA": 2
+},
+"ncbi_name": "Ficus retusa",
+"bold": 5,
+"checked": "2026-12-26"
+},
+"Ficus talbotii": {
+"dna": "Ficus talbotii",
+"syn": [
+[
+"Ficus pierrei",
+"Gentil",
+"heterotypic"
+],
+[
+"Ficus pierrei",
+"Gagnep.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"Malayalam",
+"വെള്ളയാൽ",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 5,
+"rbcL": 0,
+"matK": 0,
+"ITS": 1,
+"trnH-psbA": 1
+},
+"ncbi_name": "Ficus talbotii",
+"bold": 1,
+"checked": "2026-12-26"
+},
+"Ficus tomentosa": {
+"dna": "Ficus tomentosa",
+"syn": [],
+"cm": [],
+"ncbi": {
+"all": 0
+},
+"ncbi_name": "Ficus tomentosa",
+"bold": 0,
+"checked": "2026-12-26"
+},
+"Ficus virens": {
+"dna": "Ficus virens",
+"syn": [
+[
+"Artocarpus canaranus",
+"Miq.",
+"heterotypic"
+],
+[
+"Broussonetia integrifolia",
+"Buch.-Ham.",
+"heterotypic"
+],
+[
+"Ficus aegeirophylla",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus ampla",
+"Kunth & C.D.Bouché",
+"heterotypic"
+],
+[
+"Ficus carolinensis",
+"Warb.",
+"heterotypic"
+],
+[
+"Ficus cunninghamii",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus glabella",
+"Blume",
+"heterotypic"
+],
+[
+"Ficus glabella f. grandifolia",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus glabella var. nesophila",
+"(Miq.) K.Schum.",
+"heterotypic"
+],
+[
+"Ficus infectoria var. aegeirophylla",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus infectoria var. cunninghamii",
+"(Miq.) Domin",
+"heterotypic"
+],
+[
+"Ficus infectoria var. forbesii",
+"King",
+"heterotypic"
+],
+[
+"Ficus infectoria var. fraseri",
+"(Miq.) Domin",
+"heterotypic"
+],
+[
+"Ficus infectoria var. lambertiana",
+"(Miq.) King",
+"heterotypic"
+],
+[
+"Ficus infectoria var. psychotriifolium",
+"(Miq.) Domin",
+"heterotypic"
+],
+[
+"Ficus infectoria var. wightiana",
+"(Wall. ex Miq.) King",
+"heterotypic"
+],
+[
+"Ficus infrafoliacea",
+"Buch.-Ham. ex Sm.",
+"heterotypic"
+],
+[
+"Ficus lacor var. cunninghamii",
+"(Miq.) Barrett",
+"heterotypic"
+],
+[
+"Ficus lacor var. lambertiana",
+"(Miq.) M.F.Barrett",
+"heterotypic"
+],
+[
+"Ficus lambertiana",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus monticola",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus nesophila",
+"(Miq.) F.Muell.",
+"heterotypic"
+],
+[
+"Ficus nitentifolia",
+"S.Moore",
+"heterotypic"
+],
+[
+"Ficus pilhasi",
+"Sm.",
+"heterotypic"
+],
+[
+"Ficus prolixa var. carolinensis",
+"(Warb.) Fosberg",
+"heterotypic"
+],
+[
+"Ficus psychotriifolia",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus salix",
+"H.Lév. & Vaniot",
+"heterotypic"
+],
+[
+"Ficus saxophila var. sublanceolata",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus terminalioides",
+"Griff.",
+"heterotypic"
+],
+[
+"Ficus terminalis",
+"B.Heyne ex Roth",
+"heterotypic"
+],
+[
+"Ficus virens var. glabella",
+"(Blume) Corner",
+"heterotypic"
+],
+[
+"Ficus virens var. matthewii",
+"Chantaras.",
+"heterotypic"
+],
+[
+"Ficus virens var. sublanceolata",
+"(Miq.) Corner",
+"heterotypic"
+],
+[
+"Ficus virens var. wightiana",
+"(Miq.) Chithra",
+"heterotypic"
+],
+[
+"Ficus virens var. wightiana",
+"(Miq.) M.R.Almeida",
+"heterotypic"
+],
+[
+"Ficus wightiana",
+"(Miq.) Benth.",
+"heterotypic"
+],
+[
+"Urostigma aegeirophyllum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma apiculatum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma canaliculatum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma cunninghamii",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma fraseri",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma glabellum",
+"(Blume) Miq.",
+"heterotypic"
+],
+[
+"Urostigma lambertianum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma moritzianum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma nesophilum",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma perseifolium",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma psychotriifolium",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma timorense",
+"Miq.",
+"heterotypic"
+],
+[
+"Urostigma wightianum",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus apiculata",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Ficus infectoria",
+"Miq.",
+"heterotypic"
+],
+[
+"Ficus lacor",
+"Rehder",
+"heterotypic"
+],
+[
+"Ficus lucescens",
+"Alston",
+"heterotypic"
+],
+[
+"Ficus racemosa",
+"Willd.",
+"heterotypic"
+],
+[
+"Ficus scandens",
+"Buch.-Ham.",
+"heterotypic"
+],
+[
+"Ficus syringifolia",
+"C.Fraser ex C.Moore",
+"heterotypic"
+],
+[
+"Ficus timorensis",
+"(Miq.) Miq.",
+"heterotypic"
+],
+[
+"Urostigma infectorium",
+"(Roxb.) Miq.",
+"heterotypic"
+]
+],
+"cm": [
+[
+"English",
+"Albayi",
+"Catalogue of Life"
+],
+[
+"English",
+"mountain fig",
+"Germplasm Resources Information Network (GRIN) Taxonomy"
+],
+[
+"English",
+"spotted fig",
+"Catalogue of Life"
+],
+[
+"English",
+"White fig",
+"Catalogue of Life"
+],
+[
+"Marathi",
+"पायर",
+"Catalogue of Life"
+]
+],
+"ncbi": {
+"all": 144,
+"rbcL": 31,
+"matK": 23,
+"ITS": 24,
+"trnH-psbA": 15
+},
+"ncbi_name": "Ficus virens",
+"bold": 32,
+"checked": "2026-12-26"
+}
+}
