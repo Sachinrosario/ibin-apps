@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insert Folder Names</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+<style>
+.tnr{font:bold 19px/22px "Times New Roman",Times,serif}
+.lbl18{font:bold 24px/26px "Times New Roman",Times,serif;background:#fff;white-space:nowrap}
+.lbl13{font:13px/16px Arial,Helvetica,sans-serif}
+.big{font:bold 18px/20px Arial,Helvetica,sans-serif}
+#drive{position:absolute;display:flex;align-items:center;background:#fff;cursor:default}
+#drive .v{flex:1;padding:0 4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#drive i{width:16px;align-self:stretch;margin:2px;background:#d4d0c8 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="7" height="4"><path d="M0 0h7L3.5 4z"/></svg>') center no-repeat;border:1px solid;border-color:#fff #404040 #404040 #fff}
+#dir .row,#files .row{white-space:nowrap;cursor:default}
+#dir .row svg{vertical-align:-2px;margin-right:4px}
+#files .row{font:13px/16px Arial,Helvetica,sans-serif}
+.wait,.wait *{cursor:progress!important}
+@media (pointer:coarse){#dir .row{line-height:30px}}
+</style>
+</head>
+<body>
+<script src="classic.js"></script>
+<script src="mini.js"></script>
+<script>
+const VERSION = '1.0.0';
+// Insert ("Insert contents"), the one-window Visual Basic 6 tool of the IBIN team, rebuilt from its source code (Form1.frm).
+// Choose a folder; the tool writes the names of its subfolders, or the files in each subfolder, to the text file folderlist.txt.
+// A web page cannot see the drives of the computer, so the drive box opens the computer's own folder picker, and folderlist.txt is
+// saved to Downloads; paths start at the chosen folder.
+const W = mini('Insert contents', 626, 460, 1.5, 'Insert Folder Names', VERSION);
+const SKIP = new Set(['thumbs.db', 'desktop.ini']), low = s => s.toLowerCase(), byName = (a, b) => low(a.name) < low(b.name) ? -1 : low(a.name) > low(b.name) ? 1 : 0;
+// a folder: {name, parent, handle | kids/files from a folder upload}
+async function listOf(n) { if (n.kids) return n; const d = [], f = [];
+  for await (const h of n.handle.values()) (h.kind === 'directory' ? d : f).push(h.kind === 'directory' ? {name: h.name, handle: h, parent: n} : {name: h.name});
+  n.kids = d.sort(byName); n.files = f.filter(x => !SKIP.has(low(x.name))).sort(byName); return n; }
+function fromUpload(list) { const root = {name: '', kids: [], files: [], parent: null}, at = new Map();
+  const dir = p => { if (at.has(p)) return at.get(p); const i = p.lastIndexOf('/'), par = i < 0 ? null : dir(p.slice(0, i)), n = {name: p.slice(i + 1), kids: [], files: [], parent: par}; if (par) par.kids.push(n); at.set(p, n); return n; };
+  for (const f of list) { const p = (f.webkitRelativePath || f.name).split('/'); if (p.length < 2) continue; const d = dir(p.slice(0, -1).join('/')); if (!SKIP.has(low(p.at(-1)))) d.files.push({name: p.at(-1)}); }
+  const top = [...at.values()].find(n => !n.parent); if (!top) return null; (function sort(n) { n.kids.sort(byName); n.files.sort(byName); n.kids.forEach(sort); })(top); return top; }
+const path = n => n.parent ? path(n.parent) + '\\' + n.name : n.name;
+let cur = null, hi = null;
+// the controls of Form1, at their places
+T(W, 8, 8, 513, 25, 'To select the folder Double click on it so that icon is open folder', '', ).className = 'abs lbl13';
+T(W, 32, 56, 124, 26, 'Select Drive').className = 'abs lbl18';
+T(W, 32, 128, 136, 26, 'Select Folder').className = 'abs lbl18';
+const DRV = el('div', box(216, 56, 257, 30), W, 'sunk tnr'); DRV.id = 'drive'; DRV.innerHTML = '<span class="v">(choose a folder)</span><i></i>';
+const DIR = el('div', box(216, 120, 265, 102), W, 'sunk lst tnr'); DIR.id = 'dir';
+const FIL = el('div', box(8, 240, 121, 201) + 'display:none', W, 'sunk lst'); FIL.id = 'files';
+const up = el('input', 'display:none', document.body); up.type = 'file'; up.webkitdirectory = true; up.multiple = true; up.id = 'up';
+const ico = open => open ? '<svg width="16" height="13"><path d="M1 3h5l1 1h7v8H1z" fill="#fde58a" stroke="#806000"/><path d="M3 6h12l-2 6H1z" fill="#ffefa8" stroke="#806000"/></svg>' : '<svg width="16" height="13"><path d="M1 2h5l1 1h7v9H1z" fill="#fde58a" stroke="#806000"/></svg>';
+// DirListBox: the chosen folder and the folders above the open one (open icons), and the folders inside it (closed icons)
+async function drawDir() { const chain = []; for (let n = cur; n; n = n.parent) chain.unshift(n); await listOf(cur);
+  const rows = chain.map((n, i) => ({n, pad: 4 + i * 14, open: true})).concat(cur.kids.map(n => ({n, pad: 4 + chain.length * 14, open: false})));
+  DIR.innerHTML = rows.map((r, i) => `<div class="row${r.n === cur ? ' sel' : ''}" data-i="${i}" style="padding-left:${r.pad}px">${ico(r.open)}${esc(r.n.name)}</div>`).join(''); hi = cur;
+  DIR.querySelectorAll('.row').forEach((e, i) => { e.addEventListener('click', () => { DIR.querySelector('.sel')?.classList.remove('sel'); e.classList.add('sel'); hi = rows[i].n; }); e.addEventListener('dblclick', () => change(rows[i].n)); }); }
+function files(n) { FIL.style.display = ''; FIL.innerHTML = n.files.map(f => `<div class="row">${esc(f.name)}</div>`).join(''); FIL.scrollTop = 0; }
+// Dir1_Change: the file list shows the files of the folder and becomes visible
+async function change(n) { cur = n; await drawDir(); files(cur); }
+// Drive1_Change, with the computer's folder picker in place of the list of drives
+async function chooseRoot() { if (window.showDirectoryPicker) { try { const h = await showDirectoryPicker(); await setRoot({name: h.name, handle: h, parent: null}); } catch (e) { if (e.name !== 'AbortError') msg('This folder cannot be read: ' + e.message, 'Insert'); } } else up.click(); }
+async function setRoot(n) { DRV.querySelector('.v').textContent = n.name; await change(n); }
+up.addEventListener('change', async () => { const r = fromUpload([...up.files]); up.value = ''; if (r) await setRoot(r); else msg('That folder has no files to read.', 'Insert'); });
+DRV.addEventListener('click', chooseRoot);
+// Touch screens: one tap selects, a second tap on the selected folder opens it (the double click of the original)
+if (matchMedia('(pointer:coarse)').matches) DIR.addEventListener('click', e => { const r = e.target.closest('.row'); if (r && r.dataset.t && Date.now() - r.dataset.t < 1200) r.dispatchEvent(new MouseEvent('dblclick', {bubbles: true})); else if (r) r.dataset.t = Date.now(); });
+const write = lines => save('folderlist.txt', lines.map(l => l + '\r\n').join(''), 'text/plain');
+async function run(btn, fn) { if (!cur) return chooseRoot(); document.body.classList.add('wait'); try { await fn(); msg('Data inserted', 'Insert'); } finally { document.body.classList.remove('wait'); } }
+// Command1_Click: the names of the folders inside the open folder
+B(W, 176, 248, 353, 57, 'Insert only folder names to notepad', b => run(b, async () => { await listOf(cur); write(cur.kids.map(n => n.name)); }), 'onlyfolders', 'font:bold 18px/20px Arial,Helvetica,sans-serif;white-space:normal;text-align:center;display:flex;align-items:center;justify-content:center');
+// Command2_Click: for each folder inside the open folder, its files as "path\file    file"
+B(W, 136, 328, 433, 49, 'Insert folder names with files to notepad', b => run(b, async () => { await listOf(cur); const out = []; let last = null;
+  for (const n of cur.kids) { await listOf(n); for (const f of n.files) out.push(path(n) + '\\' + f.name + '    ' + f.name); last = n; }
+  if (last) files(last); write(out); }), 'withfiles', 'font:bold 18px/20px Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center');
+T(W, 168, 400, 377, 41, 'The notepad will be saved in C drive with the name folderlist').className = 'abs lbl13';
+const READY = true;
+</script>
+</body></html>

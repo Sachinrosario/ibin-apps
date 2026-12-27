@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Insert Folder Names – Version 1 – Original (1.0.0)",
+  "fileBase": "InsertFolderNames",
+  "test": "tests/insert-folder-names.test.js"
+}

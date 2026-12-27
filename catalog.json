@@ -3501,6 +3501,76 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Insert Folder Names",
+      "icon": "apps/insert-folder-names.png",
+      "origin": "Insert (\"Insert contents\"): the IBIN team's tool for listing species folders and their files into a text file (folderlist.txt).",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Tools",
+      "editions": [
+        {
+          "id": "insert-folder-names",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-27",
+          "published": false,
+          "summary": "The original one-window tool rebuilt from its source code. Choose a folder, then save the names of the folders inside it, or every file in each of those folders, as folderlist.txt.",
+          "facts": [
+            "Lists folders",
+            "Lists files folder by folder",
+            "Same screen as the original"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/insert-folder-names/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "InsertFolderNames_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "InsertFolderNames.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "InsertFolderNames_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "InsertFolderNames_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "InsertFolderNames_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-27",
+              "text": "First release: the original tool rebuilt from its source code."
+            }
+          ]
+        }
+      ]
     }
   ],
   "upcoming": [],
@@ -3509,6 +3579,7 @@
     "Birds",
     "Butterflies",
     "Plants",
-    "Bioresource databases"
+    "Bioresource databases",
+    "Tools"
   ]
 }
