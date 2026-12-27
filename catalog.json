@@ -2981,7 +2981,7 @@
           "versionName": "Version 2 – Updated names",
           "version": "2.0.0",
           "released": "2026-12-27",
-          "published": false,
+          "published": true,
           "summary": "Version 1 with the Botanical Garden species under their current Catalogue of Life names in brackets, and a Names today card with family, IUCN status, synonyms, common names and DNA records. Screens and crop records stay as in the original.",
           "facts": [
             "Catalogue of Life names",
@@ -2998,35 +2998,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "GISforGKVK2_2.0.0_Setup.exe",
-              "size": "",
+              "size": "2.8 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "GISforGKVK2.exe",
-              "size": "",
+              "size": "7.0 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "GISforGKVK2_2.0.0_universal.dmg",
-              "size": "",
+              "size": "5.0 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "GISforGKVK2_2.0.0_amd64.deb",
-              "size": "",
+              "size": "2.5 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "GISforGKVK2_2.0.0_offline.zip",
-              "size": "",
+              "size": "0.9 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
@@ -3045,7 +3045,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-27",
-          "published": false,
+          "published": true,
           "summary": "The original program rebuilt from its source code: add and modify crop records of the GKVK farm blocks and plots, search them by crop or by plot, view the thematic maps of the campus and the species of each Botanical Garden block, and print the cropwise and plotwise reports.",
           "facts": [
             "396 plots",
@@ -3062,35 +3062,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "GISforGKVK_1.0.0_Setup.exe",
-              "size": "",
+              "size": "2.7 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "GISforGKVK.exe",
-              "size": "",
+              "size": "6.6 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "GISforGKVK_1.0.0_universal.dmg",
-              "size": "",
+              "size": "4.7 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "GISforGKVK_1.0.0_amd64.deb",
-              "size": "",
+              "size": "2.4 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "GISforGKVK_1.0.0_offline.zip",
-              "size": "",
+              "size": "0.8 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
