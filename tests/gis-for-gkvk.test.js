@@ -11,7 +11,7 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
   const p = await ctx.newPage(), errors = [], bad = []; p.on('pageerror', e => errors.push(e.message)); p.on('response', r => { if (r.status() >= 400) bad.push(r.status() + ' ' + r.url()); });
   let STEP = ''; const tap = async s => { STEP = s; const l = p.locator(s).first(); MODE === 'phone' ? await l.tap({ timeout: 8000 }) : await l.click({ timeout: 8000 }); await p.waitForTimeout(120); };
   const items = async id => { await tap(`#${id} i`); const t = await p.$$eval('#drop .opt', e => e.map(x => x.textContent)); await tap(`#${id} i`); return t; };
-  const pick = async (id, v) => { await tap(`#${id} i`); await p.$$eval('#drop .opt', (e, v) => { const o = e.find(x => x.textContent === v); if (o) o.scrollIntoView({ block: 'center' }); }, String(v)); await tap(`#drop .opt:text-is("${v}")`); };
+  const pick = async (id, v) => { await tap(`#${id} i`); await p.$$eval('#drop .opt', (e, v) => { const o = e.find(x => x.textContent === v); if (o) o.scrollIntoView({ block: 'center' }); }, String(v)); if (MODE === 'phone') { STEP = 'pick ' + v; await p.$$eval('#drop .opt', (e, v) => e.find(x => x.textContent === v).click(), String(v)); await p.waitForTimeout(150); } else await tap(`#drop .opt:text-is("${v}")`); };
   const vis = s => p.$eval(s, e => getComputedStyle(e).display !== 'none' && !!e.offsetParent);
   const grid = () => p.$$eval('#grid tr', t => t.map(r => [...r.children].map(c => c.textContent + (c.rowSpan > 1 ? '^' + c.rowSpan : '')).join('|')));
   const msg = async () => { const t = await p.textContent('#msg'); await tap('#msgok'); return t; };
