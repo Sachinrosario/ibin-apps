@@ -131,7 +131,9 @@ function hideHot() { Object.values(LBL10).forEach(e => e.style.display = 'none')
 function vis() { IMG.style.display = 'none'; LIST1.style.display = 'none'; L11.style.display = 'none'; hideHot(); }
 // PopupMenu at the mouse
 function popup(btn, items) { closeMenu(); const r = btn.getBoundingClientRect(), s = F1.getBoundingClientRect(), k = s.width / F1.offsetWidth, m = el('div', box((r.right - s.left) / k - 10, (r.top - s.top) / k + 10, 170, 0) + 'height:auto', F1, 'menu'); m.id = 'menu';
-  items.forEach(([t, fn]) => { const d = el('div', '', m); d.textContent = t; d.addEventListener('click', ev => { ev.stopPropagation(); closeMenu(); fn(); }); }); setTimeout(() => document.addEventListener('click', closeMenu, {once: true}), 0); }
+  items.forEach(([t, fn]) => { const d = el('div', '', m); d.textContent = t; d.addEventListener('click', ev => { ev.stopPropagation(); closeMenu(); fn(); }); }); }
+// a tap or click outside the menu closes it (as a Windows pop-up menu)
+document.addEventListener('pointerdown', e => { const m = document.getElementById('menu'); if (m && !m.contains(e.target) && !e.target.closest('#c7,#c10')) closeMenu(); });
 function closeMenu() { document.getElementById('menu')?.remove(); }
 // mnu1..mnu5: the thematic maps
 function map(n, forest, garden) { LIST1.style.display = 'none'; L11.style.display = 'none'; IMG.style.display = ''; IMG.style.backgroundImage = `url(img/${n}.jpg)`; IMG.dataset.map = n;
