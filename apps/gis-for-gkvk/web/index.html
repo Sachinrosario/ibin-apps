@@ -146,7 +146,7 @@ const FR2 = el('div', box(176, 32, 785, 498) + 'display:none', F, 'frm'); FR2.id
 L(FR2, 280, 8, 241, 17, 'Click Add or Modify to update data', 'font:bold 13px/16px ' + SANS);
 const FR3 = el('div', box(136, 32, 409, 329), FR2, 'frm dis'); FR3.id = 'frame3';
 [['Block', 72, 24, 73, 25], ['Plot', 72, 72, 73, 25], ['Crop', 72, 120, 49, 25], ['Sub Crop', 56, 176, 73, 33], ['Crop Area in Hectares', 56, 232, 97, 33], ['Crop Yield in Kgs', 56, 280, 97, 33]].forEach(([t, x, y, w, h]) => L(FR3, x, y, w, h, t, 'font:bold 13px/16px ' + SANS));
-const L12 = L(FR3, 248, 248, 65, 33, 'Modifies to', 'font:bold 13px/16px ' + SANS + ';text-align:center;display:none');
+const L12 = L(FR3, 248, 248, 65, 33, 'Modifies to', 'font:bold 13px/16px ' + SANS + ';text-align:center;display:none'); L12.id = 'label12';
 const mk = (x, y, w, id, fn) => { const a = []; const c = combo(FR3, x, y, w, id, a, false, fn); c.list = a; c.fill = v => { a.length = 0; a.push(...v); }; c.e.classList.add('b13'); return c; };
 const C3 = mk(144, 24, 145, 'c3b', () => combo3()), C4 = mk(144, 72, 145, 'c4p', () => combo4()), C6 = mk(144, 120, 177, 'c6c', () => combo6()), C5 = mk(144, 176, 177, 'c5s', () => combo5());
 const C9 = mk(152, 232, 89, 'c9a', () => combo9()), C10 = mk(152, 280, 89, 'c10y', () => {}); C9.e.style.display = C10.e.style.display = 'none';
