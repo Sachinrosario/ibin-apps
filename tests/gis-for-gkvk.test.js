@@ -9,7 +9,7 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext(MODE === 'phone' ? { ...devices['iPhone 13 landscape'], isMobile: true, hasTouch: true } : { viewport: { width: 1366, height: 768 } });
   const p = await ctx.newPage(), errors = [], bad = []; p.on('pageerror', e => errors.push(e.message)); p.on('response', r => { if (r.status() >= 400) bad.push(r.status() + ' ' + r.url()); });
-  const tap = async s => { const l = p.locator(s).first(); MODE === 'phone' ? await l.tap({ timeout: 8000 }) : await l.click({ timeout: 8000 }); await p.waitForTimeout(120); };
+  let STEP = ''; const tap = async s => { STEP = s; const l = p.locator(s).first(); MODE === 'phone' ? await l.tap({ timeout: 8000 }) : await l.click({ timeout: 8000 }); await p.waitForTimeout(120); };
   const items = async id => { await tap(`#${id} i`); const t = await p.$$eval('#drop .opt', e => e.map(x => x.textContent)); await tap(`#${id} i`); return t; };
   const pick = async (id, v) => { await tap(`#${id} i`); await p.$$eval('#drop .opt', (e, v) => { const o = e.find(x => x.textContent === v); if (o) o.scrollIntoView({ block: 'center' }); }, String(v)); await tap(`#drop .opt:text-is("${v}")`); };
   const vis = s => p.$eval(s, e => getComputedStyle(e).display !== 'none' && !!e.offsetParent);
@@ -81,7 +81,7 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
       await tap('#nowbtn'); await p.waitForTimeout(400); if (await p.locator('#nowcard .pick').count()) { await tap('#nowcard .pick'); await p.waitForTimeout(300); } ok('Version 2: Names today', /Catalogue of Life/.test(await p.textContent('#nowcard')), (await p.textContent('#nowcard')).slice(0, 80)); await p.keyboard.press('Escape'); await p.evaluate(() => document.getElementById('nowcard')?.querySelector('.x')?.click()); }
     await tap('#c6'); ok('Back returns to the first screen', await vis('#splash'));
     await tap('#sp_exit'); ok('Exit ends the program with a way back', /is closed/.test(await p.textContent('body')));
-  } catch (e) { ok('the test ran to the end', false, e.message.slice(0, 400)); }
+  } catch (e) { ok('the test ran to the end', false, 'at ' + STEP + ': ' + e.message.slice(0, 300) + ' | drop: ' + await p.evaluate(() => { const d = document.getElementById('drop'); if (!d) return 'none'; const r = d.getBoundingClientRect(); return `${Math.round(r.x)},${Math.round(r.y)} ${Math.round(r.width)}x${Math.round(r.height)} ${d.children.length} rows, scroll ${d.scrollTop}`; }).catch(() => '?')); }
   if (LIVE && fs.existsSync(path.join(__dirname, 'retry-busy.js'))) await require('./retry-busy.js')(bad);
   ok('no file is missing', bad.length === 0, bad.slice(0, 4).join(' ')); ok('no script errors', errors.length === 0, errors.slice(0, 3).join(' | '));
   console.log(results.join('\n')); console.log(failed ? `${failed} FAILED (${results.length} checks)` : `ALL PASSED (${results.length} checks)`); await b.close(); srv.close(); process.exit(failed ? 1 : 0);
