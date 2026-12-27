@@ -9,7 +9,7 @@ with real names, addresses, GPS points, religion and incomes. Owner chose: publi
 - Remove: names (section1.name1, name2, section1details.name1, full.Name1, Address, Interviewer/Supervisor/Data entered by names),
   addresses, all GPS fields (full.GPSN/S/E/W, Maps/places*.txt/.TAB/.xls points), religion (section1.religion), hometown.
 - Keep: everything else; households become their codes (e.g. "U1,F-2,V-1" sampling unit codes, or H01..H64).
-- The map screen plotted household GPS points: replace with sampling-unit level only (no household points), or leave out.
+- Map screen (owner's choice, 2026-12-27): SURVEY AREAS ONLY. One marker per sampling area (urban / peri-urban / rural transect codes such as U1, F-2, V-1), placed at the centre of that area's points; no household points anywhere in the published files (the centres are computed at build time, the raw GPS is not shipped). Clicking an area shows only that area's summary, never a household.
 
 ## Program (Survey.exe, VB6, project "Vmaptool.vbp", 753 KB)
 Forms: splash, Form1 (results), Form2/MainWin (map, needed MapInfo via OLE "MapInfo.Application"), DataReport1/2 (print reports).
