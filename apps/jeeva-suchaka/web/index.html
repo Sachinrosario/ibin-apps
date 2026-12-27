@@ -216,10 +216,20 @@ const KEEP=(navigator.deviceMemory||4)>=8;   // devices with plenty of memory ke
 async function openModel(e,key,parts,onp){const id=e.dir+'/'+key;if(sessions[id])return sessions[id];
   const bytes=await fetchParts(e.dir,parts,onp);if(!KEEP)bytesCache[e.dir+'/'+parts[0]]=bytes;
   const s=await ort.InferenceSession.create(bytes,{executionProviders:['wasm']});if(KEEP||key=='gate')sessions[id]=s;return s}
-function toTensor(img,e){const W=e.width,H=e.height,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
-  if(img.naturalWidth<img.naturalHeight){x.translate(0,H);x.rotate(-Math.PI/2);x.drawImage(img,0,0,H,W)}else x.drawImage(img,0,0,W,H);
-  const d=x.getImageData(0,0,W,H).data,N=W*H,a=new Float32Array(3*N);for(let i=0;i<N;i++)for(let k=0;k<3;k++)a[k*N+i]=(d[i*4+k]/255-e.mean[k])/e.std[k];
-  return new ort.Tensor('float32',a,[1,3,H,W])}
+/* Same preparation as the 2020 servers: photo as stored (no EXIF turn), upright photos turned sideways,
+   then shrunk with a Lanczos filter keeping the shape (350 wide, or 233 high for wide photos). */
+const sinc=x=>x?Math.sin(Math.PI*x)/(Math.PI*x):1,lz=x=>Math.abs(x)<3?sinc(x)*sinc(x/3):0;
+function coef(a,b){const s=a/b,f=Math.max(s,1),r=3*f,o=[];for(let i=0;i<b;i++){const c=(i+.5)*s,lo=Math.max(0,Math.trunc(c-r+.5)),hi=Math.min(a,Math.trunc(c+r+.5)),w=[];let t=0;for(let j=lo;j<hi;j++){const v=lz((j+.5-c)/f);w.push(v);t+=v}o.push([lo,w.map(v=>v/t)])}return o}
+function shrink(d,W,H,w,h){const cx=coef(W,w),cy=coef(H,h),m=new Float32Array(w*H*3),q=new Uint8ClampedArray(w*h*3);
+  for(let y=0;y<H;y++)for(let x=0;x<w;x++){const[lo,k]=cx[x];let r=0,g=0,b=0,p=(y*W+lo)*4;for(let j=0;j<k.length;j++,p+=4){r+=d[p]*k[j];g+=d[p+1]*k[j];b+=d[p+2]*k[j]}const o=(y*w+x)*3;m[o]=Math.min(255,Math.max(0,Math.round(r)));m[o+1]=Math.min(255,Math.max(0,Math.round(g)));m[o+2]=Math.min(255,Math.max(0,Math.round(b)))}
+  for(let y=0;y<h;y++){const[lo,k]=cy[y];for(let x=0;x<w*3;x++){let s=0;for(let j=0;j<k.length;j++)s+=m[(lo+j)*w*3+x]*k[j];q[y*w*3+x]=s}}return q}
+async function toTensor(f,e){let bm;try{bm=await createImageBitmap(f,{imageOrientation:'none'})}catch(_){bm=await createImageBitmap(f)}
+  const z=Math.min(1,3200/Math.max(bm.width,bm.height)),iw=Math.round(bm.width*z),ih=Math.round(bm.height*z),turn=iw<ih,W=turn?ih:iw,H=turn?iw:ih,c=document.createElement('canvas');c.width=W;c.height=H;
+  const x=c.getContext('2d',{willReadFrequently:true});x.fillStyle='#fff';x.fillRect(0,0,W,H);if(turn){x.translate(0,H);x.rotate(-Math.PI/2)}x.drawImage(bm,0,0,iw,ih);bm.close&&bm.close();
+  const d=x.getImageData(0,0,W,H).data;c.width=c.height=1;const a=W/H;let w=W,h=H;
+  if(W>400||H>400){if(a<1.5){w=e.width;h=Math.trunc(e.width/a)}else{w=Math.trunc(a*e.height);h=e.height}}
+  const q=shrink(d,W,H,w,h),N=w*h,t=new Float32Array(3*N);for(let i=0;i<N;i++)for(let k=0;k<3;k++)t[k*N+i]=(q[i*3+k]/255-e.mean[k])/e.std[k];
+  return new ort.Tensor('float32',t,[1,3,h,w])}
 function thumb(img){const S=160,c=document.createElement('canvas'),r=Math.min(1,S/Math.max(img.naturalWidth,img.naturalHeight));c.width=Math.round(img.naturalWidth*r);c.height=Math.round(img.naturalHeight*r);c.getContext('2d').drawImage(img,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.8)}
 function wireUpload(g){const drop=document.getElementById('drop'),file=document.getElementById('file');
   file.addEventListener('change',()=>file.files[0]&&run(g,file.files[0]));
@@ -235,7 +245,7 @@ async function run(g,f){
   const onp=n=>{got+=n;const p=document.getElementById('pg');if(p){p.hidden=false;p.firstChild.style.width=Math.min(100,got/total*100)+'%'}msg(`Downloading the models… ${Math.round(got/1048576)} of about ${e.mb} MB (only the first time)`)};
   try{
     const img=document.getElementById('ph');await img.decode();await loadOrt();
-    const t=toTensor(img,e);const runOne=async s=>Array.from((await s.run({[s.inputNames[0]]:t}))[s.outputNames[0]].data);
+    const t=await toTensor(f,e);const runOne=async s=>Array.from((await s.run({[s.inputNames[0]]:t}))[s.outputNames[0]].data);
     const gs=await openModel(e,'gate',e.gate,onp);msg('Checking the photo…');const gate=await runOne(gs);
     if(gate[0]<=0.5){out.innerHTML=`<p class="note warn">No ${esc(e.noun)} found in this photo (${(gate[1]*100).toFixed(0)}% sure). Try a clearer photo where the ${esc(e.noun)} fills more of the frame.</p>`;return}
     let sum=null;const n=e.models.length;
