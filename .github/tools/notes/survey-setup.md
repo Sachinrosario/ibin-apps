@@ -38,3 +38,6 @@ Objects: MainWin, splash, first, credits, Form2, Form1, visMapTools (+ DataRepor
 - MainWin "Survey Points" 792x633: toolbar (select, pan, zoom in/out, info), View Entire layer, Back, Exit, picMapFrame (0,120,481,385),
   tvwInfo "Selected Places" (616,40,169,441), View Details (640,488).
 - credits "Team" 889x460: five researchers (Kassel, UAS) with their institutional addresses, Image3 back (720,376).
+
+## Status (2026-12-27)
+Built and published as V1 only (no species names, so no V2). Test: tests/survey-setup.test.js, 35/35 desktop and phone, live. Desktop port 47884. Households in View Details are matched to map areas by a cleaned-up code (upper case, letters and digits only, RURAL→R1), because places.txt and the survey table spell codes differently.
