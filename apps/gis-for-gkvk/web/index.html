@@ -52,9 +52,9 @@ const VERSION = '1.0.0';
 // GIS for GKVK (Land Use Management Module), Visual Basic 6, School of Ecology and Conservation, UAS GKVK (2008), rebuilt from its source code
 // (splash.frm, Form1.frm, creditNew.frm, details.frm) and its database db1.mdb. Each part below is named after the original control or procedure.
 const APPT = 'Project1', PX = pt => Math.round(pt * 4 / 3);
-const credit = el('div', '', stage); credit.id = 'credit'; credit.textContent = `Proprietary right holder - Dr. K.N. Ganeshaiah  ·  Updated in 2026 by Dr. Sachin A. Rosario  ·  Version 1 (${VERSION})`;
+const credit = el('div', '', stage); credit.id = 'credit'; credit.textContent = `Proprietary right holder - Dr. K.N. Ganeshaiah  ·  Updated in 2026 by Dr. Sachin A. Rosario  ·  Version ${VERSION[0]} (${VERSION})`;
 // the crop records are kept in this browser, as the original kept them in db1.mdb
-const KEY = 'gis-for-gkvk-plotdetails'; let PLOTS;
+const KEY = 'gis-for-gkvk-plotdetails-' + VERSION[0]; let PLOTS;
 try { PLOTS = JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { PLOTS = null; } if (!Array.isArray(PLOTS)) PLOTS = GK.plots.map(r => r.slice());
 const store = () => { try { localStorage.setItem(KEY, JSON.stringify(PLOTS)); } catch (e) {} };
 const crop = id => GK.crops.find(c => c[0] === id) || [id, '', ''];

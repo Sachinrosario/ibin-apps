@@ -1,0 +1,6 @@
+{
+  "version": "2.0.0",
+  "title": "GIS for GKVK – Version 2 – Updated names (2.0.0)",
+  "fileBase": "GISforGKVK2",
+  "test": "tests/gis-for-gkvk.test.js"
+}

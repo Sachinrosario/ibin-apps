@@ -1,0 +1,12 @@
+{
+  "name": "gis-for-gkvk-2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "GIS for GKVK 2 Version 1 (faithful rebuild)",
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.4"
+  }
+}

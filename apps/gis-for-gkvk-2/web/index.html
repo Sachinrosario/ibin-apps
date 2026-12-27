@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS for GKVK 2</title>
+<link rel="icon" href="ui/icon16.png">
+<link rel="stylesheet" href="mini.css">
+<style>
+.w{position:absolute;background:#d4d0c8;border:2px solid;border-color:#dfdfdf #404040 #404040 #dfdfdf;box-shadow:inset 1px 1px #fff,inset -1px -1px #808080;transform-origin:0 0}
+.w>.cap{position:absolute;left:2px;top:2px;right:2px;height:18px}
+.body{position:absolute;overflow:hidden;background-repeat:no-repeat;background-position:0 0}
+.lb{position:absolute;white-space:pre-wrap;overflow:hidden;cursor:default}
+.b13{font:bold 13px/16px Arial,Helvetica,sans-serif}
+.b16{font:bold 16px/18px Arial,Helvetica,sans-serif}
+.pic{position:absolute;overflow:hidden;background-repeat:no-repeat}
+.hot{position:absolute;cursor:pointer}
+.frm{position:absolute;background:#d4d0c8}
+.dis{color:#808080!important;pointer-events:none}
+.dis .combo,.dis input{background:#d4d0c8}
+.tb{position:absolute;background:#fff;border:2px inset #d4d0c8;font:bold 13px/16px Arial,Helvetica,sans-serif;padding:1px 3px;box-sizing:border-box;outline:none}
+textarea.tb{resize:none}
+#grid{position:absolute;background:#fff;border:2px inset #d4d0c8;overflow:auto;font:13px/17px Arial,Helvetica,sans-serif}
+#grid table{border-collapse:collapse}
+#grid td,#grid th{border:1px solid #c0c0c0;padding:0 3px;white-space:nowrap;vertical-align:top;text-align:left}
+#grid th{background:#008080;color:#fff;font-weight:bold}
+#grid td.c1,#grid td.c3{color:#804040}
+.menu{position:absolute;background:#d4d0c8;border:2px solid;border-color:#fff #404040 #404040 #fff;font:12px/20px Arial,Helvetica,sans-serif;z-index:30;min-width:170px;padding:2px}
+.menu div{padding:0 18px;cursor:default;white-space:nowrap}
+.menu div:hover{background:#0a246a;color:#fff}
+#rep{position:absolute;inset:0;background:#fff;z-index:20;display:none;font:14px Times New Roman,Times,serif}
+#rep .bar{position:absolute;left:0;right:0;top:0;height:30px;background:#d4d0c8;border-bottom:1px solid #808080;display:flex;gap:6px;align-items:center;padding:0 6px;font:12px Arial}
+#rep .bar button{font:12px Arial}
+#rep .tree{position:absolute;left:0;top:31px;bottom:0;width:190px;overflow:auto;border-right:1px solid #808080;font:12px/18px Arial;padding:4px}
+#rep .tree div{cursor:pointer;white-space:nowrap}
+#rep .tree div:hover{text-decoration:underline}
+#rep .page{position:absolute;left:191px;right:0;top:31px;bottom:0;overflow:auto;background:#808080;padding:12px}
+#rep .sheet{background:#fff;min-height:100%;padding:24px 36px;box-sizing:border-box}
+#rep h1{font:bold 22px Times New Roman,Times,serif;text-align:center;margin:0 0 14px}
+#rep table{border-collapse:collapse;width:100%}
+#rep th{text-align:left;border-bottom:1px solid #000;padding:2px 6px}
+#rep td{padding:1px 6px}
+#rep .g1{font-weight:bold;padding-top:10px}
+#rep .g2{font-style:italic;padding-left:18px}
+@media print{body *{visibility:hidden}#rep .sheet,#rep .sheet *{visibility:visible}#rep .sheet{position:fixed;left:0;top:0;width:100%}}
+</style>
+</head>
+<body>
+<script>window.JS2 = {"inputs": []};</script>
+<script src="now/now.js"></script>
+<script src="classic.js"></script>
+<script src="data.js"></script>
+<script src="mini.js"></script>
+<script>
+const VERSION = '2.0.0';
+// GIS for GKVK (Land Use Management Module), Visual Basic 6, School of Ecology and Conservation, UAS GKVK (2008), rebuilt from its source code
+// (splash.frm, Form1.frm, creditNew.frm, details.frm) and its database db1.mdb. Each part below is named after the original control or procedure.
+const APPT = 'Project1', PX = pt => Math.round(pt * 4 / 3);
+const credit = el('div', '', stage); credit.id = 'credit'; credit.textContent = `Proprietary right holder - Dr. K.N. Ganeshaiah  ·  Updated in 2026 by Dr. Sachin A. Rosario  ·  Version ${VERSION[0]} (${VERSION})`;
+// the crop records are kept in this browser, as the original kept them in db1.mdb
+const KEY = 'gis-for-gkvk-plotdetails-' + VERSION[0]; let PLOTS;
+try { PLOTS = JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { PLOTS = null; } if (!Array.isArray(PLOTS)) PLOTS = GK.plots.map(r => r.slice());
+const store = () => { try { localStorage.setItem(KEY, JSON.stringify(PLOTS)); } catch (e) {} };
+const crop = id => GK.crops.find(c => c[0] === id) || [id, '', ''];
+const uniq = a => [...new Set(a)], ci = (a, b) => String(a).toLowerCase() < String(b).toLowerCase() ? -1 : String(a).toLowerCase() > String(b).toLowerCase() ? 1 : 0;
+const sortKey = a => uniq(a).sort((x, y) => typeof x === 'number' && typeof y === 'number' ? x - y : ci(x, y));
+const vbn = x => String(Number(Number(x).toPrecision(15)));                 // a number as Visual Basic prints it
+const r3 = x => Math.round(x * 1000) / 1000;
+// a window: title (null = no title bar), client size, scale, close button
+function win(title, w, h, k, close) { const ch = title === null ? 0 : 19, o = el('div', box((1024 - (w + 4) * k) / 2, Math.max(4, (744 - (h + ch + 4) * k) / 2), w + 4, h + ch + 4) + `transform:scale(${k})`, stage, 'w');
+  if (title !== null) { const c = el('div', '', o, 'cap'); el('img', '', c).src = 'ui/icon16.png'; c.append(title); if (close) { const b = el('div', '', o, 'cb'); b.textContent = '×'; b.addEventListener('click', close); o.x = b; } }
+  o.body = el('div', box(2, 2 + ch, w, h), o, 'body'); o.style.display = 'none'; return o; }
+const L = (p, x, y, w, h, t, css = '', cls = 'lb') => { const e = el('div', box(x, y, w, h) + css, p, cls); e.textContent = t; return e; };
+const font = (n, pt, b, it, col, al) => `font:${it ? 'italic ' : ''}${b ? 'bold ' : ''}${PX(pt)}px/${Math.round(PX(pt) * 1.2)}px ${n};color:${col || '#000'};${al ? 'text-align:center;' : ''}`;
+const show = (o, on = true) => { o.style.display = on ? '' : 'none'; if (on) WIN = o; };
+const SANS = 'Arial,Helvetica,sans-serif', TIMES = '"Times New Roman",Times,serif', TAH = 'Tahoma,Verdana,sans-serif';
+const help = () => window.open('docs/Readme.pdf', '_blank');
+document.addEventListener('keydown', e => { if (e.key === 'F1') { e.preventDefault(); help(); } });
+function end() { document.body.innerHTML = '<div style="position:fixed;inset:0;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:20px Arial"><div>GIS for GKVK is closed.</div><button style="font:16px Arial;padding:8px 18px" onclick="location.reload()">Open it again</button></div>'; }
+
+// ---------- splash ----------
+const SP = win(null, 991, 621, 1, null); SP.id = 'splash'; SP.body.style.cssText += ';background-color:#ffffc0;background-image:url(img/back.jpg)';
+{ const b = SP.body;
+  el('div', box(16, 248, 166, 163) + 'background-image:url(img/logo6.jpg)', b, 'pic'); el('div', box(816, 256, 148, 160) + 'background-image:url(img/logo1.jpg)', b, 'pic');
+  L(b, 296, 72, 378, 73, 'GIS for GKVK', font(TIMES, 48, 0, 1, '#fff', 1)); L(b, 176, 144, 630, 36, '(Land Use Management Module)', font(TIMES, 24, 0, 0, '#fff', 1));
+  L(b, 394, 264, 124, 22, ' Developed by', font(SANS, 14.25, 0, 0, '#fff', 1)); L(b, 248, 288, 449, 35, 'School of Ecology and Conservation', font('Garamond,' + TIMES, 21.75, 1, 0, '#fff'));
+  L(b, 395, 328, 135, 18, ' in association with', font(SANS, 11.25, 1, 0, '#fff', 1)); L(b, 192, 360, 607, 51, 'PG students,Dept.of Forestry & Environmental sciences ', font(SANS, 18, 0, 0, '#fff', 1));
+  L(b, 192, 392, 607, 51, 'University of Agricultural Sciences,GKVK,Bangalore', font(SANS, 15.75, 0, 0, '#fff', 1));
+  L(b, 8, 528, 185, 25, 'Press F1 to view Help', font(TAH, 14.25, 0, 0, '#ffff00')); L(b, 32, 552, 10, 16, '©', font(SANS, 9.75, 1, 0, '#00ff00'));
+  L(b, 32, 560, 152, 13, '     K.N.Ganeshaish, UAS GKVK', 'font:11px/13px ' + SANS + ';color:#00ff00'); L(b, 48, 576, 95, 37, '   kng@vsnl.com   +91 80 23636276', 'font:11px/13px ' + SANS + ';color:#00ff00;text-align:center');
+  // the three picture buttons, each with its picture for the mouse over it
+  const pb = (x, w, n, id, fn) => { const e = el('div', box(x, 544, w, 34) + `background-image:url(img/${n}.png)`, b, 'pic'); e.id = id; e.style.cursor = 'pointer';
+    e.addEventListener('mouseenter', () => e.style.backgroundImage = `url(img/over${n}.png)`); e.addEventListener('mouseleave', () => e.style.backgroundImage = `url(img/${n}.png)`); e.addEventListener('click', fn); };
+  pb(752, 74, 'credits', 'sp_credits', () => show(CR)); pb(832, 66, 'next', 'sp_next', () => { show(SP, false); show(F1); }); pb(904, 64, 'exit', 'sp_exit', end); }
+
+// ---------- credit (creditNew.frm) ----------
+const CR = win('Credits', 798, 566, 1, () => show(CR, false)); CR.id = 'credits'; CR.body.style.backgroundImage = 'url(img/creditback.jpg)'; CR.style.zIndex = 5;
+{ const b = CR.body; [[1, 488, 48, 130, 132], [2, 648, 376, 130, 136], [3, 488, 376, 129, 129], [4, 488, 208, 130, 141], [5, 648, 224, 130, 120], [6, 296, 80, 158, 204], [7, 648, 48, 124, 131], [8, 296, 344, 161, 169], [9, 16, 80, 263, 207]]
+    .forEach(([i, x, y, w, h]) => el('div', box(x, y, w, h) + `background-image:url(img/p${i}.jpg);border:2px inset #d4d0c8;box-sizing:border-box`, b, 'pic'));
+  const M = (x, y, w, h, t) => L(b, x, y, w, h, t, font(SANS, 9.75, 1, 0, '#800000'));
+  L(b, 24, 24, 239, 29, 'Program Advisor', font(TAH, 18, 0, 0, '#000', 1)); L(b, 40, 56, 221, 27, 'Dr. K. N. GANESHAIAH', font(TAH, 14.25, 1, 0, '#804000'));
+  L(b, 304, 24, 143, 29, 'GIS Support', font(TAH, 14.25, 0, 0, '#000', 1)); L(b, 288, 48, 163, 27, ' Narayani Barve', font(TAH, 12, 1, 0, '#804000', 1));
+  L(b, 296, 296, 159, 29, 'Software Support', font(TAH, 14.25, 0, 0, '#000', 1)); L(b, 288, 320, 163, 27, ' Nandita', font(TAH, 12, 1, 0, '#804000', 1));
+  L(b, 536, 24, 207, 25, 'STUDENTS', font(TAH, 12, 1, 0, '#000', 1));
+  M(520, 184, 73, 25, 'Anil H N'); M(664, 184, 113, 25, 'Karumbaiah.B.A'); M(512, 352, 73, 25, 'Mayur A M'); M(656, 352, 113, 25, 'Rajesh Gaval'); M(504, 512, 121, 25, 'Manu Gowda'); M(664, 512, 105, 25, 'Dileep Kumar');
+  [['http://www.sec.org.in', 48, 448, 143], ['http://www.ibin.co.in', 53, 471, 137], ['http://www.atree.org/kng.htm', 24, 493, 197]].forEach(([t, x, y, w]) => L(b, x, y, w, 16, t, font(SANS, 9.75, 1, 0, '#0000ff', 1)));
+  L(b, 16, 520, 185, 25, 'Press F1 to view Help', font(TAH, 14.25, 0, 0, '#004000'));
+  B(b, 280, 520, 193, 41, 'About GIS for GKVK', () => show(AB), 'cr_about', 'font:bold 16px/18px ' + SANS + ';background:#c0c0ff'); }
+
+// ---------- details.frm ----------
+const AB = win('About GIS for GKVK', 794, 780, 0.9, () => show(AB, false)); AB.id = 'about'; AB.body.style.background = '#fff'; AB.style.zIndex = 6;
+el('div', box(80, 8, 598, 763) + 'background-image:url(img/about.jpg)', AB.body, 'pic'); L(AB.body, 608, 0, 185, 25, 'Press F1 to view Help', font(TAH, 14.25, 0, 0, '#000'));
+
+// ---------- Form1 ----------
+const F1 = win('GIS for GKVK', 983, 587, 1, null); F1.id = 'form1'; const F = F1.body; F.style.backgroundImage = 'url(img/back.jpg)';
+let stat = '', totalarea = 0, coveredarea = 0;
+const IMG = el('div', box(184, 0, 801, 585) + 'background-size:100% 100%', F, 'pic'); IMG.id = 'image1';
+// Label10(1..10): the ten blocks of the Botanical Garden map
+const HOT = {6: [328, 240, 97, 89], 5: [384, 144, 97, 73], 10: [800, 488, 73, 57], 1: [864, 400, 81, 81], 9: [680, 432, 97, 89], 2: [752, 336, 97, 89], 3: [648, 280, 81, 81], 8: [568, 368, 97, 89], 4: [536, 216, 89, 81], 7: [464, 312, 81, 81]};
+const LBL10 = {}; for (const [i, r] of Object.entries(HOT)) { const e = el('div', box(...r) + 'display:none', F, 'hot'); e.id = 'blk' + i; e.title = 'Click to view species list in respective block'; e.addEventListener('click', () => blockList(+i)); LBL10[i] = e; }
+const L11 = L(F, 616, 88, 89, 41, 'Species list of Block No.', 'font:13px/16px ' + SANS + ';display:none'); L11.id = 'label11';
+const LIST1 = el('div', box(712, 0, 273, 212) + 'display:none', F, 'sunk lst b13'); LIST1.id = 'list1';
+// the ten buttons on the left and at the bottom
+const BIG = 'font:bold 16px/18px ' + SANS + ';white-space:normal;display:flex;align-items:center;justify-content:center;text-align:center', SMALL = 'font:bold 13px/15px ' + SANS;
+B(F, 16, 56, 145, 57, 'Data Entry & Updation', () => { FR1.style.display = 'none'; FR2.style.display = ''; vis(); }, 'c3', BIG);
+B(F, 16, 152, 145, 57, 'Data Retrieval', () => { FR2.style.display = 'none'; FR1.style.display = ''; vis(); }, 'c4', BIG);
+B(F, 16, 248, 145, 57, 'GIS', () => { FR1.style.display = FR2.style.display = 'none'; IMG.style.display = 'none'; LIST1.style.display = L11.style.display = 'none'; hideHot(); }, 'c5', BIG);
+B(F, 16, 344, 145, 57, 'Thematic Maps', e => { FR1.style.display = FR2.style.display = 'none'; popup(e, [['GKVK Boundary', () => map('BoundaryGKVK')], ['Buildings', () => map('Buildings')], ['Agricultural Plots', () => map('AgriPlots')], ['Forest and Plantation', () => map('ForestAndPlantation', true)], ['Botanical Garden', () => map('BGBlocks', false, true)]]); }, 'c7', BIG);
+B(F, 16, 440, 145, 57, 'Reports', e => { FR1.style.display = FR2.style.display = 'none'; popup(e, [['Cropwise Report', () => report('crop')], ['Plotwise Report', () => report('plot')]]); }, 'c10', BIG);
+B(F, 8, 544, 169, 33, 'Click here to view Help', help, 'c9', SMALL);
+B(F, 808, 552, 57, 33, 'Clear', () => { IMG.style.display = 'none'; FR1.style.display = FR2.style.display = 'none'; LIST1.style.display = 'none'; hideHot(); L11.style.display = 'none'; }, 'c2', SMALL);
+B(F, 864, 552, 57, 33, 'Back', () => { show(F1, false); show(SP); }, 'c6', SMALL);
+B(F, 920, 552, 57, 33, 'Exit', end, 'c8', SMALL);
+function hideHot() { Object.values(LBL10).forEach(e => e.style.display = 'none'); }
+function vis() { IMG.style.display = 'none'; LIST1.style.display = 'none'; L11.style.display = 'none'; hideHot(); }
+// PopupMenu at the mouse
+function popup(btn, items) { closeMenu(); const r = btn.getBoundingClientRect(), s = F1.getBoundingClientRect(), k = s.width / F1.offsetWidth, m = el('div', box((r.right - s.left) / k - 10, (r.top - s.top) / k + 10, 170, 0) + 'height:auto', F1, 'menu'); m.id = 'menu';
+  items.forEach(([t, fn]) => { const d = el('div', '', m); d.textContent = t; d.addEventListener('click', ev => { ev.stopPropagation(); closeMenu(); fn(); }); }); setTimeout(() => document.addEventListener('click', closeMenu, {once: true}), 0); }
+function closeMenu() { document.getElementById('menu')?.remove(); }
+// mnu1..mnu5: the thematic maps
+function map(n, forest, garden) { LIST1.style.display = 'none'; L11.style.display = 'none'; IMG.style.display = ''; IMG.style.backgroundImage = `url(img/${n}.jpg)`; IMG.dataset.map = n;
+  IMG.style.cursor = forest ? 'pointer' : 'default'; IMG.title = forest ? 'Click to view details' : ''; Object.values(LBL10).forEach(e => e.style.display = garden ? '' : 'none'); }
+IMG.addEventListener('click', () => { if (IMG.dataset.map === 'ForestAndPlantation') window.open('docs/BiodiveGKVK.pdf', '_blank'); });
+// Label10_Click: the species of a block of the Botanical Garden
+function blockList(i) { LIST1.style.display = ''; L11.style.display = ''; L11.textContent = 'Species list of Block No. ' + i;
+  LIST1.innerHTML = GK.bot.filter(r => r[0] === i).map(r => r[1]).sort(ci).map(s => `<div class="row">${esc(s)}</div>`).join(''); LIST1.scrollTop = 0; }
+
+// ---------- Frame2: Data Entry & Updation ----------
+const FR2 = el('div', box(176, 32, 785, 498) + 'display:none', F, 'frm'); FR2.id = 'frame2';
+L(FR2, 280, 8, 241, 17, 'Click Add or Modify to update data', 'font:bold 13px/16px ' + SANS);
+const FR3 = el('div', box(136, 32, 409, 329), FR2, 'frm dis'); FR3.id = 'frame3';
+[['Block', 72, 24, 73, 25], ['Plot', 72, 72, 73, 25], ['Crop', 72, 120, 49, 25], ['Sub Crop', 56, 176, 73, 33], ['Crop Area in Hectares', 56, 232, 97, 33], ['Crop Yield in Kgs', 56, 280, 97, 33]].forEach(([t, x, y, w, h]) => L(FR3, x, y, w, h, t, 'font:bold 13px/16px ' + SANS));
+const L12 = L(FR3, 248, 248, 65, 33, 'Modifies to', 'font:bold 13px/16px ' + SANS + ';text-align:center;display:none'); L12.id = 'label12';
+const mk = (x, y, w, id, fn) => { const a = []; const c = combo(FR3, x, y, w, id, a, false, fn); c.list = a; c.fill = v => { a.length = 0; a.push(...v); }; c.e.classList.add('b13'); return c; };
+const C3 = mk(144, 24, 145, 'c3b', () => combo3()), C4 = mk(144, 72, 145, 'c4p', () => combo4()), C6 = mk(144, 120, 177, 'c6c', () => combo6()), C5 = mk(144, 176, 177, 'c5s', () => combo5());
+const C9 = mk(152, 232, 89, 'c9a', () => combo9()), C10 = mk(152, 280, 89, 'c10y', () => {}); C9.e.style.display = C10.e.style.display = 'none';
+const num = (x, y, id) => { const t = el('input', box(x, y, 89, 25), FR3, 'tb'); t.id = id; t.autocomplete = 'off'; t.addEventListener('keypress', e => { if (!/[0-9.]/.test(e.key)) e.preventDefault(); }); t.addEventListener('input', () => { const v = t.value.replace(/[^0-9.]/g, ''); if (v !== t.value) t.value = v; }); return t; };
+const T1 = num(152, 232, 'text1'), T2 = num(152, 280, 'text2');
+const T3 = el('textarea', box(72, 440, 641, 49), FR2, 'tb'); T3.id = 'text3'; T3.readOnly = false;
+const BADD = B(FR2, 128, 384, 81, 41, 'Add', () => cmdadd(), 'cmdadd', SMALL), BMOD = B(FR2, 216, 384, 81, 41, 'Modify', () => cmdmod(), 'cmdmod', SMALL),
+  BSAV = B(FR2, 368, 384, 81, 41, 'Save', () => cmdsav(), 'cmdsav', SMALL), BCAN = B(FR2, 456, 384, 65, 41, 'Cancel', () => cmdcan(), 'cmdcan', SMALL);
+const en = (e, on) => e.classList.toggle('dis', !on); en(BSAV, false); en(BCAN, false);
+const blocksOf = rows => sortKey(rows.map(r => r[0]));
+C3.fill(blocksOf(GK.plotsize));
+function cmdadd() { en(FR3, true); en(BSAV, true); en(BCAN, true); en(BMOD, false); en(BADD, false); C9.e.style.display = C10.e.style.display = 'none'; L12.style.display = 'none'; T1.style.left = T2.style.left = '152px'; stat = 'add'; }
+function cmdmod() { en(FR3, true); en(BSAV, true); en(BCAN, true); en(BADD, false); en(BMOD, false); C9.e.style.display = C10.e.style.display = ''; L12.style.display = ''; T1.style.left = T2.style.left = '312px'; stat = 'mod';
+  C3.set(''); C3.fill(blocksOf(PLOTS)); C4.set(''); C4.fill([]); }
+function cmdcan() { [C3, C4, C5, C6, C9, C10].forEach(c => c.set('')); T1.value = T2.value = T3.value = ''; en(BADD, true); en(BMOD, true); en(BSAV, false); en(BCAN, false); en(FR3, false); C4.fill([]); C5.fill([]); }
+const here = () => PLOTS.filter(r => r[0] === C3.text && r[1] === +C4.text);
+function combo3() { C4.set(''); C4.fill(stat === 'mod' ? sortKey(PLOTS.filter(r => r[0] === C3.text && r[1] !== 0).map(r => r[1])) : sortKey(GK.plotsize.filter(r => r[0] === C3.text && r[1] !== 0).map(r => r[1]))); }
+function combo4() { C6.set(''); C6.fill(stat === 'mod' ? sortKey(here().map(r => crop(r[2])[1])) : sortKey(GK.crops.map(c => c[1]))); T3.value = '';
+  const ps = GK.plotsize.find(r => r[0] === C3.text && r[1] === +C4.text); totalarea = ps ? ps[2] : 0; const h = here(); coveredarea = h.length ? h.reduce((s, r) => s + r[3], 0) : 0;
+  T3.value = coveredarea !== 0 ? `Maximum allowed area for this plot is ${vbn(totalarea)} hectare.Already ${vbn(r3(coveredarea))} hectare is covered.` : `Maximum allowed area for this plot is ${vbn(r3(totalarea))} hectare.`; }
+function combo6() { C5.set(''); C5.fill(stat === 'mod' ? sortKey(here().filter(r => crop(r[2])[1] === C6.text).map(r => crop(r[2])[2])) : sortKey(GK.crops.filter(c => c[1] === C6.text).map(c => c[2]))); }
+function combo5() { if (stat === 'mod') { C9.set(''); C9.fill(sortKey(here().filter(r => crop(r[2])[1] === C6.text && crop(r[2])[2] === C5.text).map(r => r[3])).map(vbn)); } }
+function combo9() { C10.set(''); if (stat === 'mod') C10.fill(sortKey(here().filter(r => crop(r[2])[1] === C6.text && crop(r[2])[2] === C5.text && r[3] === +C9.text).map(r => r[4])).map(vbn)); }
+function cmdsav() {
+  if (!C3.text || !C4.text || !C5.text || !C6.text || !T1.value || !T2.value) return msg('Please enter complete details', 'information');
+  if (stat === 'mod') coveredarea -= +C9.text;
+  if (r3(coveredarea) + Number(T1.value) > r3(totalarea)) { msg(`By entering this value crop area exceeds.The maximum value you are allowed to enter is ${vbn(r3(totalarea - coveredarea))} hectares.`, APPT); T1.focus(); return; }
+  const c = GK.crops.find(x => x[1] === C6.text && x[2] === C5.text);
+  if (stat === 'add') { PLOTS.push([C3.text, +C4.text, c[0], Number(T1.value), Number(T2.value)]); store(); msg('Data Saved', 'Information'); }
+  else if (stat === 'mod') { PLOTS.forEach(r => { if (r[0] === C3.text && r[1] === +C4.text && r[2] === c[0] && r[3] === +C9.text && r[4] === +C10.text) { r[3] = Number(T1.value); r[4] = Number(T2.value); } }); store(); msg('Data Modified', APPT); }
+  T3.value = ''; [C3, C4, C5, C6, C9, C10].forEach(x => x.set('')); T1.value = T2.value = ''; en(FR3, false); en(BADD, true); en(BMOD, true); en(BSAV, false); en(BCAN, false); }
+
+// ---------- Frame1: Data Retrieval ----------
+const FR1 = el('div', box(176, 32, 785, 498) + 'display:none', F, 'frm'); FR1.id = 'frame1';
+L(FR1, 16, 24, 89, 25, 'Crop Search', 'font:bold 13px/16px ' + SANS); L(FR1, 512, 24, 105, 25, 'Layout Search', 'font:bold 13px/16px ' + SANS);
+const mk1 = (x, y, w, id, fn) => { const a = []; const c = combo(FR1, x, y, w, id, a, false, fn); c.fill = v => { a.length = 0; a.push(...v); }; c.e.classList.add('b13'); return c; };
+const C7 = mk1(112, 24, 161, 'c7c', () => combo7()), C8 = mk1(280, 24, 161, 'c8s', () => combo8()), C2 = mk1(616, 24, 73, 'c2b', () => combo2()), C1 = mk1(696, 24, 65, 'c1p', () => combo1());
+C2.fill(blocksOf(GK.plotsize)); C7.fill(sortKey(GK.crops.map(c => c[1])));
+const GRID = el('div', box(40, 64, 713, 345) + 'display:none', FR1); GRID.id = 'grid';
+const MV = B(FR1, 344, 416, 81, 33, 'MapView', () => {}, 'mapview', SMALL); MV.style.display = 'none';      // its MapInfo calls are switched off in the original
+const gridShow = on => { GRID.style.display = MV.style.display = on ? '' : 'none'; };
+// the grid: equal neighbouring cells of a column are merged when the cells to their left are merged too (MergeCells = restrict all)
+function fillGrid(head, widths, rows) { const n = rows.length, span = rows.map(() => head.map(() => 1)), grp = rows.map(() => head.map(() => 0));
+  for (let c = 0; c < head.length; c++) for (let i = 0; i < n; i++) grp[i][c] = i > 0 && rows[i][c] === rows[i - 1][c] && (c === 0 || grp[i][c - 1] === grp[i - 1][c - 1]) ? grp[i - 1][c] : i;
+  let h = '<table><tr>' + head.map((t, c) => `<th style="min-width:${widths[c] / 15 - 7}px">${esc(t)}</th>`).join('') + '</tr>';
+  for (let i = 0; i < n; i++) { h += '<tr>'; for (let c = 0; c < head.length; c++) { if (i > 0 && grp[i][c] === grp[i - 1][c]) continue; let s = 1; while (i + s < n && grp[i + s][c] === grp[i][c]) s++; h += `<td class="c${c}"${s > 1 ? ` rowspan="${s}"` : ''}>${esc(rows[i][c])}</td>`; } h += '</tr>'; }
+  GRID.innerHTML = h + '</table>'; GRID.scrollTop = 0; }
+const sum = (rows, i) => rows.reduce((s, r) => s + r[i], 0);
+function combo7() { C1.set(''); C2.set(''); C1.fill([]); C8.set(''); gridShow(false); C8.fill(sortKey(GK.crops.filter(c => c[1] === C7.text).map(c => c[2]))); }
+function combo8() { C1.set(''); C2.set(''); C1.fill([]); gridShow(true);
+  const m = PLOTS.filter(r => crop(r[2])[1] === C7.text && crop(r[2])[2] === C8.text), keys = sortKey(m.map(r => r[0])).flatMap(b => sortKey(m.filter(r => r[0] === b).map(r => r[1])).map(p => [b, p]));
+  fillGrid(['Block', 'Plot', 'CropArea(ha)', 'CropYield(Kgs)'], [2000, 2000, 2000, 2000], keys.map(([b, p]) => { const g = m.filter(r => r[0] === b && r[1] === p); return [b, String(p), vbn(sum(g, 3)), vbn(sum(g, 4))]; })); }
+function combo2() { C7.set(''); C8.set(''); C8.fill([]); C1.set(''); gridShow(false); C1.fill(sortKey(GK.plotsize.filter(r => r[0] === C2.text && r[1] !== 0).map(r => r[1])).map(String)); }
+function combo1() { gridShow(true); const m = PLOTS.filter(r => r[0] === C2.text && r[1] === +C1.text), keys = [];
+  for (const cr of sortKey(m.map(r => crop(r[2])[1]))) for (const sc of sortKey(m.filter(r => crop(r[2])[1] === cr).map(r => crop(r[2])[2]))) keys.push([cr, sc]);
+  fillGrid(['Crop', 'Subcrop', 'CropArea(ha)', 'CropYield(Kgs)'], [3000, 3000, 2000, 2000], keys.map(([cr, sc]) => { const g = m.filter(r => crop(r[2])[1] === cr && crop(r[2])[2] === sc); return [cr, sc, vbn(sum(g, 3)), vbn(sum(g, 4))]; })); }
+
+// ---------- the two Crystal Reports (croprpt.rpt, plotrpt.rpt), with the group tree of the report window ----------
+const REP = el('div', '', F1); REP.id = 'rep';
+function report(kind) { const rows = PLOTS.map(r => ({sub: crop(r[2])[2], b: r[0], p: r[1], a: r[3], y: r[4]})), title = kind === 'crop' ? 'Cropwise Report' : 'Plotwise Report'; let tree = '', body = '', gi = 0;
+  const td = v => `<td>${esc(String(v))}</td>`;
+  if (kind === 'crop') { body += '<tr><th>Block</th><th>Plot</th><th>Crop Area in Hectares</th><th>Crop Yield in Kgs</th></tr>';
+    for (const s of sortKey(rows.map(r => r.sub))) { gi++; tree += `<div data-g="g${gi}">${esc(s)}</div>`; body += `<tr><td colspan="4" class="g1" id="g${gi}">${esc(s)}</td></tr>` + rows.filter(r => r.sub === s).map(r => '<tr>' + td(r.b) + td(r.p) + td(vbn(r.a)) + td(vbn(r.y)) + '</tr>').join(''); } }
+  else { body += '<tr><th>Crop</th><th>Crop Area in Hectares</th><th>Crop Yield in Kgs</th></tr>';
+    for (const b of sortKey(rows.map(r => r.b))) { gi++; tree += `<div data-g="g${gi}">${esc(b)}</div>`; body += `<tr><td colspan="3" class="g1" id="g${gi}">${esc(b)}</td></tr>`;
+      for (const p of sortKey(rows.filter(r => r.b === b).map(r => r.p))) { gi++; tree += `<div data-g="g${gi}" style="padding-left:14px">${p}</div>`; body += `<tr><td colspan="3" class="g2" id="g${gi}">${p}</td></tr>` + rows.filter(r => r.b === b && r.p === p).map(r => '<tr>' + td(r.sub) + td(vbn(r.a)) + td(vbn(r.y)) + '</tr>').join(''); } } }
+  REP.innerHTML = `<div class="bar"><button id="repclose">Close</button><button id="repprint">Print</button><b style="margin-left:8px">${title}</b></div><div class="tree">${tree}</div><div class="page"><div class="sheet"><h1>${title}</h1><table>${body}</table></div></div>`;
+  REP.style.display = 'block'; REP.querySelector('#repclose').onclick = () => REP.style.display = 'none'; REP.querySelector('#repprint').onclick = () => print();
+  REP.querySelectorAll('.tree div').forEach(d => d.onclick = () => REP.querySelector('#' + d.dataset.g).scrollIntoView({block: 'start'})); }
+
+show(SP);
+const READY = true;
+</script>
+</body></html>

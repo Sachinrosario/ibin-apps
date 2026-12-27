@@ -76,8 +76,8 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
     await tap('#c10'); await tap('#menu div:text-is("Plotwise Report")'); rp = await p.textContent('#rep'); ok('Plotwise Report: by block and plot', /Plotwise Report/.test(rp) && (await p.$$eval('#rep .g2', e => e.length)) > 20); await tap('#repclose');
     await tap('#c9'); await p.waitForTimeout(1500); await p.evaluate(() => { window.__opened = window.__opened || []; window.open = u => { window.__opened.push(u); return null; }; }); await tap('#c9'); ok('Help opens the Readme', (await opened()).some(u => /Readme\.pdf/.test(u)));
     if (V2) { await tap('#c7'); await tap('#menu div:text-is("Botanical Garden")'); await tap('#blk8'); await p.waitForTimeout(600);
-      ok('Version 2: names of 2026 in brackets in the species list', (await p.$$eval('#list1 .nowtag', e => e.length)) > 0);
-      await tap('#nowbtn'); await p.waitForTimeout(300); ok('Version 2: Names today', /2026|Catalogue of Life/.test(await p.textContent('#nowcard'))); await p.keyboard.press('Escape'); await p.evaluate(() => document.getElementById('nowcard')?.querySelector('.x')?.click()); }
+      ok('Version 2: names of 2026 in brackets in the species list', (await p.$$eval('#list1 [data-now]', e => e.length)) > 0, await p.$$eval('#list1 [data-now]', e => e.length));
+      await tap('#nowbtn'); await p.waitForTimeout(400); if (await p.locator('#nowcard .pick').count()) { await tap('#nowcard .pick'); await p.waitForTimeout(300); } ok('Version 2: Names today', /Catalogue of Life/.test(await p.textContent('#nowcard')), (await p.textContent('#nowcard')).slice(0, 80)); await p.keyboard.press('Escape'); await p.evaluate(() => document.getElementById('nowcard')?.querySelector('.x')?.click()); }
     await tap('#c6'); ok('Back returns to the first screen', await vis('#splash'));
     await tap('#sp_exit'); ok('Exit ends the program with a way back', /is closed/.test(await p.textContent('body')));
   } catch (e) { ok('the test ran to the end', false, e.message.slice(0, 400)); }

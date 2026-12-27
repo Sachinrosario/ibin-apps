@@ -2968,6 +2968,143 @@
       ]
     },
     {
+      "name": "GIS for GKVK",
+      "icon": "apps/gis-for-gkvk.png",
+      "origin": "GIS for GKVK (Land Use Management Module), School of Ecology and Conservation, UAS GKVK, Bangalore (2008): crop records of the campus farm blocks and plots, campus maps and the species of the Botanical Garden.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Mapping and GIS",
+      "editions": [
+        {
+          "id": "gis-for-gkvk-2",
+          "key": "v2",
+          "label": "Version 2 – Updated names",
+          "versionName": "Version 2 – Updated names",
+          "version": "2.0.0",
+          "released": "2026-12-27",
+          "published": false,
+          "summary": "Version 1 with the Botanical Garden species under their current Catalogue of Life names in brackets, and a Names today card with family, IUCN status, synonyms, common names and DNA records. Screens and crop records stay as in the original.",
+          "facts": [
+            "Catalogue of Life names",
+            "IUCN status now",
+            "Synonyms now",
+            "Common names now",
+            "DNA barcodes",
+            "Same screens as the original"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/gis-for-gkvk-2/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "GISforGKVK2_2.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "GISforGKVK2.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "GISforGKVK2_2.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "GISforGKVK2_2.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "GISforGKVK2_2.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "2.0.0",
+              "date": "2026-12-27",
+              "text": "Current names in brackets and the Names today card on the Version 1 screens."
+            }
+          ]
+        },
+        {
+          "id": "gis-for-gkvk",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-27",
+          "published": false,
+          "summary": "The original program rebuilt from its source code: add and modify crop records of the GKVK farm blocks and plots, search them by crop or by plot, view the thematic maps of the campus and the species of each Botanical Garden block, and print the cropwise and plotwise reports.",
+          "facts": [
+            "396 plots",
+            "113 crop records",
+            "469 Botanical Garden species",
+            "5 thematic maps",
+            "2 reports",
+            "Same screens as the original"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/gis-for-gkvk/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "GISforGKVK_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "GISforGKVK.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "GISforGKVK_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "GISforGKVK_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "GISforGKVK_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-27",
+              "text": "First release: the original program rebuilt from its source code."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Biological Diversity",
       "icon": "apps/biological-diversity.png",
       "origin": "Biological Diversity (Avalanche Index): diversity indices from a list of species and their counts.",
