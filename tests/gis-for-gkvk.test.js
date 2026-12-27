@@ -33,7 +33,8 @@ const results = []; let failed = 0; const ok = (n, c, x) => { results.push(`${c 
     await tap('#sp_next'); ok('Next opens the main window', await vis('#form1') && !(await vis('#splash')));
     // Thematic maps
     for (const [m, f] of [['GKVK Boundary', 'BoundaryGKVK'], ['Buildings', 'Buildings'], ['Agricultural Plots', 'AgriPlots'], ['Forest and Plantation', 'ForestAndPlantation'], ['Botanical Garden', 'BGBlocks']]) {
-      await tap('#c7'); await tap(`#menu div:text-is("${m}")`); ok('Thematic Maps: ' + m, (await p.$eval('#image1', e => e.style.backgroundImage)).includes(f + '.jpg')); }
+      await tap('#c7'); const st0 = await p.evaluate(() => { const m = document.getElementById('menu'); if (!m) return 'no menu'; const r = m.getBoundingClientRect(), d = [...m.children].map(x => x.getBoundingClientRect()); return `menu ${Math.round(r.x)},${Math.round(r.y)} ${Math.round(r.width)}x${Math.round(r.height)} rows ${d.map(q => Math.round(q.y) + '/' + Math.round(q.height)).join(' ')}`; });
+      await tap(`#menu div:text-is("${m}")`); ok('Thematic Maps: ' + m, (await p.$eval('#image1', e => e.style.backgroundImage)).includes(f + '.jpg'), st0 + ' | now ' + await p.evaluate(() => (document.getElementById('menu') ? 'menu open ' : 'menu closed ') + document.getElementById('image1').dataset.map)); }
     ok('Botanical Garden: ten block areas', await p.$$eval('.hot', e => e.filter(x => x.style.display !== 'none').length === 10));
     await tap('#blk5'); let sl = await p.$$eval('#list1 .row', e => e.map(x => x.textContent));
     ok('a block: its species, sorted', (await p.textContent('#label11')) === 'Species list of Block No. 5' && sl.length === 64 && sl.join('|') === [...sl].sort((a, b) => a.toLowerCase() < b.toLowerCase() ? -1 : 1).join('|'), sl.length);
