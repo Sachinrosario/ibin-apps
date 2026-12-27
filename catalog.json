@@ -3708,6 +3708,76 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Survey Setup",
+      "icon": "apps/survey-setup.png",
+      "origin": "Survey Setup (\"Agricultural Transition in the Indian Rural-Urban Interface\"): UAS GKVK with the Universities of Kassel and Göttingen — a household survey of farms across Bengaluru's rural–urban belt, with charts and a survey map.",
+      "credit": "Proprietary right holder: Dr. K.N. Ganeshaiah · Updated in 2026 by Dr. Sachin A. Rosario",
+      "category": "Bioresource databases",
+      "editions": [
+        {
+          "id": "survey-setup",
+          "key": "v1",
+          "label": "Version 1 – Original",
+          "versionName": "Version 1 – Original",
+          "version": "1.0.0",
+          "released": "2026-12-27",
+          "published": false,
+          "summary": "The original survey program rebuilt from its program file and databases: the survey tables, the summary table, pie and bar charts of 13 questions for urban, peri-urban and rural farms, and a map of the six survey areas. The families' names, addresses, religion and house locations are left out; households are shown by their survey codes.",
+          "facts": [
+            "63 farm households, 13 charted questions",
+            "Map of six survey areas",
+            "Personal details removed"
+          ],
+          "web": "https://sachinrosario.github.io/ibin-apps/survey-setup/",
+          "preview": "",
+          "downloads": [
+            {
+              "os": "windows",
+              "kind": "Installer",
+              "file": "SurveySetup_1.0.0_Setup.exe",
+              "size": "",
+              "note": "Adds Start-menu and desktop shortcuts. No administrator password."
+            },
+            {
+              "os": "windows",
+              "kind": "No-install",
+              "file": "SurveySetup.exe",
+              "size": "",
+              "note": "Runs straight from a folder or pen drive."
+            },
+            {
+              "os": "mac",
+              "kind": "App",
+              "file": "SurveySetup_1.0.0_universal.dmg",
+              "size": "",
+              "note": "Intel and Apple-silicon Macs."
+            },
+            {
+              "os": "ubuntu",
+              "kind": "Package",
+              "file": "SurveySetup_1.0.0_amd64.deb",
+              "size": "",
+              "note": "Ubuntu 22.04 or newer."
+            },
+            {
+              "os": "any",
+              "kind": "Offline folder",
+              "file": "SurveySetup_1.0.0_offline.zip",
+              "size": "",
+              "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
+            }
+          ],
+          "changes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-27",
+              "text": "First release: the original tool rebuilt from its source code."
+            }
+          ]
+        }
+      ]
     }
   ],
   "upcoming": [],

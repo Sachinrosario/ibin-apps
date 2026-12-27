@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "title": "Survey Setup – Version 1 – Original (1.0.0)",
+  "fileBase": "SurveySetup",
+  "test": "tests/survey-setup.test.js"
+}
