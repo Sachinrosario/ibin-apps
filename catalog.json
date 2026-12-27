@@ -3723,7 +3723,7 @@
           "versionName": "Version 1 – Original",
           "version": "1.0.0",
           "released": "2026-12-27",
-          "published": false,
+          "published": true,
           "summary": "The original survey program rebuilt from its program file and databases: the survey tables, the summary table, pie and bar charts of 13 questions for urban, peri-urban and rural farms, and a map of the six survey areas. The families' names, addresses, religion and house locations are left out; households are shown by their survey codes.",
           "facts": [
             "63 farm households, 13 charted questions",
@@ -3737,35 +3737,35 @@
               "os": "windows",
               "kind": "Installer",
               "file": "SurveySetup_1.0.0_Setup.exe",
-              "size": "",
+              "size": "2.3 MB",
               "note": "Adds Start-menu and desktop shortcuts. No administrator password."
             },
             {
               "os": "windows",
               "kind": "No-install",
               "file": "SurveySetup.exe",
-              "size": "",
+              "size": "6.1 MB",
               "note": "Runs straight from a folder or pen drive."
             },
             {
               "os": "mac",
               "kind": "App",
               "file": "SurveySetup_1.0.0_universal.dmg",
-              "size": "",
+              "size": "3.8 MB",
               "note": "Intel and Apple-silicon Macs."
             },
             {
               "os": "ubuntu",
               "kind": "Package",
               "file": "SurveySetup_1.0.0_amd64.deb",
-              "size": "",
+              "size": "1.9 MB",
               "note": "Ubuntu 22.04 or newer."
             },
             {
               "os": "any",
               "kind": "Offline folder",
               "file": "SurveySetup_1.0.0_offline.zip",
-              "size": "",
+              "size": "0.3 MB",
               "note": "Any computer, everything inside, no internet needed. Extract, then double-click Open Kit.html."
             }
           ],
